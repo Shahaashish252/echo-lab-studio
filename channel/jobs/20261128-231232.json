@@ -4,7 +4,7 @@
   "hook": "Magnet paas laate hi phone ka compass pagal ho gaya",
   "lang": "hi",
   "started": "2026-11-28T23:12:32",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Why a phone's compass goes wrong near a magnet (open with this hook: \"Magnet paas laate hi phone ka compass pagal ho gaya\")\" (hmc5883l, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "hmc5883l"
+  "module": "hmc5883l",
+  "finished": "2026-11-28T23:34:06",
+  "uploadId": "L7RarfOtAxY"
 }

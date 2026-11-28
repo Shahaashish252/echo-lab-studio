@@ -1,0 +1,47 @@
+{
+  "file": "out/auto/magnet-vs-phone-compass.mp4",
+  "title": "Compass North nahi jaanta, bas field jodta hai 🧲 #shorts",
+  "description": "Magnet paas laate hi phone ka compass pagal ho gaya!\nKyun? Compass north nahi dhundhta, bas total magnetic field naapta hai.\n🧲 Earth ki field sirf 0.30-0.60 gauss hai\n🔬 HMC5883L AMR strips + 12-bit ADC use karta hai\n📐 heading = atan2(Y, X) + declination\n🛠️ Apni jagah par calibrate karo (hard iron vs soft iron)\nSubscribe karo Echo Lab 3D ke liye!\n#shorts #compass #HMC5883L #arduino #magnetometer #electronics #maker #echolab3d\n\nSources:\nhttps://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-compass-sensor/overview\nhttps://www.circuits-diy.com/hmc5883l-3-axis-compass-module-interfacing-with-arduino/\nhttps://www.electroniclinic.com/hmc5883l-arduinoarduino-compassmagnetometer-arduino-compass-navigation/\nhttps://en.wikipedia.org/wiki/Magnetoresistance",
+  "sources": [
+    "https://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-compass-sensor/overview",
+    "https://www.circuits-diy.com/hmc5883l-3-axis-compass-module-interfacing-with-arduino/",
+    "https://www.electroniclinic.com/hmc5883l-arduinoarduino-compassmagnetometer-arduino-compass-navigation/",
+    "https://en.wikipedia.org/wiki/Magnetoresistance",
+    "https://en.wikipedia.org/wiki/Earth%27s_magnetic_field",
+    "https://www.mikrocontroller.net/attachment/175169/HMC5883L.pdf",
+    "https://vectornav.com/resources/inertial-navigation-primer/specifications--and--error-budgets/specs-hsicalibration",
+    "https://learn.adafruit.com/adafruit-hmc5883l-breakout-triple-axis-magnetometer-compass-sensor.md?view=all",
+    "https://hackaday.com/2011/07/14/a-beginners-guide-to-magnetometers",
+    "https://en.wikipedia.org/wiki/Magnetometer"
+  ],
+  "tags": [
+    "HMC5883L kaise kaam karta hai",
+    "phone compass magnet",
+    "compass sensor arduino",
+    "magnetometer explained hindi",
+    "hard iron soft iron calibration",
+    "HMC5883L calibration",
+    "atan2 heading arduino",
+    "magnetic declination",
+    "compass galat direction",
+    "AMR sensor",
+    "arduino compass project",
+    "echo lab 3d",
+    "electronics hindi shorts"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Magnet paas laate hi phone ka compass pagal ho gaya",
+  "format": "teardown3",
+  "captions": "out/auto/magnet-vs-phone-compass.srt",
+  "social": {
+    "instagram": "Magnet paas laao, compass pagal! 🧲\nCompass north nahi jaanta, bas total field naapta hai.\nEarth ki field sirf 0.30-0.60 gauss, magnet use easily hara deta hai.\nHMC5883L ko apni jagah par calibrate karo.\nSave karo apne next Arduino build ke liye!\nComment mein batao: tumhara compass kahan bigda?\n#compass #arduino #HMC5883L #electronics #echolab3d",
+    "tiktok": "Magnet paas laao, compass pagal ho jata hai 🧲 Earth ki field sirf 0.30-0.60 gauss! #compass #arduino #electronics #maker #shorts"
+  }
+}

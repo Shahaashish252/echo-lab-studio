@@ -1,160 +1,14 @@
 {
   "queue": [
     {
-      "topic": "Obstacle avoiding robot with ultrasonic sensor",
-      "hook": "Ye robot deewar se takrata nahi, bas awaaz ginta hai"
-    },
-    {
-      "topic": "Why a self-balancing robot falls without an accelerometer",
-      "hook": "Is robot ko balance nahi aata, sirf angle pata hai"
-    },
-    {
-      "topic": "Fingerprint sensor: it doesn't see the print",
-      "hook": "Fingerprint sensor ungli ki photo nahi leta, ye karta hai"
-    },
-    {
-      "topic": "Why a cloudy-day UV or LDR sensor still reads high",
-      "hook": "Badal mein bhi light sensor kyun bewakoof ban jaata hai?"
-    },
-    {
-      "topic": "Smart door lock RFID card without a battery",
-      "hook": "RFID card mein battery nahi hoti, phir kaise chalta hai?"
-    },
-    {
-      "topic": "Obstacle-avoiding robot with ultrasonic vs IR",
-      "hook": "Ye robot deewar ko dekhta nahi, bas ye karta hai"
-    },
-    {
-      "topic": "Clap switch part 3: why a loud fan breaks it",
-      "hook": "Fan chalu hote hi Clap Switch pagal kyun ho jaata hai?"
-    },
-    {
-      "topic": "Line follower: how two sensors steer the robot",
-      "hook": "Line Follower ko line dikhti nahi, bas kaala rang pehchanta hai"
-    },
-    {
-      "topic": "Mic module: how a speaker works in reverse",
-      "hook": "Speaker ko ulta karo, ban jaata hai mic!"
-    },
-    {
-      "topic": "Self-balancing robot without a gyro, with a live fall demo",
-      "hook": "Is robot ko gyro hata diya, dekho kya hua 🤖"
-    },
-    {
-      "topic": "Why a clap switch turns on from a whistle or a door slam",
-      "hook": "Aapki taali nahi, ye awaaz bhi light jala deti hai"
-    },
-    {
       "topic": "Why you get tanned or burnt in AC rooms near windows",
-      "hook": "Khidki ke paas baithe ho? Tab bhi sunburn hoga"
-    },
-    {
-      "topic": "A speaker works backwards as a microphone",
-      "hook": "Aapka speaker chupke se mic ban sakta hai 🎤"
-    },
-    {
-      "topic": "Line follower robot fooled by a black tape trick",
-      "hook": "Ek kala tape aur robot pagal ho gaya 🤖"
-    },
-    {
-      "topic": "Self-balancing robot and the gyro/accelerometer",
-      "hook": "Is robot ko ek second mein girne se kaun bachata hai?"
-    },
-    {
-      "topic": "Obstacle-avoiding robot using ultrasonic sensor",
-      "hook": "Ye robot deewar se takrata nahi, aise pehle hi ruk jaata hai"
-    },
-    {
-      "topic": "Clap switch part 3: why it triggers on a door slam",
-      "hook": "Clap switch ko darwaza band hone par bhi kya chala deta hai?"
-    },
-    {
-      "topic": "Line follower robot: why it fails on black tape glare",
-      "hook": "Line follower ko kaali line bhi nahi dikhti, phir bhi chalta hai"
-    },
-    {
-      "topic": "Phone mic as reverse speaker (MEMS mic)",
-      "hook": "Aapka phone sunta nahi hai, bas hawa ka dabav naapta hai"
-    },
-    {
-      "topic": "Drone without gyro/accelerometer",
-      "hook": "Gyro hatao, drone 1 second mein palat jayega!"
-    },
-    {
-      "topic": "Why clap switch turns on from a whistle (part 3: fixing it)",
-      "hook": "Clap switch ko sirf taali par chalana ho toh?"
-    },
-    {
-      "topic": "Line follower on a curve: why it fails",
-      "hook": "Line follower mod par kyun nikal jata hai?"
-    },
-    {
-      "topic": "Why phone auto-rotates only sometimes",
-      "hook": "Phone ghoomta hai, par sensor ghoomna nahi jaanta!"
-    },
-    {
-      "topic": "Why a sensor can't tell day from a bright bulb (LDR)",
-      "hook": "LDR ko bulb aur suraj mein farak nahi pata!"
-    },
-    {
-      "topic": "Why a self-balancing robot needs an IMU",
-      "hook": "Is robot ko gyro hata do, 1 second mein gir jayega"
-    },
-    {
-      "topic": "Obstacle avoiding robot with an ultrasonic sensor",
-      "hook": "Ye robot deewar dekhta nahi, sirf awaaz ka echo sunta hai"
-    },
-    {
-      "topic": "Line follower IR sensor reading black vs white",
-      "hook": "Line follower ko kaala rang nahi dikhta, sirf kam roshni"
-    },
-    {
-      "topic": "Why a servo motor holds its angle",
-      "hook": "Servo ko angle pata nahi hota, bas ek knob ko feel karta hai"
-    },
-    {
-      "topic": "Bluetooth car controlled from a phone",
-      "hook": "Phone robot ko chalata nahi, sirf text bhejta hai"
-    },
-    {
-      "topic": "Ultrasonic sensor (HC-SR04) and bats",
-      "hook": "Yeh sensor dekhta nahi, sirf echo ginta hai 🦇"
-    },
-    {
-      "topic": "Servo motor without feedback",
-      "hook": "Servo ko pata hai kahan ghoomna hai, bina dekhe?"
+      "hook": "Khidki ke paas baithe ho? Tab bhi sunburn hoga",
+      "module": ""
     },
     {
       "topic": "Potentiometer vs joystick",
-      "hook": "Joystick mein camera nahi, sirf do ghoomne wale resistor hain"
-    },
-    {
-      "topic": "Robot without motor driver",
-      "hook": "Arduino se seedha motor jodo to board jal jaata hai 🔥"
-    },
-    {
-      "topic": "Light sensor LDR and street light",
-      "hook": "LDR ko roshni nahi dikhti, bas resistance badalta hai"
-    },
-    {
-      "topic": "Ultrasonic sensor robot obstacle myth",
-      "hook": "Ye robot deewar ko dekhta nahi, sirf echo gintा hai"
-    },
-    {
-      "topic": "Robot without accelerometer/balance sensor",
-      "hook": "Is sensor ke bina self-balancing robot 1 second mein gir jaata"
-    },
-    {
-      "topic": "Soil moisture sensor corrodes and lies",
-      "hook": "Aapka soil sensor 2 hafte mein jhooth bolne lagta hai"
-    },
-    {
-      "topic": "LDR light sensor and cloudy day fooling",
-      "hook": "Street light ko andhera nahi, sirf resistance dikhta hai"
-    },
-    {
-      "topic": "Servo motor hobby robot jitter",
-      "hook": "Servo ko angle nahi pata, wo sirf pulse ginta hai"
+      "hook": "Joystick mein camera nahi, sirf do ghoomne wale resistor hain",
+      "module": "joystick"
     },
     {
       "topic": "Robot that falls without a gyro, part 2",
@@ -179,11 +33,6 @@
     {
       "topic": "Touch sensor lamp that reacts to your finger",
       "hook": "Ye Lamp Button Nahi, Aapki Ungli Se Jalta Hai",
-      "module": ""
-    },
-    {
-      "topic": "Buzzer and potentiometer sound control",
-      "hook": "Ek Ghumta Knob Awaaz Ka Pitch Kaise Badalta Hai?",
       "module": ""
     },
     {
@@ -320,6 +169,7 @@
     "Classroom CO2 monitor: why a crowded room makes you sleepy",
     "Earthquake sensor: how a coil feels ground shaking",
     "Phone battery percentage: how the phone measures battery charge",
-    "Gas lighter click: how a crystal makes a spark without a battery"
+    "Gas lighter click: how a crystal makes a spark without a battery",
+    "Why a phone's compass goes wrong near a magnet"
   ]
 }

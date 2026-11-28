@@ -1,9 +1,18 @@
 {
-  "updated": "28 Nov 2026, 16:42",
+  "updated": "28 Nov 2026, 23:34",
   "youtube": {
     "subs": 7,
     "views": 4490,
     "videos": [
+      {
+        "title": "Phone ka Battery % Sensor Nahi Padhta, Calculate Hota Hai 🔋 #shorts",
+        "id": "XIneabrcDp4",
+        "status": "public",
+        "published": "2026-11-28",
+        "views": 8,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Lighter Mein Battery Nahi, Hathoda Hota Hai 🔥 #shorts",
         "id": "Lb-G3FYW_7c",
@@ -23,20 +32,11 @@
         "comments": 0
       },
       {
-        "title": "Phone ka Battery % Sensor Nahi Padhta, Calculate Hota Hai 🔋 #shorts",
-        "id": "XIneabrcDp4",
-        "status": "private",
-        "published": "2026-11-23",
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      {
         "title": "CO2 se neend nahi aati, bas stale hawa ka ishaara hai! 😴 #shorts",
         "id": "ycy4OrfFDTU",
         "status": "public",
         "published": "2026-11-23",
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +63,7 @@
         "id": "bdsbTntxpVg",
         "status": "public",
         "published": "2026-11-20",
-        "views": 41,
+        "views": 43,
         "likes": 1,
         "comments": 0
       },
@@ -135,7 +135,7 @@
         "id": "m2busj2Fu4c",
         "status": "public",
         "published": "2026-11-12",
-        "views": 68,
+        "views": 69,
         "likes": 2,
         "comments": 2
       },
@@ -531,7 +531,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 580,
+        "views": 581,
         "likes": 9,
         "comments": 2
       },
@@ -799,6 +799,17 @@
     "followers": 32,
     "posts": [
       {
+        "title": "Phone ka battery % koi sensor seedha nahi padhta 🔋",
+        "url": "https://www.instagram.com/reel/DgSTGLrzjWg/",
+        "published": "2026-11-28",
+        "likes": 0,
+        "comments": 0,
+        "reach": 117,
+        "views": 131,
+        "saved": 0,
+        "shares": 1
+      },
+      {
         "title": "Zameen ki halchal ek coil kaise pakadti hai? 🌍",
         "url": "https://www.instagram.com/reel/DgHqhiykYwK/",
         "published": "2026-11-24",
@@ -1061,17 +1072,6 @@
         "views": 568,
         "saved": 0,
         "shares": 0
-      },
-      {
-        "title": "Robot deewar se kaise bachta hai? 🤖",
-        "url": "https://www.instagram.com/reel/De8tV8cHeel/",
-        "published": "2026-10-26",
-        "likes": 15,
-        "comments": 2,
-        "reach": 1238,
-        "views": 1372,
-        "saved": 4,
-        "shares": 10
       }
     ]
   }
