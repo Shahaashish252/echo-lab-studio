@@ -1,0 +1,16 @@
+{
+  "id": "20261128-231232",
+  "topic": "Why a phone's compass goes wrong near a magnet",
+  "hook": "Magnet paas laate hi phone ka compass pagal ho gaya",
+  "lang": "hi",
+  "started": "2026-11-28T23:12:32",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Why a phone's compass goes wrong near a magnet (open with this hook: \"Magnet paas laate hi phone ka compass pagal ho gaya\")\" (hmc5883l, Claude)",
+      "at": "2026-11-28T23:12:32"
+    }
+  ],
+  "format": "teardown3",
+  "module": "hmc5883l"
+}
