@@ -12,3 +12,76 @@
   Compass North nahi jaanta, bas field jodta hai 🧲 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading piper-tts (32.6MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+Downloading soundfile (1.3MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 16ms
+[0;93m2026-11-28 23:17:36.473906737 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.10s  मैग्नेट पास लाते ही फोन का कंपास पागल हो गया
+  a2    3.10s  एच एम सी कंपास: प्लस माइनस आठ गॉस रेंज
+  a3    3.38s  अंदर पतली पट्टियों का रेजिस्टेंस, फील्ड से बदलता है
+  a4    3.32s  धरती की फील्ड बस शून्य दशमलव तीन से छह गॉस
+  a5    3.41s  एक ए एस आई सी एम्प्लिफाई करके डिजिटल बनाती है
+  a6    3.41s  पीछे दस के पुल-अप हैं, पाँच वोल्ट आई टू सी चलेगा
+  b1    2.21s  पट्टी का बदलाव एम्प्लिफाई होता है
+  b2    2.83s  बारह बिट ए डी सी उसे नंबर बना देता है
+  b3    3.97s  आई टू सी पर एक्स, वाई, ज़ेड, पंद्रह हर्ट्ज़ पर
+  b4    3.46s  मैग्नेट फील्ड जोड़ता है, सेंसर कुल फील्ड नापता है
+  b5    3.67s  हेडिंग बराबर ए टैन टू वाई, एक्स; डेक्लिनेशन जोड़ो
+  b6    3.04s  सेल्फ टेस्ट एक दशमलव एक गॉस जोड़ता है
+  c1    3.42s  रेंज आठ गॉस, हेडिंग एक से दो डिग्री सही
+  c2    3.55s  फोन, आर्डुइनो कंपास, रोबोट में काम आता है
+  c3    3.31s  मैग्नेट हार्ड आयरन और लोहा सॉफ्ट आयरन बिगाड़ते हैं
+  c4    4.07s  अपनी जगह घुमाकर कैलिब्रेट करो, सड़सठ मिलीसेकंड रुको
+  c5    3.37s  सेव करो, और कमेंट में बताओ कंपास कहाँ बिगड़ा
+  voice (Piper pratham, local) 56.6s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-11-28 23:17:39.813590799 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  a1    3.08s  मैग्नेट पास लाते ही फोन का कंपास पागल हो गया
+  a2    3.18s  एच एम सी कंपास: प्लस माइनस आठ गॉस रेंज
+  a3    3.28s  अंदर पतली पट्टियों का रेजिस्टेंस, फील्ड से बदलता है
+  a4    3.43s  धरती की फील्ड बस शून्य दशमलव तीन से छह गॉस
+  a5    3.33s  एक ए एस आई सी एम्प्लिफाई करके डिजिटल बनाती है
+  a6    3.45s  पीछे दस के पुल-अप हैं, पाँच वोल्ट आई टू सी चलेगा
+  b1    2.26s  पट्टी का बदलाव एम्प्लिफाई होता है
+  b2    2.69s  बारह बिट ए डी सी उसे नंबर बना देता है
+  b3    3.86s  आई टू सी पर एक्स, वाई, ज़ेड, पंद्रह हर्ट्ज़ पर
+  b4    3.57s  मैग्नेट फील्ड जोड़ता है, सेंसर कुल फील्ड नापता है
+  b5    3.68s  हेडिंग बराबर ए टैन टू वाई, एक्स; डेक्लिनेशन जोड़ो
+  b6    2.92s  सेल्फ टेस्ट एक दशमलव एक गॉस जोड़ता है
+  c1    3.47s  रेंज आठ गॉस, हेडिंग एक से दो डिग्री सही
+  c2    3.60s  फोन, आर्डुइनो कंपास, रोबोट में काम आता है
+  c3    3.20s  मैग्नेट हार्ड आयरन और लोहा सॉफ्ट आयरन बिगाड़ते हैं
+  c4    3.92s  अपनी जगह घुमाकर कैलिब्रेट करो, सड़सठ मिलीसेकंड रुको
+  c5    3.20s  सेव करो, और कमेंट में बताओ कंपास कहाँ बिगड़ा
+  voice (Piper pratham, local) 56.1s at length 1.0
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-11-28 23:17:42.736006485 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  a1    2.98s  मैग्नेट पास लाते ही फोन का कंपास पागल हो गया
+  a2    3.02s  एच एम सी कंपास: प्लस माइनस आठ गॉस रेंज
+  a3    3.20s  अंदर पतली पट्टियों का रेजिस्टेंस, फील्ड से बदलता है
+  a4    3.21s  धरती की फील्ड बस शून्य दशमलव तीन से छह गॉस
+  a5    3.28s  एक ए एस आई सी एम्प्लिफाई करके डिजिटल बनाती है
+  a6    3.48s  पीछे दस के पुल-अप हैं, पाँच वोल्ट आई टू सी चलेगा
+  b1    2.23s  पट्टी का बदलाव एम्प्लिफाई होता है
+  b2    2.69s  बारह बिट ए डी सी उसे नंबर बना देता है
+  b3    3.75s  आई टू सी पर एक्स, वाई, ज़ेड, पंद्रह हर्ट्ज़ पर
+  b4    3.52s  मैग्नेट फील्ड जोड़ता है, सेंसर कुल फील्ड नापता है
+  b5    3.45s  हेडिंग बराबर ए टैन टू वाई, एक्स; डेक्लिनेशन जोड़ो
+  b6    2.76s  सेल्फ टेस्ट एक दशमलव एक गॉस जोड़ता है
+  c1    3.26s  रेंज आठ गॉस, हेडिंग एक से दो डिग्री सही
+  c2    3.36s  फोन, आर्डुइनो कंपास, रोबोट में काम आता है
+  c3    3.29s  मैग्नेट हार्ड आयरन और लोहा सॉफ्ट आयरन बिगाड़ते हैं
+  c4    4.03s  अपनी जगह घुमाकर कैलिब्रेट करो, सड़सठ मिलीसेकंड रुको
+  c5    3.25s  सेव करो, और कमेंट में बताओ कंपास कहाँ बिगड़ा
+  voice (Piper pratham, local) 54.7s at length 0.95
+
+== 3D model + drawings (render tools)
