@@ -876,10 +876,17 @@
     "id": "Lb-G3FYW_7c",
     "meta": "channel/videos/td3-lighter-click-piezo-spark.json",
     "date": "2026-11-24",
-    "status": "approved",
+    "status": "published",
     "topic": "Gas lighter click: how a crystal makes a spark without a battery",
     "job": "20261124-183902",
-    "postAt": "2026-11-26T15:00"
+    "postAt": "2026-11-26T15:00",
+    "published": {
+      "youtube": "2026-11-29",
+      "instagram": "https://www.instagram.com/reel/DgTN4O8iphH/",
+      "instagram_story": "18000747179833764",
+      "facebook": "https://www.facebook.com/reel/1468291955499510/"
+    },
+    "postedAt": "2026-11-29T02:58"
   },
   {
     "id": "L7RarfOtAxY",
