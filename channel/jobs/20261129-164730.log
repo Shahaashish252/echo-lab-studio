@@ -1,2 +1,11 @@
 
 == research & storyboard: "Robot that stops at a wall using IR, then fails in sunlight (open with this hook: "Dhoop mein ye robot deewar se kyun takra gaya?")" (ir, Claude)
+  18 facts from 7 sources
+    https://docs.sunfounder.com/projects/umsk/en/latest/01_components_basic/08-component_ir_obstacle.html
+    https://en.wikipedia.org/wiki/Sunlight
+    https://forum.allaboutcircuits.com/threads/infrared-ir-obstacle-avoidance-sensor-problem.154437/
+    https://leap-tardate-com.netlify.app/electronics101/ir/fc-51-sensor-module
+    https://microcontrollerslab.com/infrared-sensor-interfacing-arduino/
+    https://playembedded.org/detecting-obstacle-with-ir-sensor-and-arduino/
+
+== storyboard (script from the research)
