@@ -12,3 +12,56 @@
   Robot andha nahi, dhoop ne blind kiya! FC-51 IR sensor ☀️ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (32.6MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 15ms
+[0;93m2026-11-29 16:49:15.610252782 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.41s  धूप में ये रोबोट दीवार से क्यों टकरा गया?
+  a2    2.88s  एफ सी फिफ्टी वन: दो से तीस सेंटीमीटर रेंज।
+  a3    3.21s  आई आर एल ई डी अदृश्य रोशनी भेजती है।
+  a4    3.94s  धूप आधी इन्फ्रारेड है, बावन से पचपन प्रतिशत।
+  a5    3.62s  बगल में रिसीवर, रोशनी लौटे तो वोल्टेज बदलता है।
+  a6    2.92s  पीछे एल एम थ्री नाइन थ्री कंपैरेटर है।
+  b1    3.61s  दीवार पास हो, तो आई आर लौटकर रिसीवर पर आती है।
+  b2    3.22s  कंपैरेटर उसे पोटेंशियोमीटर के थ्रेशोल्ड से मिलाता है।
+  b3    4.49s  रास्ता खाली: हाई, पाँच वोल्ट। दीवार: लो, ज़ीरो वोल्ट।
+  b4    3.65s  दीवार रोशनी लौटाती है, रिसीवर पर रोशनी बढ़ती है।
+  b5    2.76s  रोशनी थ्रेशोल्ड से ऊपर, तो आउट लो।
+  b6    3.38s  दीवार पास: आउट ज़ीरो वोल्ट, रोबोट रुकेगा।
+  c1    3.58s  रेंज दो से तीस सेंटीमीटर, एंगल पैंतीस डिग्री।
+  c2    3.53s  रोबोट कार, प्रॉक्सिमिटी सेंसिंग, और स्मार्ट कार किट।
+  c3    3.81s  काली सतह और धूप, दोनों सेंसर को धोखा देते हैं।
+  c4    2.54s  बाहर अड़तीस किलोहर्ट्ज़ वाला रिसीवर लगाओ।
+  c5    3.52s  सेव करो, और कमेंट में बताओ, तुम्हारा रोबोट कहाँ अटका?
+  voice (Piper pratham, local) 57.1s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-11-29 16:49:18.535208016 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  a1    2.37s  धूप में ये रोबोट दीवार से क्यों टकरा गया?
+  a2    2.75s  एफ सी फिफ्टी वन: दो से तीस सेंटीमीटर रेंज।
+  a3    3.15s  आई आर एल ई डी अदृश्य रोशनी भेजती है।
+  a4    3.89s  धूप आधी इन्फ्रारेड है, बावन से पचपन प्रतिशत।
+  a5    3.41s  बगल में रिसीवर, रोशनी लौटे तो वोल्टेज बदलता है।
+  a6    2.70s  पीछे एल एम थ्री नाइन थ्री कंपैरेटर है।
+  b1    3.49s  दीवार पास हो, तो आई आर लौटकर रिसीवर पर आती है।
+  b2    3.24s  कंपैरेटर उसे पोटेंशियोमीटर के थ्रेशोल्ड से मिलाता है।
+  b3    4.30s  रास्ता खाली: हाई, पाँच वोल्ट। दीवार: लो, ज़ीरो वोल्ट।
+  b4    3.56s  दीवार रोशनी लौटाती है, रिसीवर पर रोशनी बढ़ती है।
+  b5    2.40s  रोशनी थ्रेशोल्ड से ऊपर, तो आउट लो।
+  b6    3.36s  दीवार पास: आउट ज़ीरो वोल्ट, रोबोट रुकेगा।
+  c1    3.40s  रेंज दो से तीस सेंटीमीटर, एंगल पैंतीस डिग्री।
+  c2    3.53s  रोबोट कार, प्रॉक्सिमिटी सेंसिंग, और स्मार्ट कार किट।
+  c3    3.70s  काली सतह और धूप, दोनों सेंसर को धोखा देते हैं।
+  c4    2.59s  बाहर अड़तीस किलोहर्ट्ज़ वाला रिसीवर लगाओ।
+  c5    3.59s  सेव करो, और कमेंट में बताओ, तुम्हारा रोबोट कहाँ अटका?
+  voice (Piper pratham, local) 55.4s at length 1.0
+
+== 3D model + drawings (render tools)
