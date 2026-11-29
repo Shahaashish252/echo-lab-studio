@@ -1,0 +1,44 @@
+{
+  "file": "out/auto/joystick-2-pots.mp4",
+  "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️ #shorts",
+  "description": "Joystick mein camera ya smart chip nahi hota. Andar sirf do 10k potentiometer hote hain!\nStick tilt karo, wiper hilta hai aur voltage badalta hai.\n🕹️ 2 potentiometer, har ek 10 kΩ\n⚡ 5 V par chalta hai\n📈 ADC 0 se 1023, center ~512\n🔘 Button dabe to SW LOW\nSubscribe karo Echo Lab 3D for more Kholke Dekho videos!\n#shorts #joystick #arduino #potentiometer #electronics #echolab3d #diyelectronics #hinglish\n\nSources:\nhttps://components101.com/modules/joystick-module\nhttps://docs.sunfounder.com/projects/umsk/en/latest/01_components_basic/09-component_joystick.html\nhttps://microcontrollerslab.com/joystick-arduino-tutorial-processing/\nhttps://en.wikipedia.org/wiki/Potentiometer",
+  "sources": [
+    "https://components101.com/modules/joystick-module",
+    "https://docs.sunfounder.com/projects/umsk/en/latest/01_components_basic/09-component_joystick.html",
+    "https://microcontrollerslab.com/joystick-arduino-tutorial-processing/",
+    "https://en.wikipedia.org/wiki/Potentiometer",
+    "https://wiki.seeedstudio.com/Grove-Thumb_Joystick/",
+    "https://www.sparkfun.com/products/9032",
+    "https://en.wikipedia.org/wiki/Analog_stick"
+  ],
+  "tags": [
+    "joystick kaise kaam karta hai",
+    "joystick module arduino",
+    "potentiometer vs joystick",
+    "joystick potentiometer",
+    "arduino joystick hindi",
+    "voltage divider hindi",
+    "joystick module explained",
+    "analog stick drift",
+    "ADC 0 to 1023",
+    "joystick SW pin pull up",
+    "arduino projects hindi",
+    "electronics for students",
+    "Echo Lab 3D"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Joystick mein camera nahi, sirf 2 resistor",
+  "format": "teardown3",
+  "captions": "out/auto/joystick-2-pots.srt",
+  "social": {
+    "instagram": "Joystick mein camera nahi, sirf 2 resistor! 🕹️\nAndar do 10k potentiometer hain, bas.\nStick tilt karo, voltage badalta hai, center par ~512 aata hai.\nSave karo ye reel project ke time kaam aayegi!\nComment mein batao: tumhara joystick drift karta hai kya?\n#joystick #arduino #electronics #potentiometer #echolab3d",
+    "tiktok": "Joystick mein camera nahi, sirf 2 resistor! 🕹️ #joystick #arduino #electronics #potentiometer #echolab3d"
+  }
+}

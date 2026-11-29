@@ -1,25 +1,26 @@
 {
-  "updated": "2026-11-29T16:47",
+  "updated": "2026-11-29T23:33",
   "videos": 42,
-  "summary": "Instagram is where the channel works: almost every Hindi video there gets 1,000+ views, while YouTube Shorts mostly gets under 100. The best videos use a 'X doesn't do the obvious thing, it does this surprising thing' hook, and early 'Kaise kaam karta hai?' question titles did poorly. Shares and saves come from relatable, practical topics (gyro robot, clap switch, UV sunburn, soil sensor), while generic explainers get almost nothing.",
-  "winningPattern": "Instagram-first Hindi videos about a familiar sensor or gadget, with a myth-busting title like 'X sees/hears/measures nothing, it only does Y' or a curious everyday 'why' (sunburn in clouds, dustbin opens for hand not bag). Short punchy Hinglish, one emoji, a clear surprising claim in the first line, and a relatable situation (robot falling, clap switch, sunburn) that drives saves and shares.",
+  "summary": "Instagram is where almost all the audience is: most Hindi videos get 1,000+ views there, while YouTube Shorts mostly stay under 100 views. The best videos use a surprising 'this sensor does not do what you think' hook on a familiar object (gyro robot, clap switch, DHT11, mic), and the ones people share or save are the most valuable. The older generic 'Kaise Kaam Karta Hai? 🤔' question videos from October got almost no reach and were never posted to Instagram.",
+  "winningPattern": "A familiar sensor or gadget (robot, clap switch, DHT11, mic, UV, PIR) paired with a contradiction hook like 'X doesn't do Y, it only does Z' or 'Without X, this robot falls'. Titles are short Hinglish with one emoji and a concrete object, not a generic question. Post on Instagram Reels first (and YouTube too), since Instagram gives 10-50x more views. Videos with a relatable everyday angle (sunburn on cloudy days, robot falling) earn shares and saves; tool-style sensors alone earn mostly likes.",
   "doMore": [
-    "Open with a myth-busting claim: 'X doesn't do Y, it only does Z'",
-    "Pick relatable everyday scenarios (sunburn, clap, robot falling, tap, dustbin) over spec-sheet topics",
-    "Post to Instagram first and treat YouTube as secondary; test a YouTube-specific title/thumbnail",
-    "Make sequels of winners: Clap Switch, gyro/robot balance, UV, line follower variants",
-    "End with a save/share prompt such as 'Save this for your next project' or 'Send to a maker friend'"
+    "Post every video to Instagram Reels first and cross-post to YouTube, since many YouTube-only videos got under 30 views",
+    "Open with a 'does not do X, only does Y' contradiction on a gadget people know, or a 'without this, it fails' hook like the gyro robot",
+    "Pick relatable everyday-life angles (sunburn, alcohol, battery, safety) that drive shares, and end with a useful takeaway that drives saves",
+    "Make follow-ups to winners: clap switch, gyro/robot, mic/speaker, DHT11 and robot series, since the audience already responds to them",
+    "Keep titles short with one concrete object and one emoji, and test a stronger first-second visual of the failure or surprise"
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles, which got near-zero reach",
-    "Posting only to YouTube with nothing on Instagram, and English-only titles like the Arduino Uno one"
+    "Generic 'Kaise Kaam Karta Hai? 🤔' titles on common devices (taps, doors, smoke alarms, street lights), which got almost no views",
+    "Publishing YouTube-only videos with no Instagram version",
+    "Repeating near-identical topics (three clap switch videos, many PIR/IR/smoke variations) since later ones perform far worse than the first"
   ],
   "nextTopics": [
-    "MPU6050 accelerometer vs gyro: why drones don't flip",
-    "Why LDR street light flickers in fog or cloud",
-    "Ultrasonic sensor fooled by soft cloth or sponge",
-    "IR obstacle sensor fails on black surfaces",
-    "Smoke detector false alarm from steam in bathroom"
+    "Accelerometer in a phone and why screen rotates",
+    "Robot without ultrasonic sensor crashing",
+    "Speaker works as a microphone",
+    "Why a cloudy day still burns eyes/skin: IR vs visible light in cameras",
+    "Smoke detector fooled by steam"
   ],
   "bestTimes": {
     "times": [

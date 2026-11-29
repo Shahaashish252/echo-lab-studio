@@ -4,7 +4,7 @@
   "hook": "Joystick mein camera nahi, sirf do ghoomne wale resistor hain",
   "lang": "hi",
   "started": "2026-11-29T23:33:28",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Potentiometer vs joystick (open with this hook: \"Joystick mein camera nahi, sirf do ghoomne wale resistor hain\")\" (joystick, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "joystick"
+  "module": "joystick",
+  "finished": "2026-11-29T23:52:34",
+  "uploadId": "LkiAQXXBHAQ"
 }

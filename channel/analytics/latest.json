@@ -1,15 +1,24 @@
 {
-  "updated": "29 Nov 2026, 17:06",
+  "updated": "29 Nov 2026, 23:52",
   "youtube": {
     "subs": 8,
     "views": 4521,
     "videos": [
       {
+        "title": "Robot andha nahi, dhoop ne blind kiya! FC-51 IR sensor ☀️ #shorts",
+        "id": "r5C8zk9bUeI",
+        "status": "private",
+        "published": "2026-11-29",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
         "title": "Compass North nahi jaanta, bas field jodta hai 🧲 #shorts",
         "id": "L7RarfOtAxY",
         "status": "public",
         "published": "2026-11-29",
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "comments": 0
       },
@@ -27,7 +36,7 @@
         "id": "XIneabrcDp4",
         "status": "public",
         "published": "2026-11-28",
-        "views": 27,
+        "views": 34,
         "likes": 1,
         "comments": 0
       },
@@ -805,18 +814,18 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 32,
+    "followers": 33,
     "posts": [
       {
         "title": "Magnet paas laao, compass pagal! 🧲",
         "url": "https://www.instagram.com/reel/DgUp3YxiFoy/",
         "published": "2026-11-29",
-        "likes": 1,
+        "likes": 5,
         "comments": 0,
-        "reach": 20,
-        "views": 70,
-        "saved": 0,
-        "shares": 0
+        "reach": 336,
+        "views": 411,
+        "saved": 4,
+        "shares": 2
       },
       {
         "title": "Lighter mein battery nahi hoti, phir chingari kahan se? 🔥",
@@ -824,7 +833,7 @@
         "published": "2026-11-28",
         "likes": 1,
         "comments": 0,
-        "reach": 113,
+        "reach": 114,
         "views": 135,
         "saved": 0,
         "shares": 0
@@ -835,8 +844,8 @@
         "published": "2026-11-28",
         "likes": 5,
         "comments": 0,
-        "reach": 267,
-        "views": 298,
+        "reach": 285,
+        "views": 312,
         "saved": 2,
         "shares": 1
       },

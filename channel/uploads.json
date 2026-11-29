@@ -911,5 +911,14 @@
     "topic": "Robot that stops at a wall using IR, then fails in sunlight",
     "job": "20261129-164730",
     "postAt": "2026-11-30T15:00"
+  },
+  {
+    "id": "LkiAQXXBHAQ",
+    "meta": "channel/videos/td3-joystick-2-pots.json",
+    "date": "2026-11-29",
+    "status": "approved",
+    "topic": "Potentiometer vs joystick",
+    "job": "20261129-233328",
+    "postAt": "2026-12-01T15:00"
   }
 ]
