@@ -1,32 +1,31 @@
 {
-  "updated": "2026-11-28T23:12",
-  "videos": 40,
-  "summary": "Instagram is where almost all of the audience is: most Hindi videos get 500 to 1,400 views there, while YouTube usually gets under 60. The best performers are short 'sensor doesn't see/hear, it only senses X' explainers (gyro robot, clap switch, DHT11, mic), and the October 'Kaise kaam karta hai?' question videos got no Instagram views at all. Shares come from relatable everyday-myth topics (UV sunburn, soil sensor), while saves come from maker-friendly builds like the gyro robot and clap switch.",
-  "winningPattern": "Maker-relevant sensor or robot subject (clap switch, gyro, DHT11, mic, line follower), with a myth-busting hook such as 'X doesn't do the obvious thing, it only does Y' or a bold claim ('robot falls without gyro'). Titles are Hinglish, 6-10 words, one emoji, and end with #shorts. Posted on Instagram Reels first, since YouTube barely reacts. Videos that tie to a familiar everyday experience (cloudy-day sunburn) get shared, and ones that show a build or demo get saved.",
+  "updated": "2026-11-29T16:47",
+  "videos": 42,
+  "summary": "Instagram is where the channel works: almost every Hindi video there gets 1,000+ views, while YouTube Shorts mostly gets under 100. The best videos use a 'X doesn't do the obvious thing, it does this surprising thing' hook, and early 'Kaise kaam karta hai?' question titles did poorly. Shares and saves come from relatable, practical topics (gyro robot, clap switch, UV sunburn, soil sensor), while generic explainers get almost nothing.",
+  "winningPattern": "Instagram-first Hindi videos about a familiar sensor or gadget, with a myth-busting title like 'X sees/hears/measures nothing, it only does Y' or a curious everyday 'why' (sunburn in clouds, dustbin opens for hand not bag). Short punchy Hinglish, one emoji, a clear surprising claim in the first line, and a relatable situation (robot falling, clap switch, sunburn) that drives saves and shares.",
   "doMore": [
-    "Publish every video to Instagram Reels and treat it as the main platform",
-    "Use the 'doesn't see/hear/touch, only senses X' myth-bust title format",
-    "Open with a bold failure or surprise demo, like a robot falling or a clap switch fooled by a whistle",
-    "Pick topics tied to everyday experiences to earn shares, and demo-able builds to earn saves",
-    "Make follow-ups on proven topics, such as clap switch and gyro, in new angles"
+    "Open with a myth-busting claim: 'X doesn't do Y, it only does Z'",
+    "Pick relatable everyday scenarios (sunburn, clap, robot falling, tap, dustbin) over spec-sheet topics",
+    "Post to Instagram first and treat YouTube as secondary; test a YouTube-specific title/thumbnail",
+    "Make sequels of winners: Clap Switch, gyro/robot balance, UV, line follower variants",
+    "End with a save/share prompt such as 'Save this for your next project' or 'Send to a maker friend'"
   ],
   "stopDoing": [
-    "Generic 'X Kaise Kaam Karta Hai? 🤔' titles, which earned almost nothing",
-    "Posting only to YouTube, which gives near-zero reach",
-    "Making many near-duplicate videos on the same topic (clap switch, PIR) without a new angle"
+    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles, which got near-zero reach",
+    "Posting only to YouTube with nothing on Instagram, and English-only titles like the Arduino Uno one"
   ],
   "nextTopics": [
-    "Gyro vs accelerometer in a self-balancing robot",
-    "Why a photo of a hand fools a PIR sensor",
-    "Ultrasonic sensor fooled by a soft cloth",
-    "LDR light sensor and the shadow of your hand",
-    "Why a phone's compass goes wrong near a magnet"
+    "MPU6050 accelerometer vs gyro: why drones don't flip",
+    "Why LDR street light flickers in fog or cloud",
+    "Ultrasonic sensor fooled by soft cloth or sponge",
+    "IR obstacle sensor fails on black surfaces",
+    "Smoke detector false alarm from steam in bathroom"
   ],
   "bestTimes": {
     "times": [
       "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (39 posts)"
+    "reason": "from our own posts: these hours averaged the most views (41 posts)"
   }
 }

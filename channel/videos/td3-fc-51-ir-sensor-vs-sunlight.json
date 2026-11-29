@@ -1,0 +1,46 @@
+{
+  "file": "out/auto/fc-51-ir-sensor-vs-sunlight.mp4",
+  "title": "Robot andha nahi, dhoop ne blind kiya! FC-51 IR sensor ☀️ #shorts",
+  "description": "Dhoop mein robot deewar se kyun takra gaya? FC-51 toota nahi, bas dhoop ki IR ne use blind kar diya.\n🔦 IR LED invisible light bhejti hai\n📡 Receiver lauti light pakadta hai\n🧠 LM393 comparator threshold se compare karta hai\n☀️ Dhoop 52-55% infrared hai, isliye sensor confuse hota hai\n🛠️ Bahar 38 kHz modulated receiver use karo\nSubscribe karo Echo Lab 3D ke liye, har sensor kholke dekhenge!\n#shorts #FC51 #IRSensor #Arduino #Robotics #ElectronicsHindi #Makers #EchoLab3D\n\nSources:\nhttps://leap-tardate-com.netlify.app/electronics101/ir/fc-51-sensor-module\nhttps://www.aliexpress.com/s/wiki-ssr/article/ir-sensor-module-range\nhttps://en.wikipedia.org/wiki/Sunlight\nhttps://docs.sunfounder.com/projects/umsk/en/latest/01_components_basic/08-component_ir_obstacle.html",
+  "sources": [
+    "https://leap-tardate-com.netlify.app/electronics101/ir/fc-51-sensor-module",
+    "https://www.aliexpress.com/s/wiki-ssr/article/ir-sensor-module-range",
+    "https://en.wikipedia.org/wiki/Sunlight",
+    "https://docs.sunfounder.com/projects/umsk/en/latest/01_components_basic/08-component_ir_obstacle.html",
+    "https://playembedded.org/detecting-obstacle-with-ir-sensor-and-arduino/",
+    "https://microcontrollerslab.com/infrared-sensor-interfacing-arduino/",
+    "https://forum.allaboutcircuits.com/threads/infrared-ir-obstacle-avoidance-sensor-problem.154437/"
+  ],
+  "tags": [
+    "FC-51 IR sensor",
+    "IR obstacle sensor Hindi",
+    "robot dhoop mein fail",
+    "IR sensor sunlight problem",
+    "obstacle avoidance robot",
+    "LM393 comparator",
+    "IR sensor kaise kaam karta hai",
+    "Arduino IR sensor",
+    "IR sensor black object",
+    "38 kHz IR receiver",
+    "robot car sensor",
+    "electronics Hindi",
+    "maker projects India",
+    "Echo Lab 3D",
+    "shorts"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Dhoop mein robot deewar se kyun takra gaya?",
+  "format": "teardown3",
+  "captions": "out/auto/fc-51-ir-sensor-vs-sunlight.srt",
+  "social": {
+    "instagram": "Robot andha nahi hai, dhoop ne use blind kar diya ☀️\nFC-51 IR sensor apni hi light nahi, dhoop ki IR bhi pakadta hai.\nDhoop 52-55% infrared hai, to comparator galat padhta hai.\nBahar ke liye 38 kHz modulated receiver use karo.\nSave karo apne next project ke liye.\nComment mein batao: tumhara robot kahan atka?\n#FC51 #IRSensor #Arduino #RoboticsHindi #EchoLab3D",
+    "tiktok": "Dhoop mein robot deewar se kyun takra gaya? ☀️ FC-51 ka raaz! #FC51 #IRSensor #Arduino #Robotics #EchoLab3D"
+  }
+}

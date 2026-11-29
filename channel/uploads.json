@@ -902,5 +902,14 @@
       "facebook": "https://www.facebook.com/reel/2961640390869772/"
     },
     "postedAt": "2026-11-29T16:21"
+  },
+  {
+    "id": "r5C8zk9bUeI",
+    "meta": "channel/videos/td3-fc-51-ir-sensor-vs-sunlight.json",
+    "date": "2026-11-29",
+    "status": "approved",
+    "topic": "Robot that stops at a wall using IR, then fails in sunlight",
+    "job": "20261129-164730",
+    "postAt": "2026-11-30T15:00"
   }
 ]

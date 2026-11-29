@@ -16,11 +16,6 @@
       "module": ""
     },
     {
-      "topic": "Robot that stops at a wall using IR, then fails in sunlight",
-      "hook": "Dhoop mein ye robot deewar se kyun takra gaya?",
-      "module": "ir"
-    },
-    {
       "topic": "Buzzer that works as a microphone",
       "hook": "Yeh buzzer bajta nahi, sunta bhi hai",
       "module": ""
@@ -170,6 +165,7 @@
     "Earthquake sensor: how a coil feels ground shaking",
     "Phone battery percentage: how the phone measures battery charge",
     "Gas lighter click: how a crystal makes a spark without a battery",
-    "Why a phone's compass goes wrong near a magnet"
+    "Why a phone's compass goes wrong near a magnet",
+    "Robot that stops at a wall using IR, then fails in sunlight"
   ]
 }

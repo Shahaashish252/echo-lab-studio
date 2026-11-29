@@ -4,7 +4,7 @@
   "hook": "Dhoop mein ye robot deewar se kyun takra gaya?",
   "lang": "hi",
   "started": "2026-11-29T16:47:30",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Robot that stops at a wall using IR, then fails in sunlight (open with this hook: \"Dhoop mein ye robot deewar se kyun takra gaya?\")\" (ir, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "ir"
+  "module": "ir",
+  "finished": "2026-11-29T17:06:33",
+  "uploadId": "r5C8zk9bUeI"
 }
