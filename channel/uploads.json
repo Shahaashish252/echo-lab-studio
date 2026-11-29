@@ -892,9 +892,15 @@
     "id": "L7RarfOtAxY",
     "meta": "channel/videos/td3-magnet-vs-phone-compass.json",
     "date": "2026-11-28",
-    "status": "approved",
+    "status": "published",
     "topic": "Why a phone's compass goes wrong near a magnet",
     "job": "20261128-231232",
-    "postAt": "2026-11-29T15:00"
+    "postAt": "2026-11-29T15:00",
+    "published": {
+      "youtube": "2026-11-29",
+      "instagram": "https://www.instagram.com/reel/DgUp3YxiFoy/",
+      "facebook": "https://www.facebook.com/reel/2961640390869772/"
+    },
+    "postedAt": "2026-11-29T16:21"
   }
 ]

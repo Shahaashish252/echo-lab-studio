@@ -43,5 +43,6 @@
   "social": {
     "instagram": "Magnet paas laao, compass pagal! 🧲\nCompass north nahi jaanta, bas total field naapta hai.\nEarth ki field sirf 0.30-0.60 gauss, magnet use easily hara deta hai.\nHMC5883L ko apni jagah par calibrate karo.\nSave karo apne next Arduino build ke liye!\nComment mein batao: tumhara compass kahan bigda?\n#compass #arduino #HMC5883L #electronics #echolab3d",
     "tiktok": "Magnet paas laao, compass pagal ho jata hai 🧲 Earth ki field sirf 0.30-0.60 gauss! #compass #arduino #electronics #maker #shorts"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/magnet-vs-phone-compass.cover.jpg"
 }
