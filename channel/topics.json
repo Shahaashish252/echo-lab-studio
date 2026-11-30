@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Ultrasonic sensor and bats myth",
+      "hook": "Ultrasonic sensor awaaz nahi sunta, sirf echo ka time napta hai"
+    },
+    {
+      "topic": "Accelerometer in phone screen rotation",
+      "hook": "Phone ko upar-neeche nahi pata, bas gravity ka dhakka mehsoos hota hai"
+    },
+    {
+      "topic": "Why a robot without an encoder drives crooked",
+      "hook": "Ye robot seedha nahi chalta, kyunki motor ko ginti nahi aati"
+    },
+    {
+      "topic": "Light sensor (LDR) and cloudy day",
+      "hook": "LDR roshni nahi dekhta, sirf apna resistance badalta hai"
+    },
+    {
+      "topic": "Smartwatch heart rate and green light",
+      "hook": "Smartwatch dil nahi sunta, sirf khoon ka rang padhta hai"
+    },
+    {
       "topic": "Why a robot drifts without a gyro",
       "hook": "Ye robot seedha kyun nahi chalta? Gyro ka kasoor!",
       "module": ""

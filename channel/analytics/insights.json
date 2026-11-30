@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-30T18:13",
+  "updated": "2026-12-01T04:18",
   "videos": 43,
-  "summary": "Instagram is where this channel grows: almost every Reel there gets 150 to 1,400 views, while YouTube Shorts mostly get under 60 views. The best videos use a 'X doesn't do what you think, it actually does Y' hook about a familiar device or sensor, and they get the most likes, saves and shares. Plain 'How does X work?' question titles and the English video got little or nothing, and many older videos were never posted to Instagram.",
-  "winningPattern": "Hindi Reels on Instagram about a familiar sensor or gadget (gyro, mic, clap switch, DHT11, breathalyzer, UV sensor), with a myth-busting title: 'X doesn't do [obvious thing], it only does [surprising thing]'. Titles are short, use Hinglish, and end with one emoji. Robot and relatable-problem angles (robot falls without gyro, sunburn on cloudy days) get the most saves and shares. YouTube only does well for older, broader hooks like PIR, clap switch and line follower.",
+  "summary": "Instagram is where almost all the audience is: most Hindi videos get 500 to 1,400 views there, while YouTube Shorts mostly stay under 100 views (only the first few October videos reached 400 to 680). The best videos use a surprising 'this sensor doesn't do what you think, it only does X' statement, and the strongest saves and shares come from myth-busting science facts (UV sensor, soil sensor, gyro robot). Generic 'How does X work? 🤔' question titles and the October batch posted only to YouTube earn almost nothing.",
+  "winningPattern": "Short Hindi (Hinglish) videos on one sensor or everyday gadget, with a myth-busting title 'X doesn't do [obvious thing], it only does [real thing]' (e.g. 'Compass North nahi jaanta, bas field jodta hai'), often with a robot or relatable daily-life angle (sunburn, clap, dustbin). Posted to Instagram Reels first, with 1 or 2 fire/robot/mic emojis and #shorts. Shares spike when the fact corrects a common belief (UV through clouds, soil sensor), and saves spike for how-it-works robot or sensor explainers (gyro robot, DHT11).",
   "doMore": [
-    "Post every new video on Instagram Reels first, then on YouTube Shorts",
-    "Use the 'X doesn't do A, it only does B' hook, or a 'why does this strange thing happen?' hook",
-    "Pick everyday gadgets and robot problems people recognize (gyro, sunburn, clap, mic)",
-    "End with a clear save or share prompt, like 'send this to a friend building a robot', since shares and saves drive the biggest hits",
-    "Repost the old YouTube-only winners (PIR, clap switch) to Instagram with a myth-busting title"
+    "Post every video to Instagram Reels first, and cross-post to YouTube only if it fits there too",
+    "Use the 'X doesn't do [obvious thing], only does [real thing]' title and open with the misconception in the first line",
+    "Pick everyday situations people have felt themselves (sunburn on cloudy days, clapping, bin lids) and link them to a sensor",
+    "Make robot-failure or 'robot falls without this part' videos, since the gyro robot got the most saves",
+    "End with a shareable line or a 'save this for your project' prompt to lift shares and saves"
   ],
   "stopDoing": [
-    "Stop 'Kaise Kaam Karta Hai? 🤔' question titles; they all got under 80 views",
-    "Stop posting on YouTube only; 15 videos got zero Instagram views",
-    "Stop making near-duplicate videos on the same topic (clap switch, IR sensor, smoke alarm) within weeks"
+    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprising claim",
+    "Posting only to YouTube; the October videos with zero Instagram numbers got almost no reach",
+    "Making many near-duplicate videos on the same sensor (clap switch, IR, PIR) within weeks"
   ],
   "nextTopics": [
-    "Accelerometer in phone",
-    "Why a robot drifts without a gyro",
-    "Ultrasonic sensor fooled by soft cloth",
-    "Buzzer vs speaker",
-    "Why a touch sensor works through glass"
+    "Ultrasonic sensor and bats myth",
+    "Accelerometer in phone screen rotation",
+    "Why a robot without an encoder drives crooked",
+    "Light sensor (LDR) and cloudy day",
+    "Smartwatch heart rate and green light"
   ],
   "bestTimes": {
     "times": [

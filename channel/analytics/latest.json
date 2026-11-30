@@ -1,15 +1,24 @@
 {
-  "updated": "30 Nov 2026, 18:32",
+  "updated": "01 Dec 2026, 04:18",
   "youtube": {
     "subs": 8,
-    "views": 4536,
+    "views": 4541,
     "videos": [
+      {
+        "title": "Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts",
+        "id": "-aqszly0XkQ",
+        "status": "private",
+        "published": "2026-11-30",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Robot andha nahi, dhoop ne blind kiya! FC-51 IR sensor ☀️ #shorts",
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 0,
+        "views": 10,
         "likes": 0,
         "comments": 0
       },
@@ -45,7 +54,7 @@
         "id": "XIneabrcDp4",
         "status": "public",
         "published": "2026-11-28",
-        "views": 36,
+        "views": 37,
         "likes": 1,
         "comments": 0
       },
@@ -342,7 +351,7 @@
         "id": "ZzilLf1hScY",
         "status": "public",
         "published": "2026-11-01",
-        "views": 202,
+        "views": 203,
         "likes": 1,
         "comments": 0
       },
@@ -558,7 +567,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 581,
+        "views": 583,
         "likes": 9,
         "comments": 2
       },
@@ -663,12 +672,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-02",
-        "views": 190,
-        "minutes": 22,
-        "subs": 2
-      },
       {
         "day": "2026-11-03",
         "views": 82,
@@ -818,6 +821,12 @@
         "views": 8,
         "minutes": 0,
         "subs": 0
+      },
+      {
+        "day": "2026-11-28",
+        "views": 33,
+        "minutes": 2,
+        "subs": 0
       }
     ]
   },
@@ -829,10 +838,10 @@
         "title": "Robot andha nahi hai, dhoop ne use blind kar diya ☀️",
         "url": "https://www.instagram.com/reel/DgXHrUyOZl5/",
         "published": "2026-11-30",
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "reach": 121,
-        "views": 136,
+        "reach": 124,
+        "views": 143,
         "saved": 0,
         "shares": 0
       },
@@ -842,8 +851,8 @@
         "published": "2026-11-29",
         "likes": 11,
         "comments": 0,
-        "reach": 782,
-        "views": 918,
+        "reach": 788,
+        "views": 923,
         "saved": 6,
         "shares": 3
       },
@@ -864,8 +873,8 @@
         "published": "2026-11-28",
         "likes": 5,
         "comments": 0,
-        "reach": 286,
-        "views": 313,
+        "reach": 287,
+        "views": 314,
         "saved": 2,
         "shares": 2
       },
