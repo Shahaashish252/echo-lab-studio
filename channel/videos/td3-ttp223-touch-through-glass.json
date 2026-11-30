@@ -1,0 +1,42 @@
+{
+  "file": "out/auto/ttp223-touch-through-glass.mp4",
+  "title": "Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts",
+  "description": "Touch sensor chhoone se nahi chalta, ungli ke electric field se chalta hai.\nGlass ke upar se bhi kaise pakadta hai? Dekho TTP223 ka asli raaz.\n🔍 Copper pad ek chhota capacitor hai\n🖐️ Ungli aate hi capacitance badhta hai\n📏 Mota cover matlab kam sensitivity\n🧪 0 to 50 pF se sensitivity tune karo\nSubscribe karo Echo Lab 3D for more kholke dekho videos!\n#shorts #TTP223 #touchsensor #arduino #electronics #diy #makers #echolab3d\n\nSources:\nhttps://components101.com/ics/ttp223-single-channel-touch-detector-ic\nhttps://hackaday.com/2026/10/09/getting-to-know-the-tp223-capacitive-touch-sensor/\nhttps://www.allaboutcircuits.com/technical-articles/introduction-to-capacitive-touch-sensing/\nhttps://en.wikipedia.org/wiki/Capacitive_sensing",
+  "sources": [
+    "https://components101.com/ics/ttp223-single-channel-touch-detector-ic",
+    "https://hackaday.com/2026/10/09/getting-to-know-the-tp223-capacitive-touch-sensor/",
+    "https://www.allaboutcircuits.com/technical-articles/introduction-to-capacitive-touch-sensing/",
+    "https://en.wikipedia.org/wiki/Capacitive_sensing",
+    "https://robocraze.com/blogs/post/ttp223-touch-sensor-arduino-guide"
+  ],
+  "tags": [
+    "TTP223",
+    "touch sensor kaise kaam karta hai",
+    "capacitive touch sensor",
+    "touch sensor through glass",
+    "TTP223 arduino",
+    "capacitive sensing hindi",
+    "touch sensor hindi",
+    "TTP223 toggle mode",
+    "TTP223 sensitivity",
+    "electronics for beginners hindi",
+    "arduino sensors hindi",
+    "touch sensor false trigger",
+    "how touch sensor works"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Touch sensor chhoone se nahi, ungli ke charge se",
+  "format": "teardown3",
+  "captions": "out/auto/ttp223-touch-through-glass.srt",
+  "social": {
+    "instagram": "Touch sensor ko touch nahi chahiye! ⚡\nYeh ungli ke charge se chalta hai.\nCopper pad ek capacitor hai, ungli aate hi capacitance badhta hai.\nIsiliye glass ke upar se bhi kaam karta hai.\nSave karo, kisi maker dost ko bhejo.\nComment mein batao: tumne kaun sa cover test kiya?\n#TTP223 #touchsensor #arduino #electronics #echolab3d",
+    "tiktok": "Touch sensor ungli ke charge se chalta hai, glass ke through bhi! ⚡ #TTP223 #touchsensor #arduino #electronics #echolab3d"
+  }
+}

@@ -4,7 +4,7 @@
   "hook": "Touch sensor chhoone se nahi, ungli ke charge se chalta hai",
   "lang": "hi",
   "started": "2026-11-30T18:13:38",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Why a touch sensor works through glass (open with this hook: \"Touch sensor chhoone se nahi, ungli ke charge se chalta hai\")\" (touch, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "touch"
+  "module": "touch",
+  "finished": "2026-11-30T18:32:30",
+  "uploadId": "-aqszly0XkQ"
 }

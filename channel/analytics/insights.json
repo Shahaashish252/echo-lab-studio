@@ -1,32 +1,32 @@
 {
-  "updated": "2026-11-29T23:33",
-  "videos": 42,
-  "summary": "Instagram is where almost all the audience is: most Hindi videos get 1,000+ views there, while YouTube Shorts mostly stay under 100 views. The best videos use a surprising 'this sensor does not do what you think' hook on a familiar object (gyro robot, clap switch, DHT11, mic), and the ones people share or save are the most valuable. The older generic 'Kaise Kaam Karta Hai? 🤔' question videos from October got almost no reach and were never posted to Instagram.",
-  "winningPattern": "A familiar sensor or gadget (robot, clap switch, DHT11, mic, UV, PIR) paired with a contradiction hook like 'X doesn't do Y, it only does Z' or 'Without X, this robot falls'. Titles are short Hinglish with one emoji and a concrete object, not a generic question. Post on Instagram Reels first (and YouTube too), since Instagram gives 10-50x more views. Videos with a relatable everyday angle (sunburn on cloudy days, robot falling) earn shares and saves; tool-style sensors alone earn mostly likes.",
+  "updated": "2026-11-30T18:13",
+  "videos": 43,
+  "summary": "Instagram is where this channel grows: almost every Reel there gets 150 to 1,400 views, while YouTube Shorts mostly get under 60 views. The best videos use a 'X doesn't do what you think, it actually does Y' hook about a familiar device or sensor, and they get the most likes, saves and shares. Plain 'How does X work?' question titles and the English video got little or nothing, and many older videos were never posted to Instagram.",
+  "winningPattern": "Hindi Reels on Instagram about a familiar sensor or gadget (gyro, mic, clap switch, DHT11, breathalyzer, UV sensor), with a myth-busting title: 'X doesn't do [obvious thing], it only does [surprising thing]'. Titles are short, use Hinglish, and end with one emoji. Robot and relatable-problem angles (robot falls without gyro, sunburn on cloudy days) get the most saves and shares. YouTube only does well for older, broader hooks like PIR, clap switch and line follower.",
   "doMore": [
-    "Post every video to Instagram Reels first and cross-post to YouTube, since many YouTube-only videos got under 30 views",
-    "Open with a 'does not do X, only does Y' contradiction on a gadget people know, or a 'without this, it fails' hook like the gyro robot",
-    "Pick relatable everyday-life angles (sunburn, alcohol, battery, safety) that drive shares, and end with a useful takeaway that drives saves",
-    "Make follow-ups to winners: clap switch, gyro/robot, mic/speaker, DHT11 and robot series, since the audience already responds to them",
-    "Keep titles short with one concrete object and one emoji, and test a stronger first-second visual of the failure or surprise"
+    "Post every new video on Instagram Reels first, then on YouTube Shorts",
+    "Use the 'X doesn't do A, it only does B' hook, or a 'why does this strange thing happen?' hook",
+    "Pick everyday gadgets and robot problems people recognize (gyro, sunburn, clap, mic)",
+    "End with a clear save or share prompt, like 'send this to a friend building a robot', since shares and saves drive the biggest hits",
+    "Repost the old YouTube-only winners (PIR, clap switch) to Instagram with a myth-busting title"
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' titles on common devices (taps, doors, smoke alarms, street lights), which got almost no views",
-    "Publishing YouTube-only videos with no Instagram version",
-    "Repeating near-identical topics (three clap switch videos, many PIR/IR/smoke variations) since later ones perform far worse than the first"
+    "Stop 'Kaise Kaam Karta Hai? 🤔' question titles; they all got under 80 views",
+    "Stop posting on YouTube only; 15 videos got zero Instagram views",
+    "Stop making near-duplicate videos on the same topic (clap switch, IR sensor, smoke alarm) within weeks"
   ],
   "nextTopics": [
-    "Accelerometer in a phone and why screen rotates",
-    "Robot without ultrasonic sensor crashing",
-    "Speaker works as a microphone",
-    "Why a cloudy day still burns eyes/skin: IR vs visible light in cameras",
-    "Smoke detector fooled by steam"
+    "Accelerometer in phone",
+    "Why a robot drifts without a gyro",
+    "Ultrasonic sensor fooled by soft cloth",
+    "Buzzer vs speaker",
+    "Why a touch sensor works through glass"
   ],
   "bestTimes": {
     "times": [
       "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (41 posts)"
+    "reason": "from our own posts: these hours averaged the most views (42 posts)"
   }
 }

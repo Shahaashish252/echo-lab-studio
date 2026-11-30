@@ -1,13 +1,13 @@
 {
   "queue": [
     {
-      "topic": "Why you get tanned or burnt in AC rooms near windows",
-      "hook": "Khidki ke paas baithe ho? Tab bhi sunburn hoga",
+      "topic": "Why a robot drifts without a gyro",
+      "hook": "Ye robot seedha kyun nahi chalta? Gyro ka kasoor!",
       "module": ""
     },
     {
-      "topic": "Robot that falls without a gyro, part 2",
-      "hook": "Is robot ko gyro nahi diya, dekho kya hua 🤖",
+      "topic": "Why you get tanned or burnt in AC rooms near windows",
+      "hook": "Khidki ke paas baithe ho? Tab bhi sunburn hoga",
       "module": ""
     },
     {
@@ -162,6 +162,7 @@
     "Gas lighter click: how a crystal makes a spark without a battery",
     "Why a phone's compass goes wrong near a magnet",
     "Robot that stops at a wall using IR, then fails in sunlight",
-    "Potentiometer vs joystick"
+    "Potentiometer vs joystick",
+    "Why a touch sensor works through glass"
   ]
 }
