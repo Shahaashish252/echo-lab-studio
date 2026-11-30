@@ -11,3 +11,76 @@
   Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading piper-tts (32.6MiB)
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 17ms
+[0;93m2026-11-30 18:15:17.103457575 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.85s  टच सेंसर छूने से नहीं, उंगली के चार्ज से चलता है
+  a2    2.86s  टी टी पी दो दो तीन, दो से पाँच वोल्ट
+  a3    2.47s  यह तांबे का पैड ही असली सेंसर है
+  a4    3.69s  यह पैड आसपास के साथ एक छोटा कैपेसिटर बनाता है
+  a5    4.43s  बाहरी कैपेसिटर शून्य से पचास पिको फैराड, सेंसिटिविटी सेट करे
+  a6    3.36s  पीछे आई सी हर चार सेकंड में खुद रीकैलिब्रेट होती है
+  b1    3.12s  आई सी पैड का बेसलाइन कैपेसिटेंस याद रखती है
+  b2    4.72s  उंगली आई, शरीर वर्चुअल ग्राउंड बना, पानी से डाइइलेक्ट्रिक अस्सी
+  b3    2.84s  कैपेसिटेंस बढ़ा, तो क्यू आउटपुट हाई हो गया
+  b4    4.40s  इलेक्ट्रिक फील्ड शीशे से गुज़रती है, इसलिए उंगली पकड़ी जाती है
+  b5    3.71s  बेसलाइन से ज़्यादा बढ़ा तो टच, मोटा कवर मतलब कमज़ोर
+  b6    3.07s  लो पावर मोड में रिस्पॉन्स दो सौ बीस मिलीसेकंड
+  c1    3.66s  दो से पाँच वोल्ट, करंट सिर्फ़ डेढ़ माइक्रो एम्पियर
+  c2    3.89s  टच बटन, अप्लायंस कंट्रोल, और ग्लास के पीछे पैनल
+  c3    2.81s  दस्ताने और पानी इसे गड़बड़ा देते हैं
+  c4    5.22s  कितना मोटा ग्लास? अपना कवर टेस्ट करो, शून्य से पचास पिको फैराड ट्यून करो
+  c5    3.52s  सेव करो, कमेंट में बताओ कौन सा कवर टेस्ट किया
+  voice (Piper pratham, local) 61.6s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-11-30 18:15:21.527886211 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  a1    3.68s  टच सेंसर छूने से नहीं, उंगली के चार्ज से चलता है
+  a2    2.88s  टी टी पी दो दो तीन, दो से पाँच वोल्ट
+  a3    2.33s  यह तांबे का पैड ही असली सेंसर है
+  a4    3.72s  यह पैड आसपास के साथ एक छोटा कैपेसिटर बनाता है
+  a5    4.39s  बाहरी कैपेसिटर शून्य से पचास पिको फैराड, सेंसिटिविटी सेट करे
+  a6    3.19s  पीछे आई सी हर चार सेकंड में खुद रीकैलिब्रेट होती है
+  b1    3.03s  आई सी पैड का बेसलाइन कैपेसिटेंस याद रखती है
+  b2    4.54s  उंगली आई, शरीर वर्चुअल ग्राउंड बना, पानी से डाइइलेक्ट्रिक अस्सी
+  b3    2.84s  कैपेसिटेंस बढ़ा, तो क्यू आउटपुट हाई हो गया
+  b4    4.21s  इलेक्ट्रिक फील्ड शीशे से गुज़रती है, इसलिए उंगली पकड़ी जाती है
+  b5    3.63s  बेसलाइन से ज़्यादा बढ़ा तो टच, मोटा कवर मतलब कमज़ोर
+  b6    3.02s  लो पावर मोड में रिस्पॉन्स दो सौ बीस मिलीसेकंड
+  c1    3.71s  दो से पाँच वोल्ट, करंट सिर्फ़ डेढ़ माइक्रो एम्पियर
+  c2    3.67s  टच बटन, अप्लायंस कंट्रोल, और ग्लास के पीछे पैनल
+  c3    2.59s  दस्ताने और पानी इसे गड़बड़ा देते हैं
+  c4    5.00s  कितना मोटा ग्लास? अपना कवर टेस्ट करो, शून्य से पचास पिको फैराड ट्यून करो
+  c5    3.48s  सेव करो, कमेंट में बताओ कौन सा कवर टेस्ट किया
+  voice (Piper pratham, local) 59.9s at length 1.0
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-11-30 18:15:25.212259366 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  a1    3.60s  टच सेंसर छूने से नहीं, उंगली के चार्ज से चलता है
+  a2    3.06s  टी टी पी दो दो तीन, दो से पाँच वोल्ट
+  a3    2.40s  यह तांबे का पैड ही असली सेंसर है
+  a4    3.63s  यह पैड आसपास के साथ एक छोटा कैपेसिटर बनाता है
+  a5    4.17s  बाहरी कैपेसिटर शून्य से पचास पिको फैराड, सेंसिटिविटी सेट करे
+  a6    3.17s  पीछे आई सी हर चार सेकंड में खुद रीकैलिब्रेट होती है
+  b1    2.97s  आई सी पैड का बेसलाइन कैपेसिटेंस याद रखती है
+  b2    4.28s  उंगली आई, शरीर वर्चुअल ग्राउंड बना, पानी से डाइइलेक्ट्रिक अस्सी
+  b3    2.76s  कैपेसिटेंस बढ़ा, तो क्यू आउटपुट हाई हो गया
+  b4    4.11s  इलेक्ट्रिक फील्ड शीशे से गुज़रती है, इसलिए उंगली पकड़ी जाती है
+  b5    3.80s  बेसलाइन से ज़्यादा बढ़ा तो टच, मोटा कवर मतलब कमज़ोर
+  b6    2.92s  लो पावर मोड में रिस्पॉन्स दो सौ बीस मिलीसेकंड
+  c1    3.31s  दो से पाँच वोल्ट, करंट सिर्फ़ डेढ़ माइक्रो एम्पियर
+  c2    3.63s  टच बटन, अप्लायंस कंट्रोल, और ग्लास के पीछे पैनल
+  c3    2.66s  दस्ताने और पानी इसे गड़बड़ा देते हैं
+  c4    4.89s  कितना मोटा ग्लास? अपना कवर टेस्ट करो, शून्य से पचास पिको फैराड ट्यून करो
+  c5    3.44s  सेव करो, कमेंट में बताओ कौन सा कवर टेस्ट किया
+  voice (Piper pratham, local) 58.8s at length 0.95
+
+== 3D model + drawings (render tools)
