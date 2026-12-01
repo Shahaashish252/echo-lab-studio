@@ -1,32 +1,31 @@
 {
-  "updated": "2026-12-01T04:18",
-  "videos": 43,
-  "summary": "Instagram is where almost all the audience is: most Hindi videos get 500 to 1,400 views there, while YouTube Shorts mostly stay under 100 views (only the first few October videos reached 400 to 680). The best videos use a surprising 'this sensor doesn't do what you think, it only does X' statement, and the strongest saves and shares come from myth-busting science facts (UV sensor, soil sensor, gyro robot). Generic 'How does X work? 🤔' question titles and the October batch posted only to YouTube earn almost nothing.",
-  "winningPattern": "Short Hindi (Hinglish) videos on one sensor or everyday gadget, with a myth-busting title 'X doesn't do [obvious thing], it only does [real thing]' (e.g. 'Compass North nahi jaanta, bas field jodta hai'), often with a robot or relatable daily-life angle (sunburn, clap, dustbin). Posted to Instagram Reels first, with 1 or 2 fire/robot/mic emojis and #shorts. Shares spike when the fact corrects a common belief (UV through clouds, soil sensor), and saves spike for how-it-works robot or sensor explainers (gyro robot, DHT11).",
+  "updated": "2026-12-02T01:42",
+  "videos": 44,
+  "summary": "Instagram is where almost all the audience is: most Hindi videos get 500 to 1,400 views there, while YouTube Shorts mostly get under 60 views. The best performers use a surprising 'X doesn't do the obvious thing, it actually does Y' statement about everyday sensors, and a few earn real saves and shares (gyro robot, UV sensor, soil sensor). Plain 'How does X work? 🤔' question titles, early English content and videos never posted to Instagram did poorly.",
+  "winningPattern": "Short Hindi Reels on Instagram about a familiar sensor or gadget (gyro, DHT11, mic, UV, joystick, breathalyzer), titled as a myth-busting contrast: '[Thing] doesn't do [obvious thing], it only does [real mechanism]' with one emoji. A visible robot or concrete everyday scenario (cloudy-day sunburn, robot falling) gets saves and shares, while the contrast hook alone gets views and likes.",
   "doMore": [
-    "Post every video to Instagram Reels first, and cross-post to YouTube only if it fits there too",
-    "Use the 'X doesn't do [obvious thing], only does [real thing]' title and open with the misconception in the first line",
-    "Pick everyday situations people have felt themselves (sunburn on cloudy days, clapping, bin lids) and link them to a sensor",
-    "Make robot-failure or 'robot falls without this part' videos, since the gyro robot got the most saves",
-    "End with a shareable line or a 'save this for your project' prompt to lift shares and saves"
+    "Post every video to Instagram first, since the ones that were YouTube-only got almost no reach",
+    "Keep the 'doesn't X, only Y' contrast title and name a specific module or everyday object",
+    "Start from a relatable puzzle or failure, like sunburn under clouds or a robot falling, to earn shares and saves",
+    "Add a save-worthy payoff such as a pin diagram, formula or one-line takeaway at the end",
+    "Remake the top 'clap switch' and 'PIR' topics with new angles, since the audience clearly likes them"
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprising claim",
-    "Posting only to YouTube; the October videos with zero Instagram numbers got almost no reach",
-    "Making many near-duplicate videos on the same sensor (clap switch, IR, PIR) within weeks"
+    "Generic 'Kaise kaam karta hai? 🤔' question titles with no surprising claim",
+    "Posting English or YouTube-only videos, and repeating near-duplicate topics like IR sensor or smoke alarm"
   ],
   "nextTopics": [
-    "Ultrasonic sensor and bats myth",
-    "Accelerometer in phone screen rotation",
-    "Why a robot without an encoder drives crooked",
-    "Light sensor (LDR) and cloudy day",
-    "Smartwatch heart rate and green light"
+    "Accelerometer vs gyroscope in a phone",
+    "Ultrasonic sensor fooled by soft cloth",
+    "LDR light sensor in street lights",
+    "Touch sensor TTP223 and body capacitance",
+    "Heart rate sensor in smartwatch"
   ],
   "bestTimes": {
     "times": [
       "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (42 posts)"
+    "reason": "from our own posts: these hours averaged the most views (43 posts)"
   }
 }

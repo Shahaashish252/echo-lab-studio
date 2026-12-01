@@ -942,5 +942,14 @@
     "topic": "Why a touch sensor works through glass",
     "job": "20261130-181338",
     "postAt": "2026-12-02T15:00"
+  },
+  {
+    "id": "mqKvf9x6PYw",
+    "meta": "channel/videos/td3-encoder-robot-seedha-kyun-nahi.json",
+    "date": "2026-12-02",
+    "status": "approved",
+    "topic": "Why a robot without an encoder drives crooked",
+    "job": "20261202-014300",
+    "postAt": "2026-12-03T15:00"
   }
 ]

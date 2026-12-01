@@ -1,9 +1,18 @@
 {
-  "updated": "01 Dec 2026, 04:18",
+  "updated": "02 Dec 2026, 02:05",
   "youtube": {
     "subs": 8,
-    "views": 4541,
+    "views": 4564,
     "videos": [
+      {
+        "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️ #shorts",
+        "id": "LkiAQXXBHAQ",
+        "status": "public",
+        "published": "2026-12-01",
+        "views": 14,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts",
         "id": "-aqszly0XkQ",
@@ -18,16 +27,7 @@
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 10,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️ #shorts",
-        "id": "LkiAQXXBHAQ",
-        "status": "private",
-        "published": "2026-11-29",
-        "views": 0,
+        "views": 32,
         "likes": 0,
         "comments": 0
       },
@@ -72,7 +72,7 @@
         "id": "ycy4OrfFDTU",
         "status": "public",
         "published": "2026-11-23",
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 0
       },
@@ -99,7 +99,7 @@
         "id": "bdsbTntxpVg",
         "status": "public",
         "published": "2026-11-20",
-        "views": 44,
+        "views": 45,
         "likes": 1,
         "comments": 0
       },
@@ -567,7 +567,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 583,
+        "views": 584,
         "likes": 9,
         "comments": 2
       },
@@ -672,12 +672,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-03",
-        "views": 82,
-        "minutes": 12,
-        "subs": 0
-      },
       {
         "day": "2026-11-04",
         "views": 96,
@@ -827,6 +821,12 @@
         "views": 33,
         "minutes": 2,
         "subs": 0
+      },
+      {
+        "day": "2026-11-29",
+        "views": 14,
+        "minutes": 2,
+        "subs": 1
       }
     ]
   },
@@ -835,13 +835,24 @@
     "followers": 33,
     "posts": [
       {
+        "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️",
+        "url": "https://www.instagram.com/reel/DgZ4jgFs_Cu/",
+        "published": "2026-12-01",
+        "likes": 23,
+        "comments": 0,
+        "reach": 1086,
+        "views": 1188,
+        "saved": 3,
+        "shares": 0
+      },
+      {
         "title": "Robot andha nahi hai, dhoop ne use blind kar diya ☀️",
         "url": "https://www.instagram.com/reel/DgXHrUyOZl5/",
         "published": "2026-11-30",
         "likes": 2,
         "comments": 0,
-        "reach": 124,
-        "views": 143,
+        "reach": 125,
+        "views": 144,
         "saved": 0,
         "shares": 0
       },
@@ -851,8 +862,8 @@
         "published": "2026-11-29",
         "likes": 11,
         "comments": 0,
-        "reach": 788,
-        "views": 923,
+        "reach": 791,
+        "views": 925,
         "saved": 6,
         "shares": 3
       },
@@ -862,8 +873,8 @@
         "published": "2026-11-28",
         "likes": 1,
         "comments": 0,
-        "reach": 114,
-        "views": 135,
+        "reach": 115,
+        "views": 136,
         "saved": 0,
         "shares": 0
       },
@@ -873,7 +884,7 @@
         "published": "2026-11-28",
         "likes": 5,
         "comments": 0,
-        "reach": 287,
+        "reach": 289,
         "views": 314,
         "saved": 2,
         "shares": 2
@@ -1096,17 +1107,6 @@
         "reach": 1073,
         "views": 1201,
         "saved": 12,
-        "shares": 1
-      },
-      {
-        "title": "Robot ko dimaag nahi, phir bhi line pakadta hai 🤖",
-        "url": "https://www.instagram.com/reel/DfHNfgYITS4/",
-        "published": "2026-10-30",
-        "likes": 19,
-        "comments": 0,
-        "reach": 1093,
-        "views": 1262,
-        "saved": 3,
         "shares": 1
       }
     ]

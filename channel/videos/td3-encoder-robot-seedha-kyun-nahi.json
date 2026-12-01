@@ -1,0 +1,43 @@
+{
+  "file": "out/auto/encoder-robot-seedha-kyun-nahi.mp4",
+  "title": "Encoder robot ko seedha nahi chalata, sirf ginti karta hai 🤖 #shorts",
+  "description": "Robot seedha kyun nahi chalta? Motor ko ginti nahi aati!\nSlot encoder sirf slots ginta hai, code pahiyon ko barabar karta hai.\n🔦 IR LED aur phototransistor ka U gap\n🧠 LM393 comparator saaf HIGH/LOW deta hai\n📐 20 slot = 18° per pulse\n⚙️ Pulse ÷ 20 = rev/s\nSubscribe karo Echo Lab 3D ke liye!\n#shorts #encoder #LM393 #robotics #arduino #electronics #hindi\n\nSources:\nhttps://x2robotics.ca/slot-type-ir-optocoupler-speed-sensor-module-lm393-chip\nhttps://docs.sunfounder.com/projects/ultimate-sensor-kit/en/latest/components_basic/18-component_speed.html\nhttps://dronebotworkshop.com/robot-car-with-speed-sensors/\nhttps://en.wikipedia.org/wiki/Rotary_encoder",
+  "sources": [
+    "https://x2robotics.ca/slot-type-ir-optocoupler-speed-sensor-module-lm393-chip",
+    "https://docs.sunfounder.com/projects/ultimate-sensor-kit/en/latest/components_basic/18-component_speed.html",
+    "https://dronebotworkshop.com/robot-car-with-speed-sensors/",
+    "https://en.wikipedia.org/wiki/Rotary_encoder",
+    "https://en.wikipedia.org/wiki/Odometry",
+    "https://hades.mech.northwestern.edu/index.php/Optointerrupter"
+  ],
+  "tags": [
+    "optical encoder kaise kaam karta hai",
+    "slot speed sensor LM393",
+    "robot seedha nahi chalta",
+    "encoder arduino hindi",
+    "LM393 speed sensor",
+    "wheel encoder robot car",
+    "odometry basics",
+    "motor speed sensor",
+    "robot curve kyun hota hai",
+    "pulse counting interrupt",
+    "arduino robot car hindi",
+    "echo lab 3d",
+    "electronics hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Ye robot seedha nahi chalta, motor ko ginti nahi aati",
+  "format": "teardown3",
+  "captions": "out/auto/encoder-robot-seedha-kyun-nahi.srt",
+  "social": {
+    "instagram": "Encoder robot ko seedha nahi chalata 🤖\nWo sirf slots ginta hai, 0 aur 1 mein.\nCode dono pahiyon ki ginti milakar veer theek karta hai.\n20 slot = 18° per pulse. Save karo!\nComment mein batao: tumhara robot kis taraf mudta hai?\n#encoder #LM393 #robotics #arduino #electronicshindi",
+    "tiktok": "Robot seedha kyun nahi chalta? Motor ko ginti nahi aati 🤖 #encoder #robotics #arduino #LM393 #electronics"
+  }
+}
