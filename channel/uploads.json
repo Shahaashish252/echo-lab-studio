@@ -922,10 +922,17 @@
     "id": "LkiAQXXBHAQ",
     "meta": "channel/videos/td3-joystick-2-pots.json",
     "date": "2026-11-29",
-    "status": "approved",
+    "status": "published",
     "topic": "Potentiometer vs joystick",
     "job": "20261129-233328",
-    "postAt": "2026-12-01T15:00"
+    "postAt": "2026-12-01T15:00",
+    "published": {
+      "youtube": "2026-12-01",
+      "instagram": "https://www.instagram.com/reel/DgZ4jgFs_Cu/",
+      "instagram_story": "18019254302987562",
+      "facebook": "https://www.facebook.com/reel/1526892580507163/"
+    },
+    "postedAt": "2026-12-01T17:07"
   },
   {
     "id": "-aqszly0XkQ",
