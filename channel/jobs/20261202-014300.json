@@ -1,0 +1,16 @@
+{
+  "id": "20261202-014300",
+  "topic": "Why a robot without an encoder drives crooked",
+  "hook": "Ye robot seedha nahi chalta, kyunki motor ko ginti nahi aati",
+  "lang": "hi",
+  "started": "2026-12-02T01:43:00",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Why a robot without an encoder drives crooked (open with this hook: \"Ye robot seedha nahi chalta, kyunki motor ko ginti nahi aati\")\" (optical_encoder, Claude)",
+      "at": "2026-12-02T01:43:00"
+    }
+  ],
+  "format": "teardown3",
+  "module": "optical_encoder"
+}
