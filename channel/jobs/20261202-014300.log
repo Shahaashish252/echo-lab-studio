@@ -12,3 +12,56 @@
   Encoder robot ko seedha nahi chalata, sirf ginti karta hai 🤖 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (32.6MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 10ms
+[0;93m2026-12-02 01:47:01.897849301 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.80s  ये रोबोट सीधा नहीं चलता, क्योंकि मोटर को गिनती नहीं आती
+  a2    3.04s  स्लॉट एनकोडर: तीन पॉइंट तीन से पाँच वोल्ट
+  a3    4.36s  यू गैप में एक तरफ एल ई डी, दूसरी तरफ फोटोट्रांजिस्टर
+  a4    4.34s  गैप सिर्फ पाँच मिलीमीटर चौड़ा है, डिस्क इसी में घूमती है
+  a5    3.71s  एल एम तीन नौ तीन कंपेरेटर कमज़ोर सिग्नल साफ़ करता है
+  a6    2.91s  थ्रेशोल्ड से तुलना करके साफ़ हाई या लो देता है
+  b1    2.30s  स्लॉट खुला हो, तो आउटपुट लो।
+  b2    2.87s  डिस्क का ठोस हिस्सा बीम रोके, तो हाई।
+  b3    3.28s  हर स्लॉट पर एक पल्स, यानी ज़ीरो से पाँच वोल्ट।
+  b4    3.09s  रोशनी रुकती-खुलती है, इसलिए पल्स बनते हैं।
+  b5    2.70s  बीस स्लॉट मतलब हर पल्स पर अठारह डिग्री।
+  b6    3.83s  एक सेकंड में बीस पल्स, मतलब एक चक्कर प्रति सेकंड।
+  c1    4.07s  गैप पाँच मिलीमीटर, सप्लाई तीन पॉइंट तीन से पाँच वोल्ट।
+  c2    3.15s  रोबोट कार, मोटर स्पीड और ओडोमेट्री में भी।
+  c3    2.45s  धूल या पतली डिस्क से पल्स छूटते हैं।
+  c4    3.00s  हर पहिये पर एक, एक सेकंड में गिनती मिलाओ।
+  c5    3.34s  सेव करो, और कमेंट में बताओ, रोबोट क्यों मुड़ता है?
+  voice (Piper pratham, local) 56.2s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-02 01:47:05.917471748 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+  a1    3.77s  ये रोबोट सीधा नहीं चलता, क्योंकि मोटर को गिनती नहीं आती
+  a2    2.99s  स्लॉट एनकोडर: तीन पॉइंट तीन से पाँच वोल्ट
+  a3    4.14s  यू गैप में एक तरफ एल ई डी, दूसरी तरफ फोटोट्रांजिस्टर
+  a4    4.20s  गैप सिर्फ पाँच मिलीमीटर चौड़ा है, डिस्क इसी में घूमती है
+  a5    3.72s  एल एम तीन नौ तीन कंपेरेटर कमज़ोर सिग्नल साफ़ करता है
+  a6    2.93s  थ्रेशोल्ड से तुलना करके साफ़ हाई या लो देता है
+  b1    2.36s  स्लॉट खुला हो, तो आउटपुट लो।
+  b2    2.72s  डिस्क का ठोस हिस्सा बीम रोके, तो हाई।
+  b3    3.15s  हर स्लॉट पर एक पल्स, यानी ज़ीरो से पाँच वोल्ट।
+  b4    3.12s  रोशनी रुकती-खुलती है, इसलिए पल्स बनते हैं।
+  b5    2.81s  बीस स्लॉट मतलब हर पल्स पर अठारह डिग्री।
+  b6    3.81s  एक सेकंड में बीस पल्स, मतलब एक चक्कर प्रति सेकंड।
+  c1    4.27s  गैप पाँच मिलीमीटर, सप्लाई तीन पॉइंट तीन से पाँच वोल्ट।
+  c2    3.19s  रोबोट कार, मोटर स्पीड और ओडोमेट्री में भी।
+  c3    2.50s  धूल या पतली डिस्क से पल्स छूटते हैं।
+  c4    2.92s  हर पहिये पर एक, एक सेकंड में गिनती मिलाओ।
+  c5    3.34s  सेव करो, और कमेंट में बताओ, रोबोट क्यों मुड़ता है?
+  voice (Piper pratham, local) 55.9s at length 1.0
+
+== 3D model + drawings (render tools)
