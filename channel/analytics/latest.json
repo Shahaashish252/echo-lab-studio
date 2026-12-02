@@ -1,15 +1,24 @@
 {
-  "updated": "02 Dec 2026, 02:05",
+  "updated": "02 Dec 2026, 12:38",
   "youtube": {
     "subs": 8,
-    "views": 4564,
+    "views": 4596,
     "videos": [
+      {
+        "title": "Encoder robot ko seedha nahi chalata, sirf ginti karta hai 🤖 #shorts",
+        "id": "mqKvf9x6PYw",
+        "status": "private",
+        "published": "2026-12-01",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️ #shorts",
         "id": "LkiAQXXBHAQ",
         "status": "public",
         "published": "2026-12-01",
-        "views": 14,
+        "views": 16,
         "likes": 0,
         "comments": 0
       },
@@ -27,7 +36,7 @@
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 32,
+        "views": 33,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +45,7 @@
         "id": "L7RarfOtAxY",
         "status": "public",
         "published": "2026-11-29",
-        "views": 4,
+        "views": 5,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +72,7 @@
         "id": "fMS-L8_dcRI",
         "status": "public",
         "published": "2026-11-24",
-        "views": 33,
+        "views": 35,
         "likes": 0,
         "comments": 0
       },
@@ -99,7 +108,7 @@
         "id": "bdsbTntxpVg",
         "status": "public",
         "published": "2026-11-20",
-        "views": 45,
+        "views": 46,
         "likes": 1,
         "comments": 0
       },
@@ -840,8 +849,8 @@
         "published": "2026-12-01",
         "likes": 23,
         "comments": 0,
-        "reach": 1086,
-        "views": 1188,
+        "reach": 1098,
+        "views": 1204,
         "saved": 3,
         "shares": 0
       },
@@ -862,8 +871,8 @@
         "published": "2026-11-29",
         "likes": 11,
         "comments": 0,
-        "reach": 791,
-        "views": 925,
+        "reach": 792,
+        "views": 927,
         "saved": 6,
         "shares": 3
       },
