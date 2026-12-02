@@ -938,10 +938,16 @@
     "id": "-aqszly0XkQ",
     "meta": "channel/videos/td3-ttp223-touch-through-glass.json",
     "date": "2026-11-30",
-    "status": "approved",
+    "status": "published",
     "topic": "Why a touch sensor works through glass",
     "job": "20261130-181338",
-    "postAt": "2026-12-02T15:00"
+    "postAt": "2026-12-02T15:00",
+    "published": {
+      "youtube": "2026-12-02",
+      "instagram": "https://www.instagram.com/reel/DgcPI7fzNcf/",
+      "facebook": "https://www.facebook.com/reel/1840041307042839/"
+    },
+    "postedAt": "2026-12-02T15:02"
   },
   {
     "id": "mqKvf9x6PYw",
