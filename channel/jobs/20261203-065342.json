@@ -1,0 +1,16 @@
+{
+  "id": "20261203-065342",
+  "topic": "Why a metal detector beeps for coins but not for plastic",
+  "hook": "Metal detector sona nahi dhundta, bas magnetic field ka badlaav pakadta hai",
+  "lang": "hi",
+  "started": "2026-12-03T06:53:42",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Why a metal detector beeps for coins but not for plastic (open with this hook: \"Metal detector sona nahi dhundta, bas magnetic field ka badlaav pakadta hai\")\" (metal_detector, Claude)",
+      "at": "2026-12-03T06:53:42"
+    }
+  ],
+  "format": "teardown3",
+  "module": "metal_detector"
+}
