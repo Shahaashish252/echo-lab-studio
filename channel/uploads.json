@@ -953,10 +953,16 @@
     "id": "mqKvf9x6PYw",
     "meta": "channel/videos/td3-encoder-robot-seedha-kyun-nahi.json",
     "date": "2026-12-02",
-    "status": "approved",
+    "status": "published",
     "topic": "Why a robot without an encoder drives crooked",
     "job": "20261202-014300",
-    "postAt": "2026-12-03T16:00"
+    "postAt": "2026-12-03T16:00",
+    "published": {
+      "youtube": "2026-12-03",
+      "instagram": "https://www.instagram.com/reel/DgfEkJhBF_V/",
+      "facebook": "https://www.facebook.com/reel/3232274610300553/"
+    },
+    "postedAt": "2026-12-03T17:27"
   },
   {
     "id": "WKbcapHhB7Y",
