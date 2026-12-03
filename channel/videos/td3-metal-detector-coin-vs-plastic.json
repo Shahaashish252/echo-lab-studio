@@ -1,0 +1,48 @@
+{
+  "file": "out/auto/metal-detector-coin-vs-plastic.mp4",
+  "title": "Metal detector sona nahi dhundta, sirf field badalta hai 🔍 #shorts",
+  "description": "Metal detector sona nahi pehchanta! Wo sirf magnetic field ka badlaav pakadta hai.\nSikka beep karta hai, plastic chup rehta hai. Jaaniye kyun.\n🔍 Eddy currents ka asli kaam\n🧲 Coil aur oscillator frequency ka shift\n⏱️ Arduino har 100 ms pulse count karta hai\n📏 Depth sirf 20–50 cm\nSubscribe karo Echo Lab 3D ke liye, roz ek gadget kholke dekhte hain!\n#shorts #metaldetector #eddycurrent #arduino #electronics #echolab3d #sensors #hindi\n\nSources:\nhttps://en.wikipedia.org/wiki/Metal_detector\nhttps://en.wikipedia.org/wiki/Eddy_current\nhttps://scienceinsights.org/what-goes-off-in-a-metal-detector-and-what-doesnt/\nhttps://www.explainthatstuff.com/metaldetectors.html",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Metal_detector",
+    "https://en.wikipedia.org/wiki/Eddy_current",
+    "https://scienceinsights.org/what-goes-off-in-a-metal-detector-and-what-doesnt/",
+    "https://www.explainthatstuff.com/metaldetectors.html",
+    "https://www.allaboutcircuits.com/projects/metal-detector-with-arduino/",
+    "https://hackaday.io/project/186356-diy-very-simple-arduino-metal-detector",
+    "https://www.keyence.com/ss/products/sensor/sensorbasics/proximity/info/",
+    "https://datasheetcafe.com/lj12a3-4-z-datasheet-sensor/",
+    "https://www.pepperl-fuchs.com/en/gp28703"
+  ],
+  "tags": [
+    "metal detector kaise kaam karta hai",
+    "metal detector hindi",
+    "eddy current kya hai",
+    "metal detector plastic kyun nahi",
+    "metal detector arduino",
+    "metal detector coil",
+    "metal detector science",
+    "inductive sensor hindi",
+    "arduino project hindi",
+    "electronics for students",
+    "echo lab 3d",
+    "how metal detector works",
+    "VLF metal detector",
+    "physics experiment hindi",
+    "maker projects india"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Sona nahi, bas field ka badlaav pakadta hai",
+  "format": "teardown3",
+  "captions": "out/auto/metal-detector-coin-vs-plastic.srt",
+  "social": {
+    "instagram": "Metal detector sona nahi dhundta! 🔍\nWo sirf magnetic field ka badlaav pakadta hai.\nSikke mein eddy currents bante hain, plastic mein nahi.\nIsliye coin beep karta hai, plastic chup rehta hai.\nSave karo aur us dost ko bhejo jo sona dhundne nikla hai!\nComment mein batao: kaunsa metal pehle dhundoge?\n#metaldetector #eddycurrent #arduino #electronics #echolab3d",
+    "tiktok": "Metal detector sona nahi, sirf field ka badlaav pakadta hai 🔍 #metaldetector #eddycurrent #arduino #electronics #echolab3d"
+  }
+}

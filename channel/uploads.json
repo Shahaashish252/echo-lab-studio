@@ -956,6 +956,15 @@
     "status": "approved",
     "topic": "Why a robot without an encoder drives crooked",
     "job": "20261202-014300",
-    "postAt": "2026-12-03T15:00"
+    "postAt": "2026-12-03T16:00"
+  },
+  {
+    "id": "WKbcapHhB7Y",
+    "meta": "channel/videos/td3-metal-detector-coin-vs-plastic.json",
+    "date": "2026-12-03",
+    "status": "approved",
+    "topic": "Why a metal detector beeps for coins but not for plastic",
+    "job": "20261203-065342",
+    "postAt": "2026-12-04T16:00"
   }
 ]

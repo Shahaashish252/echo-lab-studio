@@ -1,31 +1,32 @@
 {
-  "updated": "2026-12-02T01:42",
-  "videos": 44,
-  "summary": "Instagram is where almost all the audience is: most Hindi videos get 500 to 1,400 views there, while YouTube Shorts mostly get under 60 views. The best performers use a surprising 'X doesn't do the obvious thing, it actually does Y' statement about everyday sensors, and a few earn real saves and shares (gyro robot, UV sensor, soil sensor). Plain 'How does X work? 🤔' question titles, early English content and videos never posted to Instagram did poorly.",
-  "winningPattern": "Short Hindi Reels on Instagram about a familiar sensor or gadget (gyro, DHT11, mic, UV, joystick, breathalyzer), titled as a myth-busting contrast: '[Thing] doesn't do [obvious thing], it only does [real mechanism]' with one emoji. A visible robot or concrete everyday scenario (cloudy-day sunburn, robot falling) gets saves and shares, while the contrast hook alone gets views and likes.",
+  "updated": "2026-12-03T06:53",
+  "videos": 45,
+  "summary": "Instagram is where almost all the growth is happening: most newer videos get 1,000+ views there, while the same style of videos get under 100 views on YouTube. The best performers are 'X doesn't do the obvious thing, it actually does Y' explainers, and the top ones (UV sensor, soil sensor) got many shares. The older question-style titles ('Kaise Kaam Karta Hai? 🤔') got almost no views and no Instagram posting, so they are not working.",
+  "winningPattern": "Instagram-first Hindi Reels about a common sensor or gadget, using a myth-busting title: '[Device] doesn't do [obvious thing], it only does [real surprising thing]' with an emoji. Titles tie to daily-life situations (sunburn on cloudy days, clap switch fooled by a whistle, dustbin opening for a hand) and give a short, clear, surprising answer. Shares come from relatable, 'I didn't know that' facts; likes come from curiosity-driven hooks.",
   "doMore": [
-    "Post every video to Instagram first, since the ones that were YouTube-only got almost no reach",
-    "Keep the 'doesn't X, only Y' contrast title and name a specific module or everyday object",
-    "Start from a relatable puzzle or failure, like sunburn under clouds or a robot falling, to earn shares and saves",
-    "Add a save-worthy payoff such as a pin diagram, formula or one-line takeaway at the end",
-    "Remake the top 'clap switch' and 'PIR' topics with new angles, since the audience clearly likes them"
+    "Post every video to Instagram first, since it gets 10-50x the views of YouTube for the same content",
+    "Use the 'doesn't X, only Y' myth-busting title with a daily-life situation in the first line",
+    "Pick everyday, relatable scenarios (weather, home, phone, health) because they drive shares, which is the strongest signal",
+    "End with a share trigger like 'send this to a friend who thinks...' to boost shares and saves",
+    "Make follow-ups to the winners: clap switch, UV sensor and soil sensor angles worked, so remix those with new twists"
   ],
   "stopDoing": [
-    "Generic 'Kaise kaam karta hai? 🤔' question titles with no surprising claim",
-    "Posting English or YouTube-only videos, and repeating near-duplicate topics like IR sensor or smoke alarm"
+    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprise",
+    "Posting only on YouTube or only on one platform; the last 20 older videos never reached Instagram",
+    "Niche module-code titles like 'KY-038' or 'FC-51' that don't connect to daily life"
   ],
   "nextTopics": [
-    "Accelerometer vs gyroscope in a phone",
-    "Ultrasonic sensor fooled by soft cloth",
-    "LDR light sensor in street lights",
-    "Touch sensor TTP223 and body capacitance",
-    "Heart rate sensor in smartwatch"
+    "Why a phone screen turns off at your ear (proximity sensor)",
+    "Fingerprint lock reading ridges with capacitance",
+    "Why a wet finger fails on a phone touchscreen",
+    "Smart bulb or AC thermostat not measuring room feel",
+    "Why a metal detector beeps for coins but not for plastic"
   ],
   "bestTimes": {
     "times": [
-      "15:00",
+      "16:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (43 posts)"
+    "reason": "from our own posts: these hours averaged the most views (44 posts)"
   }
 }

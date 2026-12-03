@@ -1,6 +1,11 @@
 {
   "queue": [
     {
+      "topic": "Smart bulb or AC thermostat not measuring room feel",
+      "hook": "AC temperature nahi, sirf ek chhota resistor padhta hai",
+      "module": ""
+    },
+    {
       "topic": "Touch sensor TTP223 and body capacitance",
       "hook": "Touch sensor ungli nahi, aapki body ki bijli pakadta hai ⚡",
       "module": "touch"
@@ -38,11 +43,6 @@
     {
       "topic": "Fan regulator / dimmer working",
       "hook": "Fan Ki Speed Bijli Bachakar Nahi, Kaat Kar Kam Hoti Hai!",
-      "module": ""
-    },
-    {
-      "topic": "How a metal detector finds metal",
-      "hook": "Metal Detector Ko Sone Ka Pata Kaise Chalta Hai?",
       "module": ""
     },
     {
@@ -164,6 +164,7 @@
     "Robot that stops at a wall using IR, then fails in sunlight",
     "Potentiometer vs joystick",
     "Why a touch sensor works through glass",
-    "Why a robot without an encoder drives crooked"
+    "Why a robot without an encoder drives crooked",
+    "Why a metal detector beeps for coins but not for plastic"
   ]
 }

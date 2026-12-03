@@ -1,9 +1,18 @@
 {
-  "updated": "02 Dec 2026, 12:38",
+  "updated": "03 Dec 2026, 07:15",
   "youtube": {
     "subs": 8,
-    "views": 4596,
+    "views": 4603,
     "videos": [
+      {
+        "title": "Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts",
+        "id": "-aqszly0XkQ",
+        "status": "public",
+        "published": "2026-12-02",
+        "views": 11,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Encoder robot ko seedha nahi chalata, sirf ginti karta hai 🤖 #shorts",
         "id": "mqKvf9x6PYw",
@@ -18,16 +27,7 @@
         "id": "LkiAQXXBHAQ",
         "status": "public",
         "published": "2026-12-01",
-        "views": 16,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts",
-        "id": "-aqszly0XkQ",
-        "status": "private",
-        "published": "2026-11-30",
-        "views": 0,
+        "views": 21,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +36,7 @@
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 33,
+        "views": 34,
         "likes": 0,
         "comments": 0
       },
@@ -72,7 +72,7 @@
         "id": "fMS-L8_dcRI",
         "status": "public",
         "published": "2026-11-24",
-        "views": 35,
+        "views": 37,
         "likes": 0,
         "comments": 0
       },
@@ -180,7 +180,7 @@
         "id": "m2busj2Fu4c",
         "status": "public",
         "published": "2026-11-12",
-        "views": 69,
+        "views": 70,
         "likes": 2,
         "comments": 2
       },
@@ -682,12 +682,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-04",
-        "views": 96,
-        "minutes": 7,
-        "subs": 0
-      },
-      {
         "day": "2026-11-05",
         "views": 319,
         "minutes": 85,
@@ -836,6 +830,12 @@
         "views": 14,
         "minutes": 2,
         "subs": 1
+      },
+      {
+        "day": "2026-11-30",
+        "views": 23,
+        "minutes": 1,
+        "subs": 0
       }
     ]
   },
@@ -844,13 +844,24 @@
     "followers": 33,
     "posts": [
       {
+        "title": "Touch sensor ko touch nahi chahiye! ⚡",
+        "url": "https://www.instagram.com/reel/DgcPI7fzNcf/",
+        "published": "2026-12-02",
+        "likes": 6,
+        "comments": 0,
+        "reach": 196,
+        "views": 238,
+        "saved": 1,
+        "shares": 0
+      },
+      {
         "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️",
         "url": "https://www.instagram.com/reel/DgZ4jgFs_Cu/",
         "published": "2026-12-01",
-        "likes": 23,
+        "likes": 24,
         "comments": 0,
-        "reach": 1098,
-        "views": 1204,
+        "reach": 1102,
+        "views": 1206,
         "saved": 3,
         "shares": 0
       },
@@ -871,8 +882,8 @@
         "published": "2026-11-29",
         "likes": 11,
         "comments": 0,
-        "reach": 792,
-        "views": 927,
+        "reach": 794,
+        "views": 928,
         "saved": 6,
         "shares": 3
       },
@@ -893,7 +904,7 @@
         "published": "2026-11-28",
         "likes": 5,
         "comments": 0,
-        "reach": 289,
+        "reach": 290,
         "views": 314,
         "saved": 2,
         "shares": 2
@@ -1106,17 +1117,6 @@
         "views": 1261,
         "saved": 2,
         "shares": 0
-      },
-      {
-        "title": "Ye robot gir kyun nahi raha? 🤖",
-        "url": "https://www.instagram.com/reel/DfJ66WSiYJA/",
-        "published": "2026-10-31",
-        "likes": 19,
-        "comments": 0,
-        "reach": 1073,
-        "views": 1201,
-        "saved": 12,
-        "shares": 1
       }
     ]
   }
