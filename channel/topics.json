@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Rain sensor module",
+      "hook": "Baarish ko paani nahi dikhta, sirf ek short circuit pata chalta hai"
+    },
+    {
+      "topic": "LDR light sensor",
+      "hook": "LDR roshni nahi dekhta, sirf apna resistance badalta hai"
+    },
+    {
+      "topic": "Gas sensor MQ-2",
+      "hook": "Gas sensor gas ko sunghta nahi, sirf ek tapti coil use karta hai"
+    },
+    {
+      "topic": "Ultrasonic distance sensor",
+      "hook": "Ultrasonic sensor doori nahi naapta, sirf samay gintaa hai"
+    },
+    {
+      "topic": "Pulse sensor",
+      "hook": "Smartwatch dhadkan nahi sunti, sirf aapki khoon ki roshni dekhti hai"
+    },
+    {
       "topic": "Smart bulb or AC thermostat not measuring room feel",
       "hook": "AC temperature nahi, sirf ek chhota resistor padhta hai",
       "module": ""

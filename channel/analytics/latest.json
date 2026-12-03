@@ -1,9 +1,18 @@
 {
-  "updated": "03 Dec 2026, 07:15",
+  "updated": "03 Dec 2026, 17:23",
   "youtube": {
     "subs": 8,
-    "views": 4603,
+    "views": 4621,
     "videos": [
+      {
+        "title": "Metal detector sona nahi dhundta, sirf field badalta hai 🔍 #shorts",
+        "id": "WKbcapHhB7Y",
+        "status": "private",
+        "published": "2026-12-03",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Touch sensor ko touch nahi chahiye, sirf charge! ⚡ #shorts",
         "id": "-aqszly0XkQ",
@@ -27,7 +36,7 @@
         "id": "LkiAQXXBHAQ",
         "status": "public",
         "published": "2026-12-01",
-        "views": 21,
+        "views": 25,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +45,7 @@
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 34,
+        "views": 35,
         "likes": 0,
         "comments": 0
       },
@@ -847,12 +856,12 @@
         "title": "Touch sensor ko touch nahi chahiye! ⚡",
         "url": "https://www.instagram.com/reel/DgcPI7fzNcf/",
         "published": "2026-12-02",
-        "likes": 6,
+        "likes": 8,
         "comments": 0,
-        "reach": 196,
-        "views": 238,
-        "saved": 1,
-        "shares": 0
+        "reach": 298,
+        "views": 347,
+        "saved": 3,
+        "shares": 2
       },
       {
         "title": "Joystick mein camera nahi, sirf 2 resistor! 🕹️",
@@ -861,7 +870,7 @@
         "likes": 24,
         "comments": 0,
         "reach": 1102,
-        "views": 1206,
+        "views": 1207,
         "saved": 3,
         "shares": 0
       },

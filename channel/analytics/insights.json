@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-03T06:53",
+  "updated": "2026-12-03T17:22",
   "videos": 45,
-  "summary": "Instagram is where almost all the growth is happening: most newer videos get 1,000+ views there, while the same style of videos get under 100 views on YouTube. The best performers are 'X doesn't do the obvious thing, it actually does Y' explainers, and the top ones (UV sensor, soil sensor) got many shares. The older question-style titles ('Kaise Kaam Karta Hai? 🤔') got almost no views and no Instagram posting, so they are not working.",
-  "winningPattern": "Instagram-first Hindi Reels about a common sensor or gadget, using a myth-busting title: '[Device] doesn't do [obvious thing], it only does [real surprising thing]' with an emoji. Titles tie to daily-life situations (sunburn on cloudy days, clap switch fooled by a whistle, dustbin opening for a hand) and give a short, clear, surprising answer. Shares come from relatable, 'I didn't know that' facts; likes come from curiosity-driven hooks.",
+  "summary": "Instagram is where most of the audience is: the newer videos get roughly 300 to 1,400 views each there, while the same videos on YouTube get under 100. The best performers use a 'X doesn't do Y, it actually does Z' myth-busting title, and the most shared ones (UV sensor, soil sensor) give a surprising practical fact people send to friends. The older 'Kaise kaam karta hai? 🤔' question-style videos, the English video and the ones with no Instagram numbers get almost no reach, and YouTube only does well on a few clap-switch, PIR and gyro topics.",
+  "winningPattern": "Hindi Instagram Reels about one sensor or module, with a 'Sensor doesn't do the obvious thing, it only does this' title (e.g. 'Aag nahi dekhta, sirf garmi pakadta hai'). It uses a single bold myth-flip in the first line, a relatable everyday trigger (sunburn on cloudy day, whistle turning on a clap switch), one emoji and #shorts. Shares come from 'wait, really?' real-life facts, and likes and saves come from simple comparisons that teach a maker something.",
   "doMore": [
-    "Post every video to Instagram first, since it gets 10-50x the views of YouTube for the same content",
-    "Use the 'doesn't X, only Y' myth-busting title with a daily-life situation in the first line",
-    "Pick everyday, relatable scenarios (weather, home, phone, health) because they drive shares, which is the strongest signal",
-    "End with a share trigger like 'send this to a friend who thinks...' to boost shares and saves",
-    "Make follow-ups to the winners: clap switch, UV sensor and soil sensor angles worked, so remix those with new twists"
+    "Keep the 'Yeh X nahi karta, sirf Y karta hai' myth-flip title and put the surprise in the first 2 seconds",
+    "Start from an everyday situation people have lived (cloudy-day sunburn, whistle triggering a switch) before naming the sensor",
+    "Post to Instagram first and treat it as the main platform; reuse the same Reels on YouTube Shorts only as a bonus",
+    "Make a follow-up for each top video (UV, clap switch, DHT11, mic, breathalyzer) with a new angle, since these topics proved demand",
+    "End with a share trigger such as 'Isse apne dost ko bhejo jo yeh maanta hai' to boost shares, which count heavily in the score"
   ],
   "stopDoing": [
     "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprise",
-    "Posting only on YouTube or only on one platform; the last 20 older videos never reached Instagram",
-    "Niche module-code titles like 'KY-038' or 'FC-51' that don't connect to daily life"
+    "Posting videos only on YouTube with no Instagram version, or in English, since both got almost no reach",
+    "Repeating near-identical topics (many IR, clap and PIR titles) without a new angle"
   ],
   "nextTopics": [
-    "Why a phone screen turns off at your ear (proximity sensor)",
-    "Fingerprint lock reading ridges with capacitance",
-    "Why a wet finger fails on a phone touchscreen",
-    "Smart bulb or AC thermostat not measuring room feel",
-    "Why a metal detector beeps for coins but not for plastic"
+    "Rain sensor module",
+    "LDR light sensor",
+    "Gas sensor MQ-2",
+    "Ultrasonic distance sensor",
+    "Pulse sensor"
   ],
   "bestTimes": {
     "times": [
