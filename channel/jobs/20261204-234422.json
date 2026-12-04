@@ -4,7 +4,7 @@
   "hook": "Badal mein bhi tan kyun hota hai? Sensor ko pata hai",
   "lang": "hi",
   "started": "2026-12-04T23:44:22",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Why a cloudy day still gives tanning, with a UV index sensor (open with this hook: \"Badal mein bhi tan kyun hota hai? Sensor ko pata hai\")\" (uv_guva, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "uv_guva"
+  "module": "uv_guva",
+  "finished": "2026-12-05T00:03:06",
+  "uploadId": "unddfr9R170"
 }

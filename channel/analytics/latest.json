@@ -1,24 +1,33 @@
 {
-  "updated": "04 Dec 2026, 10:01",
+  "updated": "05 Dec 2026, 00:03",
   "youtube": {
-    "subs": 8,
-    "views": 4626,
+    "subs": 9,
+    "views": 4638,
     "videos": [
+      {
+        "title": "Metal detector sona nahi dhundta, sirf field badalta hai 🔍 #shorts",
+        "id": "WKbcapHhB7Y",
+        "status": "public",
+        "published": "2026-12-04",
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "title": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴 #shorts",
+        "id": "Bcxm542upSM",
+        "status": "private",
+        "published": "2026-12-04",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Encoder robot ko seedha nahi chalata, sirf ginti karta hai 🤖 #shorts",
         "id": "mqKvf9x6PYw",
         "status": "public",
         "published": "2026-12-03",
-        "views": 3,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Metal detector sona nahi dhundta, sirf field badalta hai 🔍 #shorts",
-        "id": "WKbcapHhB7Y",
-        "status": "private",
-        "published": "2026-12-03",
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -72,7 +81,7 @@
         "id": "XIneabrcDp4",
         "status": "public",
         "published": "2026-11-28",
-        "views": 37,
+        "views": 38,
         "likes": 1,
         "comments": 0
       },
@@ -81,7 +90,7 @@
         "id": "fMS-L8_dcRI",
         "status": "public",
         "published": "2026-11-24",
-        "views": 38,
+        "views": 37,
         "likes": 0,
         "comments": 0
       },
@@ -446,13 +455,13 @@
         "comments": 0
       },
       {
-        "title": "Lift Ko Kaise Pata Aap Kaun Si Floor Dabate Ho? 🤔 #shorts",
-        "id": "uaetzbQjMGA",
-        "status": "private",
-        "published": "2026-10-24",
-        "views": 1,
-        "likes": 0,
-        "comments": 0
+        "title": "Automatic Tap Haath Kaise Pehchanta Hai? 🤔 #shorts",
+        "id": "D_vS9GmRqGk",
+        "status": "public",
+        "published": "2026-10-28",
+        "views": 15,
+        "likes": 1,
+        "comments": 2
       },
       {
         "title": "Smoke Alarm Dhuan Sunta Nahi, Phir Bhi Kaise Bajta Hai? 🤔 #shorts",
@@ -585,7 +594,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 584,
+        "views": 585,
         "likes": 9,
         "comments": 2
       },
@@ -690,12 +699,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-06",
-        "views": 182,
-        "minutes": 23,
-        "subs": 0
-      },
       {
         "day": "2026-11-07",
         "views": 58,
@@ -850,16 +853,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 33,
+    "followers": 32,
     "posts": [
+      {
+        "title": "Metal detector sona nahi dhundta! 🔍",
+        "url": "https://www.instagram.com/reel/DgiHyM3g-9I/",
+        "published": "2026-12-04",
+        "likes": 1,
+        "comments": 0,
+        "reach": 109,
+        "views": 126,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "Encoder robot ko seedha nahi chalata 🤖",
         "url": "https://www.instagram.com/reel/DgfEkJhBF_V/",
         "published": "2026-12-03",
         "likes": 3,
         "comments": 0,
-        "reach": 117,
-        "views": 136,
+        "reach": 121,
+        "views": 141,
         "saved": 0,
         "shares": 0
       },
@@ -869,8 +883,8 @@
         "published": "2026-12-02",
         "likes": 8,
         "comments": 0,
-        "reach": 299,
-        "views": 348,
+        "reach": 300,
+        "views": 349,
         "saved": 3,
         "shares": 2
       },
@@ -1115,17 +1129,6 @@
         "views": 154,
         "saved": 0,
         "shares": 0
-      },
-      {
-        "title": "Ek taali aur light on? 👏",
-        "url": "https://www.instagram.com/reel/DfPBQpaDRNM/",
-        "published": "2026-11-02",
-        "likes": 24,
-        "comments": 2,
-        "reach": 1185,
-        "views": 1395,
-        "saved": 3,
-        "shares": 3
       }
     ]
   }

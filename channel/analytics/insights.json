@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-04T09:19",
-  "videos": 46,
-  "summary": "Instagram is where the channel is growing: most Nov-Dec videos get 900-1,400 views there, while YouTube Shorts mostly gets under 60 views per video. The best performers use a 'This sensor doesn't X, it actually Y' myth-busting style with a surprising everyday angle. Older generic 'Kaise kaam karta hai? 🤔' question titles and English videos get almost no traction, though a few early YouTube videos (clap switch, PIR, gyro robot) reached 500-680 views.",
-  "winningPattern": "Short Hindi myth-bust titles in the form '[Sensor/Device] [common belief] nahi, sirf [real mechanism] hai' with a surprising everyday or relatable object (sunburn, clap switch, mic, breathalyzer, DHT11, joystick), posted on Instagram Reels. Shares are the strongest signal: the UV sunburn video got 33 shares and the soil sensor got 24 shares, both from a curiosity-gap or practical-relevance hook. Clap switch and PIR topics also work on YouTube.",
+  "updated": "2026-12-04T23:44",
+  "videos": 47,
+  "summary": "Instagram is where the channel is growing: most recent videos get 300 to 1,400 views there, while YouTube Shorts get almost none (usually under 60) for the same videos. The best videos use a surprising 'it doesn't do what you think' hook about a specific sensor, and the strongest on shares were the UV sensor and soil sensor videos, which got 33 and 24 shares. The older question-style titles ('Kaise Kaam Karta Hai? 🤔') and the generic ones get very little anywhere, and some videos (like the Lighter and Metal detector ones) are too new to judge.",
+  "winningPattern": "A specific sensor or everyday gadget + a myth-busting 'X doesn't do Y, it only does Z' hook in Hinglish, with one emoji, posted to Instagram Reels. Surprising everyday-life questions (sunburn in clouds, DHT11 and heat) get the most likes and saves, and 'real-world puzzles' (UV, soil) get the most shares. On YouTube, only simple, familiar topics (clap switch, PIR motion, gyro robot) pass 500 views, mostly from the older October uploads.",
   "doMore": [
-    "Use the 'X nahi, sirf Y' contradiction title on every video, with a relatable everyday hook like sunburn on cloudy days",
-    "Prioritise Instagram Reels first, then repost to YouTube with a YouTube-specific title and strong first-second hook",
-    "Make shareable, practical-truth videos ('why does this fail / what you didn't know') since shares drive reach",
-    "Revisit proven topics (clap switch, PIR, mic, DHT11, UV) with new angles or part 2s",
-    "Add a save-worthy ending, such as a pinout or wiring cheat sheet, to boost saves"
+    "Keep the 'Sensor doesn't X, it only Y' title and on-screen hook, naming the exact module (DHT11, KY-038, FC-51) so makers can find it",
+    "Post every video to Instagram Reels first, since that is where views, likes and shares come from",
+    "Make more videos tied to a daily-life puzzle (sunburn on cloudy days, why dustbin opens for hand) because these get shares and saves",
+    "End with a one-line takeaway or 'save this for your project' to boost saves, which are low on most videos",
+    "Re-use the clap switch and PIR topics, which work on YouTube, with a fresh myth-busting angle"
   ],
   "stopDoing": [
-    "Generic '... Kaise Kaam Karta Hai? 🤔' question titles with no surprising claim",
-    "Publishing English-language videos or near-duplicate topics (multiple IR, tap and smoke detector videos) that split the audience",
-    "Posting only to YouTube; those videos rarely get above 60 views"
+    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprising claim",
+    "Posting the same Hindi videos to YouTube and expecting views without changing the title or thumbnail hook",
+    "Mixing English titles in a Hindi channel (the Arduino Uno one)"
   ],
   "nextTopics": [
-    "Rain sensor / water sensor",
-    "Gas sensor MQ-2",
-    "Fingerprint scanner",
-    "Pulse oximeter",
-    "Wireless charger"
+    "Why a cloudy day still gives tanning, with a UV index sensor",
+    "Gas sensor MQ-2 in a kitchen leak alarm",
+    "Why the phone screen turns off at your ear (proximity sensor)",
+    "Fingerprint scanner and how it reads ridges",
+    "Why a hand-wave under a tap or dryer works (IR proximity)"
   ],
   "bestTimes": {
     "times": [
       "16:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (45 posts)"
+    "reason": "from our own posts: these hours averaged the most views (46 posts)"
   }
 }
