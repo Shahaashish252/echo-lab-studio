@@ -10,3 +10,82 @@
   Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 15ms
+[0;93m2026-12-04 09:23:57.804785502 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.79s  ऑक्सीमीटर खून नहीं नापता, सिर्फ़ रोशनी का खेल है।
+  a2    3.74s  चौदह पिन का मॉड्यूल, सिर्फ़ पाँच पॉइंट छह मिलीमीटर।
+  a3    3.92s  अंदर लाल और इन्फ्रारेड एल ई डी, साथ में फोटोडिटेक्टर।
+  a4    3.62s  डिटेक्टर पर कवर ग्लास है, रोशनी त्वचा से लौटती है।
+  a5    3.66s  दूसरा हिस्सा बफर है, जिसमें बत्तीस सैंपल रुकते हैं।
+  a6    3.42s  वी आई एन पर तीन पॉइंट तीन या पाँच वोल्ट।
+  b1    3.95s  एल ई डी बारी-बारी जलते हैं, डिटेक्टर लौटी रोशनी नापता है।
+  b2    3.75s  हर धड़कन पर खून बदलता है, पी पी जी वेव बनती है।
+  b3    3.17s  माइक्रोकंट्रोलर आई टू सी से बफर के सैंपल पढ़ता है।
+  b4    4.20s  ऑक्सीजन वाला खून इन्फ्रारेड, बिना वाला लाल ज़्यादा सोखता है।
+  b5    3.89s  लाल और इन्फ्रारेड का अनुपात निकालो, टेबल से एस पी ओ टू।
+  b6    4.11s  लाल छह सौ साठ नैनोमीटर, इन्फ्रारेड आठ सौ अस्सी।
+  c1    3.74s  सामान्य एस पी ओ टू पंचानवे से निन्यानवे प्रतिशत।
+  c2    3.84s  अस्पताल, नींद की जाँच और वेयरेबल में यही सिद्धांत है।
+  c3    3.30s  हिलना और कार्बन मोनोऑक्साइड रीडिंग बिगाड़ देते हैं।
+  c4    3.42s  आई टू सी ना चले, चार पॉइंट सात किलो-ओम लगाओ।
+  c5    3.05s  सेव करो, कमेंट में बताओ अगला सेंसर कौन सा?
+  voice (Piper pratham, local) 62.6s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-04 09:24:01.865164320 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.69s  ऑक्सीमीटर खून नहीं नापता, सिर्फ़ रोशनी का खेल है।
+  a2    3.51s  चौदह पिन का मॉड्यूल, सिर्फ़ पाँच पॉइंट छह मिलीमीटर।
+  a3    3.87s  अंदर लाल और इन्फ्रारेड एल ई डी, साथ में फोटोडिटेक्टर।
+  a4    3.43s  डिटेक्टर पर कवर ग्लास है, रोशनी त्वचा से लौटती है।
+  a5    3.61s  दूसरा हिस्सा बफर है, जिसमें बत्तीस सैंपल रुकते हैं।
+  a6    3.20s  वी आई एन पर तीन पॉइंट तीन या पाँच वोल्ट।
+  b1    3.85s  एल ई डी बारी-बारी जलते हैं, डिटेक्टर लौटी रोशनी नापता है।
+  b2    3.73s  हर धड़कन पर खून बदलता है, पी पी जी वेव बनती है।
+  b3    3.19s  माइक्रोकंट्रोलर आई टू सी से बफर के सैंपल पढ़ता है।
+  b4    4.08s  ऑक्सीजन वाला खून इन्फ्रारेड, बिना वाला लाल ज़्यादा सोखता है।
+  b5    3.94s  लाल और इन्फ्रारेड का अनुपात निकालो, टेबल से एस पी ओ टू।
+  b6    3.87s  लाल छह सौ साठ नैनोमीटर, इन्फ्रारेड आठ सौ अस्सी।
+  c1    3.69s  सामान्य एस पी ओ टू पंचानवे से निन्यानवे प्रतिशत।
+  c2    3.68s  अस्पताल, नींद की जाँच और वेयरेबल में यही सिद्धांत है।
+  c3    3.42s  हिलना और कार्बन मोनोऑक्साइड रीडिंग बिगाड़ देते हैं।
+  c4    3.14s  आई टू सी ना चले, चार पॉइंट सात किलो-ओम लगाओ।
+  c5    2.85s  सेव करो, कमेंट में बताओ अगला सेंसर कौन सा?
+  voice (Piper pratham, local) 60.7s at length 1.0
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-04 09:24:05.051330214 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.59s  ऑक्सीमीटर खून नहीं नापता, सिर्फ़ रोशनी का खेल है।
+  a2    3.44s  चौदह पिन का मॉड्यूल, सिर्फ़ पाँच पॉइंट छह मिलीमीटर।
+  a3    3.83s  अंदर लाल और इन्फ्रारेड एल ई डी, साथ में फोटोडिटेक्टर।
+  a4    3.51s  डिटेक्टर पर कवर ग्लास है, रोशनी त्वचा से लौटती है।
+  a5    3.71s  दूसरा हिस्सा बफर है, जिसमें बत्तीस सैंपल रुकते हैं।
+  a6    3.15s  वी आई एन पर तीन पॉइंट तीन या पाँच वोल्ट।
+  b1    3.89s  एल ई डी बारी-बारी जलते हैं, डिटेक्टर लौटी रोशनी नापता है।
+  b2    3.67s  हर धड़कन पर खून बदलता है, पी पी जी वेव बनती है।
+  b3    3.18s  माइक्रोकंट्रोलर आई टू सी से बफर के सैंपल पढ़ता है।
+  b4    4.03s  ऑक्सीजन वाला खून इन्फ्रारेड, बिना वाला लाल ज़्यादा सोखता है।
+  b5    3.71s  लाल और इन्फ्रारेड का अनुपात निकालो, टेबल से एस पी ओ टू।
+  b6    3.83s  लाल छह सौ साठ नैनोमीटर, इन्फ्रारेड आठ सौ अस्सी।
+  c1    3.55s  सामान्य एस पी ओ टू पंचानवे से निन्यानवे प्रतिशत।
+  c2    3.66s  अस्पताल, नींद की जाँच और वेयरेबल में यही सिद्धांत है।
+  c3    3.23s  हिलना और कार्बन मोनोऑक्साइड रीडिंग बिगाड़ देते हैं।
+  c4    3.14s  आई टू सी ना चले, चार पॉइंट सात किलो-ओम लगाओ।
+  c5    3.03s  सेव करो, कमेंट में बताओ अगला सेंसर कौन सा?
+  voice (Piper pratham, local) 60.2s at length 0.95
+
+== 3D model + drawings (render tools)
