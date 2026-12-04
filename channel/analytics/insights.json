@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-03T17:22",
-  "videos": 45,
-  "summary": "Instagram is where most of the audience is: the newer videos get roughly 300 to 1,400 views each there, while the same videos on YouTube get under 100. The best performers use a 'X doesn't do Y, it actually does Z' myth-busting title, and the most shared ones (UV sensor, soil sensor) give a surprising practical fact people send to friends. The older 'Kaise kaam karta hai? 🤔' question-style videos, the English video and the ones with no Instagram numbers get almost no reach, and YouTube only does well on a few clap-switch, PIR and gyro topics.",
-  "winningPattern": "Hindi Instagram Reels about one sensor or module, with a 'Sensor doesn't do the obvious thing, it only does this' title (e.g. 'Aag nahi dekhta, sirf garmi pakadta hai'). It uses a single bold myth-flip in the first line, a relatable everyday trigger (sunburn on cloudy day, whistle turning on a clap switch), one emoji and #shorts. Shares come from 'wait, really?' real-life facts, and likes and saves come from simple comparisons that teach a maker something.",
+  "updated": "2026-12-04T09:19",
+  "videos": 46,
+  "summary": "Instagram is where the channel is growing: most Nov-Dec videos get 900-1,400 views there, while YouTube Shorts mostly gets under 60 views per video. The best performers use a 'This sensor doesn't X, it actually Y' myth-busting style with a surprising everyday angle. Older generic 'Kaise kaam karta hai? 🤔' question titles and English videos get almost no traction, though a few early YouTube videos (clap switch, PIR, gyro robot) reached 500-680 views.",
+  "winningPattern": "Short Hindi myth-bust titles in the form '[Sensor/Device] [common belief] nahi, sirf [real mechanism] hai' with a surprising everyday or relatable object (sunburn, clap switch, mic, breathalyzer, DHT11, joystick), posted on Instagram Reels. Shares are the strongest signal: the UV sunburn video got 33 shares and the soil sensor got 24 shares, both from a curiosity-gap or practical-relevance hook. Clap switch and PIR topics also work on YouTube.",
   "doMore": [
-    "Keep the 'Yeh X nahi karta, sirf Y karta hai' myth-flip title and put the surprise in the first 2 seconds",
-    "Start from an everyday situation people have lived (cloudy-day sunburn, whistle triggering a switch) before naming the sensor",
-    "Post to Instagram first and treat it as the main platform; reuse the same Reels on YouTube Shorts only as a bonus",
-    "Make a follow-up for each top video (UV, clap switch, DHT11, mic, breathalyzer) with a new angle, since these topics proved demand",
-    "End with a share trigger such as 'Isse apne dost ko bhejo jo yeh maanta hai' to boost shares, which count heavily in the score"
+    "Use the 'X nahi, sirf Y' contradiction title on every video, with a relatable everyday hook like sunburn on cloudy days",
+    "Prioritise Instagram Reels first, then repost to YouTube with a YouTube-specific title and strong first-second hook",
+    "Make shareable, practical-truth videos ('why does this fail / what you didn't know') since shares drive reach",
+    "Revisit proven topics (clap switch, PIR, mic, DHT11, UV) with new angles or part 2s",
+    "Add a save-worthy ending, such as a pinout or wiring cheat sheet, to boost saves"
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprise",
-    "Posting videos only on YouTube with no Instagram version, or in English, since both got almost no reach",
-    "Repeating near-identical topics (many IR, clap and PIR titles) without a new angle"
+    "Generic '... Kaise Kaam Karta Hai? 🤔' question titles with no surprising claim",
+    "Publishing English-language videos or near-duplicate topics (multiple IR, tap and smoke detector videos) that split the audience",
+    "Posting only to YouTube; those videos rarely get above 60 views"
   ],
   "nextTopics": [
-    "Rain sensor module",
-    "LDR light sensor",
+    "Rain sensor / water sensor",
     "Gas sensor MQ-2",
-    "Ultrasonic distance sensor",
-    "Pulse sensor"
+    "Fingerprint scanner",
+    "Pulse oximeter",
+    "Wireless charger"
   ],
   "bestTimes": {
     "times": [
       "16:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (44 posts)"
+    "reason": "from our own posts: these hours averaged the most views (45 posts)"
   }
 }

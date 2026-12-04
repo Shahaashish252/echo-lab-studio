@@ -1,0 +1,42 @@
+{
+  "file": "out/auto/oximeter-is-just-light.mp4",
+  "title": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴 #shorts",
+  "description": "Oximeter aapka khoon kabhi nahi chhuta, sirf red aur IR roshni ka khel hai!\nMAX30102 ke andar kya hai, ek minute mein dekho.\n🔴 Red aur IR LED ki roshni\n📈 Har dhadkan se PPG wave\n🧮 Red/IR ratio se SpO2\n⚠️ Motion aur carbon monoxide reading bigaadte hain\nSubscribe karo Echo Lab 3D, roz ek sensor kholke dekhenge!\n#shorts #MAX30102 #pulseoximeter #SpO2 #Arduino #electronics #sensors #EchoLab3D\n\nSources:\nhttps://www.radiolocman.com/datasheet/data.html?di=615767\nhttps://lastminuteengineers.com/max30102-pulse-oximeter-heart-rate-sensor-arduino-tutorial/\nhttps://en.wikipedia.org/wiki/Pulse_oximetry\nhttps://circuitdigest.com/microcontroller-projects/how-max30102-pulse-oximeter-and-heart-rate-sensor-works-and-how-to-interface-with-arduino",
+  "sources": [
+    "https://www.radiolocman.com/datasheet/data.html?di=615767",
+    "https://lastminuteengineers.com/max30102-pulse-oximeter-heart-rate-sensor-arduino-tutorial/",
+    "https://en.wikipedia.org/wiki/Pulse_oximetry",
+    "https://circuitdigest.com/microcontroller-projects/how-max30102-pulse-oximeter-and-heart-rate-sensor-works-and-how-to-interface-with-arduino"
+  ],
+  "tags": [
+    "pulse oximeter kaise kaam karta hai",
+    "MAX30102",
+    "MAX30102 Arduino",
+    "SpO2 sensor",
+    "oximeter hindi",
+    "heart rate sensor",
+    "PPG sensor",
+    "pulse oximeter science",
+    "MAX30102 not found",
+    "I2C pull-up resistor",
+    "Arduino sensors hindi",
+    "electronics for students",
+    "Echo Lab 3D",
+    "oximeter khoon nahi naapta"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Oximeter khoon nahi, sirf roshni ka khel hai",
+  "format": "teardown3",
+  "captions": "out/auto/oximeter-is-just-light.srt",
+  "social": {
+    "instagram": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴\nRed aur IR light ka ratio hi SpO2 banta hai.\nCarbon monoxide ho toh bhi number normal dikh sakta hai!\nSave karo, Arduino banate waqt kaam aayega.\nTumhara agla sensor kaunsa chahiye? Comment mein batao!\n#MAX30102 #oximeter #Arduino #electronics #EchoLab3D",
+    "tiktok": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴 #MAX30102 #oximeter #Arduino #electronics #EchoLab3D"
+  }
+}

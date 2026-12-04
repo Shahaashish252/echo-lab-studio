@@ -972,5 +972,14 @@
     "topic": "Why a metal detector beeps for coins but not for plastic",
     "job": "20261203-065342",
     "postAt": "2026-12-04T16:00"
+  },
+  {
+    "id": "Bcxm542upSM",
+    "meta": "channel/videos/td3-oximeter-is-just-light.json",
+    "date": "2026-12-04",
+    "status": "approved",
+    "topic": "Pulse oximeter",
+    "job": "20261204-091913",
+    "postAt": "2026-12-05T16:00"
   }
 ]

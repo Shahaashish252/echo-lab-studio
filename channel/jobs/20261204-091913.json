@@ -4,7 +4,7 @@
   "hook": "Oximeter khoon nahi naapta, sirf roshni ka khel hai",
   "lang": "hi",
   "started": "2026-12-04T09:19:13",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Pulse oximeter (open with this hook: \"Oximeter khoon nahi naapta, sirf roshni ka khel hai\")\" (max30102, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "max30102"
+  "module": "max30102",
+  "finished": "2026-12-04T10:01:44",
+  "uploadId": "Bcxm542upSM"
 }
