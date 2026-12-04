@@ -968,10 +968,16 @@
     "id": "WKbcapHhB7Y",
     "meta": "channel/videos/td3-metal-detector-coin-vs-plastic.json",
     "date": "2026-12-03",
-    "status": "approved",
+    "status": "published",
     "topic": "Why a metal detector beeps for coins but not for plastic",
     "job": "20261203-065342",
-    "postAt": "2026-12-04T16:00"
+    "postAt": "2026-12-04T16:00",
+    "published": {
+      "youtube": "2026-12-04",
+      "instagram": "https://www.instagram.com/reel/DgiHyM3g-9I/",
+      "facebook": "https://www.facebook.com/reel/1936660443984451/"
+    },
+    "postedAt": "2026-12-04T21:53"
   },
   {
     "id": "Bcxm542upSM",
