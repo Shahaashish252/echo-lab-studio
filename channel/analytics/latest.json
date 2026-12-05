@@ -1,15 +1,24 @@
 {
-  "updated": "05 Dec 2026, 00:03",
+  "updated": "05 Dec 2026, 16:54",
   "youtube": {
     "subs": 9,
-    "views": 4638,
+    "views": 4639,
     "videos": [
+      {
+        "title": "Sensor dhoop nahi, sirf UV dekhta hai! ☁️ Badal mein bhi tan #shorts",
+        "id": "unddfr9R170",
+        "status": "private",
+        "published": "2026-12-04",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Metal detector sona nahi dhundta, sirf field badalta hai 🔍 #shorts",
         "id": "WKbcapHhB7Y",
         "status": "public",
         "published": "2026-12-04",
-        "views": 1,
+        "views": 7,
         "likes": 0,
         "comments": 0
       },
@@ -27,7 +36,7 @@
         "id": "mqKvf9x6PYw",
         "status": "public",
         "published": "2026-12-03",
-        "views": 2,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +45,7 @@
         "id": "-aqszly0XkQ",
         "status": "public",
         "published": "2026-12-02",
-        "views": 12,
+        "views": 14,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +72,7 @@
         "id": "L7RarfOtAxY",
         "status": "public",
         "published": "2026-11-29",
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0
       },
@@ -81,7 +90,7 @@
         "id": "XIneabrcDp4",
         "status": "public",
         "published": "2026-11-28",
-        "views": 38,
+        "views": 39,
         "likes": 1,
         "comments": 0
       },
@@ -99,7 +108,7 @@
         "id": "ycy4OrfFDTU",
         "status": "public",
         "published": "2026-11-23",
-        "views": 20,
+        "views": 19,
         "likes": 0,
         "comments": 0
       },
@@ -144,7 +153,7 @@
         "id": "LHrAN458UdQ",
         "status": "public",
         "published": "2026-11-18",
-        "views": 33,
+        "views": 35,
         "likes": 1,
         "comments": 0
       },
@@ -446,20 +455,20 @@
         "comments": 0
       },
       {
-        "title": "Hand Dryer Bina Dekhe Kaise Chalta Hai? 🤔 #shorts",
-        "id": "9m6XMbAw_3U",
-        "status": "private",
-        "published": "2026-10-24",
-        "views": 1,
-        "likes": 0,
-        "comments": 0
-      },
-      {
         "title": "Automatic Tap Haath Kaise Pehchanta Hai? 🤔 #shorts",
         "id": "D_vS9GmRqGk",
         "status": "public",
         "published": "2026-10-28",
         "views": 15,
+        "likes": 1,
+        "comments": 2
+      },
+      {
+        "title": "Lift Ka Darwaza Aapko Kaise Rokta Hai? 🤔 #shorts",
+        "id": "CCTv-pNY0Is",
+        "status": "public",
+        "published": "2026-10-27",
+        "views": 27,
         "likes": 1,
         "comments": 2
       },
@@ -848,6 +857,12 @@
         "views": 40,
         "minutes": 3,
         "subs": 0
+      },
+      {
+        "day": "2026-12-02",
+        "views": 22,
+        "minutes": 3,
+        "subs": 0
       }
     ]
   },
@@ -861,8 +876,8 @@
         "published": "2026-12-04",
         "likes": 1,
         "comments": 0,
-        "reach": 109,
-        "views": 126,
+        "reach": 141,
+        "views": 162,
         "saved": 0,
         "shares": 0
       },
@@ -872,7 +887,7 @@
         "published": "2026-12-03",
         "likes": 3,
         "comments": 0,
-        "reach": 121,
+        "reach": 122,
         "views": 141,
         "saved": 0,
         "shares": 0

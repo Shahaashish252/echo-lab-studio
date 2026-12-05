@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-04T23:44",
+  "updated": "2026-12-05T16:53",
   "videos": 47,
-  "summary": "Instagram is where the channel is growing: most recent videos get 300 to 1,400 views there, while YouTube Shorts get almost none (usually under 60) for the same videos. The best videos use a surprising 'it doesn't do what you think' hook about a specific sensor, and the strongest on shares were the UV sensor and soil sensor videos, which got 33 and 24 shares. The older question-style titles ('Kaise Kaam Karta Hai? 🤔') and the generic ones get very little anywhere, and some videos (like the Lighter and Metal detector ones) are too new to judge.",
-  "winningPattern": "A specific sensor or everyday gadget + a myth-busting 'X doesn't do Y, it only does Z' hook in Hinglish, with one emoji, posted to Instagram Reels. Surprising everyday-life questions (sunburn in clouds, DHT11 and heat) get the most likes and saves, and 'real-world puzzles' (UV, soil) get the most shares. On YouTube, only simple, familiar topics (clap switch, PIR motion, gyro robot) pass 500 views, mostly from the older October uploads.",
+  "summary": "Instagram is where the newer videos get seen, with most reaching 300 to 1,400 people, but YouTube Shorts barely move for the recent uploads (mostly under 70 views). The standout winners are the ones people share: the UV sensor video got 33 shares and the soil sensor video got 24 shares despite modest views. Older YouTube-only videos (October) hit 400 to 680 views, mostly on 'robot/clap/PIR' basics, but the newer ones aren't repeating that, and the generic 'Kaise kaam karta hai? 🤔' titles do the weakest.",
+  "winningPattern": "A everyday-object or common-sensor myth-bust in Hinglish: 'X doesn't do the obvious thing, it actually does Y' (e.g. 'Badal mein bhi sunburn kyun?', 'Soil sensor paani nahi napta, sirf ye napta hai'). The hook is a surprising everyday question or a flipped assumption, the payoff is one simple physical reason, and it is posted mainly on Instagram Reels where shares and saves come from relatable, 'send this to a friend' facts. Health/safety and daily-life angles (sunburn, drinking, heat, plants) drive shares; pure maker-spec topics drive likes only.",
   "doMore": [
-    "Keep the 'Sensor doesn't X, it only Y' title and on-screen hook, naming the exact module (DHT11, KY-038, FC-51) so makers can find it",
-    "Post every video to Instagram Reels first, since that is where views, likes and shares come from",
-    "Make more videos tied to a daily-life puzzle (sunburn on cloudy days, why dustbin opens for hand) because these get shares and saves",
-    "End with a one-line takeaway or 'save this for your project' to boost saves, which are low on most videos",
-    "Re-use the clap switch and PIR topics, which work on YouTube, with a fresh myth-busting angle"
+    "Lead with a relatable daily-life 'why' question (sunburn, plants, bins, drinking) that people want to send to a friend",
+    "Keep the 'X doesn't do Y, it does Z' title format, since it consistently gets Instagram reach of 1,000+",
+    "End with a share or save prompt like 'Send this to the friend who still believes X'",
+    "Cross-post to YouTube with a searchable title (the sensor name plus the question) since YouTube is not getting recent traction with the current titles",
+    "Re-make the October YouTube hits (PIR, clap switch, gyro robot) as myth-bust versions for Instagram"
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' question titles with no surprising claim",
-    "Posting the same Hindi videos to YouTube and expecting views without changing the title or thumbnail hook",
-    "Mixing English titles in a Hindi channel (the Arduino Uno one)"
+    "Generic 'Kaise Kaam Karta Hai? 🤔' titles with no surprise",
+    "Posting several near-duplicate topics (clap switch, PIR, IR sensor) with no new angle",
+    "Publishing only to one platform; the October videos skipped Instagram and the November ones are barely seen on YouTube"
   ],
   "nextTopics": [
-    "Why a cloudy day still gives tanning, with a UV index sensor",
-    "Gas sensor MQ-2 in a kitchen leak alarm",
-    "Why the phone screen turns off at your ear (proximity sensor)",
-    "Fingerprint scanner and how it reads ridges",
-    "Why a hand-wave under a tap or dryer works (IR proximity)"
+    "Why AC remote works but you cannot see its light (phone camera trick)",
+    "Fingerprint scanner reading a wet or cut finger",
+    "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
+    "Why a phone's proximity sensor turns the screen off during calls",
+    "Why a fridge door light turns off when closed (reed or hall switch)"
   ],
   "bestTimes": {
     "times": [

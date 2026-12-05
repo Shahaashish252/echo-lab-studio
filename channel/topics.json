@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Why AC remote works but you cannot see its light (phone camera trick)",
+      "hook": "Remote ki roshni kharab nahi, bas aapko dikhti nahi!"
+    },
+    {
+      "topic": "Fingerprint scanner reading a wet or cut finger",
+      "hook": "Geele haath pe fingerprint lock fail kyun hota hai?"
+    },
+    {
+      "topic": "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
+      "hook": "Tattoo se smartwatch ki reading galat kyun aati hai?"
+    },
+    {
+      "topic": "Why a phone's proximity sensor turns the screen off during calls",
+      "hook": "Call pe gaal se screen band kyun hoti hai?"
+    },
+    {
+      "topic": "Why a fridge door light turns off when closed (reed or hall switch)",
+      "hook": "Fridge band karte hi light ko kaise pata chalta hai?"
+    },
+    {
       "topic": "Wireless charger",
       "hook": "Wireless charging hawa se nahi, magnetic field se hoti hai",
       "module": ""
