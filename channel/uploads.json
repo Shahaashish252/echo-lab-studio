@@ -983,10 +983,16 @@
     "id": "Bcxm542upSM",
     "meta": "channel/videos/td3-oximeter-is-just-light.json",
     "date": "2026-12-04",
-    "status": "approved",
+    "status": "published",
     "topic": "Pulse oximeter",
     "job": "20261204-091913",
-    "postAt": "2026-12-05T16:00"
+    "postAt": "2026-12-05T16:00",
+    "published": {
+      "youtube": "2026-12-05",
+      "instagram": "https://www.instagram.com/reel/DgkareMsMF4/",
+      "facebook": "https://www.facebook.com/reel/1030059306816254/"
+    },
+    "postedAt": "2026-12-05T19:18"
   },
   {
     "id": "unddfr9R170",
