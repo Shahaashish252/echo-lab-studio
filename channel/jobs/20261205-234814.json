@@ -4,7 +4,7 @@
   "hook": "Tank overflow kyun nahi hota? Isme dimaag nahi, sirf float hai",
   "lang": "hi",
   "started": "2026-12-05T23:48:14",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Water tank level float (open with this hook: \"Tank overflow kyun nahi hota? Isme dimaag nahi, sirf float hai\")\" (float, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "float"
+  "module": "float",
+  "finished": "2026-12-06T00:16:21",
+  "uploadId": "MSBbxLwsraM"
 }

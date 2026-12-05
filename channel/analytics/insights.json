@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-05T16:53",
-  "videos": 47,
-  "summary": "Instagram is where the newer videos get seen, with most reaching 300 to 1,400 people, but YouTube Shorts barely move for the recent uploads (mostly under 70 views). The standout winners are the ones people share: the UV sensor video got 33 shares and the soil sensor video got 24 shares despite modest views. Older YouTube-only videos (October) hit 400 to 680 views, mostly on 'robot/clap/PIR' basics, but the newer ones aren't repeating that, and the generic 'Kaise kaam karta hai? 🤔' titles do the weakest.",
-  "winningPattern": "A everyday-object or common-sensor myth-bust in Hinglish: 'X doesn't do the obvious thing, it actually does Y' (e.g. 'Badal mein bhi sunburn kyun?', 'Soil sensor paani nahi napta, sirf ye napta hai'). The hook is a surprising everyday question or a flipped assumption, the payoff is one simple physical reason, and it is posted mainly on Instagram Reels where shares and saves come from relatable, 'send this to a friend' facts. Health/safety and daily-life angles (sunburn, drinking, heat, plants) drive shares; pure maker-spec topics drive likes only.",
+  "updated": "2026-12-05T23:47",
+  "videos": 48,
+  "summary": "Instagram is where the newer videos get most of their views, usually 1,000 to 1,400 each, but almost nobody shares or saves them, so reach is not turning into fans. YouTube only got real views (400 to 680) from the October to early November videos, and the newer ones get almost none there. The best results came from short, surprising 'X doesn't do Y, it only does Z' titles about everyday objects, and the weak ones are generic 'How does X work?' titles and very niche sensors.",
+  "winningPattern": "Everyday, relatable object or sensor + a myth-busting 'doesn't do X, only does Y' hook in Hinglish, with one emoji and #shorts. Instagram is the volume platform for these (Joystick, DHT11, Breathalyzer, Sensor Garmi at 1,100 to 1,400 views). The strongest shares come from a relatable real-life problem hook ('Badal mein bhi sunburn kyun?' with 33 shares, and the soil sensor video with 24 shares on only 150 views). The strongest YouTube results came from the 'Clap Switch', 'Gyro robot' and 'PIR sensor' videos, which were all about well-known maker topics posted in October.",
   "doMore": [
-    "Lead with a relatable daily-life 'why' question (sunburn, plants, bins, drinking) that people want to send to a friend",
-    "Keep the 'X doesn't do Y, it does Z' title format, since it consistently gets Instagram reach of 1,000+",
-    "End with a share or save prompt like 'Send this to the friend who still believes X'",
-    "Cross-post to YouTube with a searchable title (the sensor name plus the question) since YouTube is not getting recent traction with the current titles",
-    "Re-make the October YouTube hits (PIR, clap switch, gyro robot) as myth-bust versions for Instagram"
+    "Use the myth-bust hook ('X doesn't do Y, only Z') on everyday objects people already use or worry about, like sunburn, alcohol tests and water quality.",
+    "Pick topics tied to a personal real-life question or problem, since those got the shares (UV sunburn, soil sensor), and end with a line asking viewers to send it to a friend who would ask the same question.",
+    "Remake the proven YouTube topics (clap switch, PIR, gyro robot, line follower) with the newer sharper hook, since they already show YouTube demand.",
+    "Add a save-worthy ending such as a pin list, wiring tip or 'save this for your project' card, because saves and shares are close to zero on most videos.",
+    "Post the same video to YouTube and Instagram together, because the last 25 videos went almost only to Instagram and YouTube got almost nothing."
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' titles with no surprise",
-    "Posting several near-duplicate topics (clap switch, PIR, IR sensor) with no new angle",
-    "Publishing only to one platform; the October videos skipped Instagram and the November ones are barely seen on YouTube"
+    "Stop 'Kaise Kaam Karta Hai? 🤔' question titles with no surprise (Lift, Tap, Mall door, Smoke alarm), as they all got under 35 views.",
+    "Stop posting very niche parts (geophone, thermocouple, encoder, metal detector) without an everyday hook, since they sit around 150 to 500 views with no engagement.",
+    "Stop publishing the same topic repeatedly (clap switch has 4 videos, IR sensor has many), because it splits views instead of building them."
   ],
   "nextTopics": [
-    "Why AC remote works but you cannot see its light (phone camera trick)",
-    "Fingerprint scanner reading a wet or cut finger",
-    "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
-    "Why a phone's proximity sensor turns the screen off during calls",
-    "Why a fridge door light turns off when closed (reed or hall switch)"
+    "Phone ka fingerprint sensor",
+    "Gas stove leak alarm (MQ sensor)",
+    "Smartwatch heart rate",
+    "Water tank level float",
+    "Room AC thermostat"
   ],
   "bestTimes": {
     "times": [
       "16:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (46 posts)"
+    "reason": "from our own posts: these hours averaged the most views (47 posts)"
   }
 }

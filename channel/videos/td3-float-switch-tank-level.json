@@ -1,0 +1,43 @@
+{
+  "file": "out/auto/float-switch-tank-level.mp4",
+  "title": "Tank overflow kyun nahi hota? Chip nahi, sirf float 💧 #shorts",
+  "description": "Tank overflow rokne wale float mein koi chip nahi hota!\nEk magnet wala float aur reed switch, bas itna hi.\n💧 Float paani ke saath uthta hai\n🧲 Magnet reed contact ko band karta hai\n⚡ Limit: 0.5 A, 100 V DC\n🔧 Pump motor ke liye contactor lagao\nSubscribe karo Echo Lab 3D ko, har sensor kholke dekhenge!\n#shorts #floatswitch #arduino #sensor #electronics #reedswitch #diy #hindi\n\nSources:\nhttps://en.wikipedia.org/wiki/Float_switch\nhttps://www.digikey.com/en/ptm/s/standex-meder-electronics/liquid-level-sensing-technology/tutorial?slide=3\nhttps://www.firgelliauto.com/blogs/mechanisms/float-switch\nhttps://viox.com/what-is-a-float-switch/",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Float_switch",
+    "https://www.digikey.com/en/ptm/s/standex-meder-electronics/liquid-level-sensing-technology/tutorial?slide=3",
+    "https://www.firgelliauto.com/blogs/mechanisms/float-switch",
+    "https://viox.com/what-is-a-float-switch/",
+    "https://en.wikipedia.org/wiki/Float_(liquid_level)",
+    "https://www.gadgetronicx.com/interfacing-float-sensor-arduino/",
+    "https://canadarobotix.com/blogs/how-to/water-level-float-switch-guide"
+  ],
+  "tags": [
+    "float switch",
+    "float switch kaise kaam karta hai",
+    "water tank level sensor",
+    "tank overflow kaise rukta hai",
+    "reed switch",
+    "float sensor arduino",
+    "sump pump float switch",
+    "INPUT_PULLUP",
+    "water level sensor hindi",
+    "arduino project hindi",
+    "electronics for beginners",
+    "echo lab 3d"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Tank overflow kyun nahi? Dimaag nahi, float!",
+  "format": "teardown3",
+  "captions": "out/auto/float-switch-tank-level.srt",
+  "social": {
+    "instagram": "Tank overflow kyun nahi hota? 💧\nIsme chip nahi, sirf magnet wala float hai.\nFloat uthta hai, reed contact band hota hai.\nPump motor ke liye contactor zaroor lagao.\nSave karo apne project ke liye!\nComment mein batao: tumhare tank mein kaunsa sensor hai?\n#floatswitch #arduino #electronics #sensor #shorts",
+    "tiktok": "Tank overflow kyun nahi hota? Chip nahi, sirf float 💧 #floatswitch #arduino #electronics #sensor #shorts"
+  }
+}

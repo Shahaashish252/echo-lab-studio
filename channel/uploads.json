@@ -1002,5 +1002,14 @@
     "topic": "Why a cloudy day still gives tanning, with a UV index sensor",
     "job": "20261204-234422",
     "postAt": "2026-12-06T16:00"
+  },
+  {
+    "id": "MSBbxLwsraM",
+    "meta": "channel/videos/td3-float-switch-tank-level.json",
+    "date": "2026-12-06",
+    "status": "approved",
+    "topic": "Water tank level float",
+    "job": "20261205-234814",
+    "postAt": "2026-12-07T16:00"
   }
 ]

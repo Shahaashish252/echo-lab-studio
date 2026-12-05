@@ -1,9 +1,18 @@
 {
-  "updated": "05 Dec 2026, 16:54",
+  "updated": "06 Dec 2026, 00:16",
   "youtube": {
     "subs": 9,
-    "views": 4639,
+    "views": 4651,
     "videos": [
+      {
+        "title": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴 #shorts",
+        "id": "Bcxm542upSM",
+        "status": "public",
+        "published": "2026-12-05",
+        "views": 4,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Sensor dhoop nahi, sirf UV dekhta hai! ☁️ Badal mein bhi tan #shorts",
         "id": "unddfr9R170",
@@ -18,16 +27,7 @@
         "id": "WKbcapHhB7Y",
         "status": "public",
         "published": "2026-12-04",
-        "views": 7,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴 #shorts",
-        "id": "Bcxm542upSM",
-        "status": "private",
-        "published": "2026-12-04",
-        "views": 0,
+        "views": 9,
         "likes": 0,
         "comments": 0
       },
@@ -207,7 +207,7 @@
         "id": "m2busj2Fu4c",
         "status": "public",
         "published": "2026-11-12",
-        "views": 70,
+        "views": 72,
         "likes": 2,
         "comments": 2
       },
@@ -709,12 +709,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-07",
-        "views": 58,
-        "minutes": 6,
-        "subs": 0
-      },
-      {
         "day": "2026-11-08",
         "views": 8,
         "minutes": 1,
@@ -871,13 +865,24 @@
     "followers": 32,
     "posts": [
       {
+        "title": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴",
+        "url": "https://www.instagram.com/reel/DgkareMsMF4/",
+        "published": "2026-12-05",
+        "likes": 0,
+        "comments": 0,
+        "reach": 110,
+        "views": 125,
+        "saved": 2,
+        "shares": 0
+      },
+      {
         "title": "Metal detector sona nahi dhundta! 🔍",
         "url": "https://www.instagram.com/reel/DgiHyM3g-9I/",
         "published": "2026-12-04",
         "likes": 1,
         "comments": 0,
-        "reach": 141,
-        "views": 162,
+        "reach": 144,
+        "views": 165,
         "saved": 0,
         "shares": 0
       },
@@ -932,7 +937,7 @@
         "likes": 11,
         "comments": 0,
         "reach": 794,
-        "views": 928,
+        "views": 929,
         "saved": 6,
         "shares": 3
       },
@@ -953,8 +958,8 @@
         "published": "2026-11-28",
         "likes": 5,
         "comments": 0,
-        "reach": 290,
-        "views": 314,
+        "reach": 291,
+        "views": 316,
         "saved": 2,
         "shares": 2
       },
@@ -1133,17 +1138,6 @@
         "views": 1315,
         "saved": 4,
         "shares": 1
-      },
-      {
-        "title": "Gaadi deewar se pehle khud kaise rukti hai? 🚗",
-        "url": "https://www.instagram.com/reel/DfRkG9tlfHi/",
-        "published": "2026-11-03",
-        "likes": 2,
-        "comments": 2,
-        "reach": 132,
-        "views": 154,
-        "saved": 0,
-        "shares": 0
       }
     ]
   }
