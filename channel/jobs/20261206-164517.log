@@ -112,3 +112,17 @@ events 64 dur 63.66 → page/events.json
   $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1796555937/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-weighing-
 
 == sound + master
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with numpy --with scipy --with soundfile --with soxr python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/mix.
+Downloading scipy (33.7MiB)
+ Downloaded scipy
+Installed 7 packages in 27ms
+mix 64.2 s
+  $ sh core/render/mux.sh /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-weighing-scale-myth-bust.video.mp4 /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/mix.wav /home/run
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/weighing-scale-myth-bust.mp4
+    I:         -14.2 LUFS
+    LRA:         1.9 LU
+    Peak:       -1.2 dBFS
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python core/render/srt.py /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/cues.json /home/runner/work/echo-lab-studio/echo-lab-studio/ou
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/weighing-scale-myth-bust.srt 17 cues
+
+== youtube upload
