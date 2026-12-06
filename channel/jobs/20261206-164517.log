@@ -12,3 +12,82 @@
   Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading onnxruntime (26.5MiB)
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 14ms
+[0;93m2026-12-06 16:48:26.907937788 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.04s  वेइंग मशीन वज़न नहीं, सिर्फ़ झुकाव नापती है!
+  a2    3.22s  ये एच एक्स सात सौ ग्यारह है, बस दो तार!
+  a3    2.60s  ये लोड सेल है, धातु का स्प्रिंग ब्लॉक।
+  a4    4.17s  वज़न से गेज लंबा, पतला होता है, रेज़िस्टेंस बढ़ता है।
+  a5    2.83s  चार स्ट्रेन गेज, व्हीटस्टोन ब्रिज में जुड़े हैं।
+  a6    2.92s  पीछे की चिप सिग्नल बड़ा करके डिजिटल बनाती है।
+  b1    2.44s  लोड सेल का वोल्टेज बहुत छोटा होता है।
+  b2    4.01s  अरडुइनो सीधे नहीं पढ़ सकता, इसलिए एम्प्लीफायर चाहिए।
+  b3    2.85s  डी आउट लो हो, तो पचीस पल्स भेजो।
+  b4    3.71s  वज़न से झुकाव, झुकाव से रेज़िस्टेंस, फिर वोल्टेज।
+  b5    3.13s  कैलिब्रेशन फ़ैक्टर बराबर रीडिंग भाग जाना हुआ वज़न।
+  b6    4.28s  पाँच वोल्ट, गेन एक सौ अट्ठाईस, फुल स्केल बीस मिली वोल्ट।
+  c1    3.93s  रेटिंग से ज़्यादा लोड नहीं। दस या अस्सी सैंपल प्रति सेकंड।
+  c2    3.17s  किचन स्केल, टैंक का लेवल, और बाथरूम स्केल।
+  c3    4.01s  ओवरलोड से धातु मुड़ती है, तापमान से रीडिंग खिसकती है।
+  c4    4.55s  दो पॉइंट छह से पाँच पॉइंट पाँच वोल्ट दो, खाली स्केल पर शुरू करो।
+  c5    3.39s  सेव करो, और कमेंट में बताओ, कैलिब्रेशन में दिक्कत आई?
+  voice (Piper pratham, local) 58.2s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-06 16:48:30.036432160 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.08s  वेइंग मशीन वज़न नहीं, सिर्फ़ झुकाव नापती है!
+  a2    3.15s  ये एच एक्स सात सौ ग्यारह है, बस दो तार!
+  a3    2.50s  ये लोड सेल है, धातु का स्प्रिंग ब्लॉक।
+  a4    4.03s  वज़न से गेज लंबा, पतला होता है, रेज़िस्टेंस बढ़ता है।
+  a5    2.78s  चार स्ट्रेन गेज, व्हीटस्टोन ब्रिज में जुड़े हैं।
+  a6    2.76s  पीछे की चिप सिग्नल बड़ा करके डिजिटल बनाती है।
+  b1    2.37s  लोड सेल का वोल्टेज बहुत छोटा होता है।
+  b2    3.56s  अरडुइनो सीधे नहीं पढ़ सकता, इसलिए एम्प्लीफायर चाहिए।
+  b3    2.67s  डी आउट लो हो, तो पचीस पल्स भेजो।
+  b4    3.64s  वज़न से झुकाव, झुकाव से रेज़िस्टेंस, फिर वोल्टेज।
+  b5    3.01s  कैलिब्रेशन फ़ैक्टर बराबर रीडिंग भाग जाना हुआ वज़न।
+  b6    4.14s  पाँच वोल्ट, गेन एक सौ अट्ठाईस, फुल स्केल बीस मिली वोल्ट।
+  c1    3.85s  रेटिंग से ज़्यादा लोड नहीं। दस या अस्सी सैंपल प्रति सेकंड।
+  c2    3.01s  किचन स्केल, टैंक का लेवल, और बाथरूम स्केल।
+  c3    3.91s  ओवरलोड से धातु मुड़ती है, तापमान से रीडिंग खिसकती है।
+  c4    4.57s  दो पॉइंट छह से पाँच पॉइंट पाँच वोल्ट दो, खाली स्केल पर शुरू करो।
+  c5    3.41s  सेव करो, और कमेंट में बताओ, कैलिब्रेशन में दिक्कत आई?
+  voice (Piper pratham, local) 56.5s at length 1.0
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-06 16:48:31.828299330 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.10s  वेइंग मशीन वज़न नहीं, सिर्फ़ झुकाव नापती है!
+  a2    3.08s  ये एच एक्स सात सौ ग्यारह है, बस दो तार!
+  a3    2.39s  ये लोड सेल है, धातु का स्प्रिंग ब्लॉक।
+  a4    3.67s  वज़न से गेज लंबा, पतला होता है, रेज़िस्टेंस बढ़ता है।
+  a5    2.78s  चार स्ट्रेन गेज, व्हीटस्टोन ब्रिज में जुड़े हैं।
+  a6    2.71s  पीछे की चिप सिग्नल बड़ा करके डिजिटल बनाती है।
+  b1    2.36s  लोड सेल का वोल्टेज बहुत छोटा होता है।
+  b2    3.68s  अरडुइनो सीधे नहीं पढ़ सकता, इसलिए एम्प्लीफायर चाहिए।
+  b3    2.79s  डी आउट लो हो, तो पचीस पल्स भेजो।
+  b4    3.62s  वज़न से झुकाव, झुकाव से रेज़िस्टेंस, फिर वोल्टेज।
+  b5    2.94s  कैलिब्रेशन फ़ैक्टर बराबर रीडिंग भाग जाना हुआ वज़न।
+  b6    4.04s  पाँच वोल्ट, गेन एक सौ अट्ठाईस, फुल स्केल बीस मिली वोल्ट।
+  c1    3.83s  रेटिंग से ज़्यादा लोड नहीं। दस या अस्सी सैंपल प्रति सेकंड।
+  c2    3.12s  किचन स्केल, टैंक का लेवल, और बाथरूम स्केल।
+  c3    3.64s  ओवरलोड से धातु मुड़ती है, तापमान से रीडिंग खिसकती है।
+  c4    4.47s  दो पॉइंट छह से पाँच पॉइंट पाँच वोल्ट दो, खाली स्केल पर शुरू करो।
+  c5    3.36s  सेव करो, और कमेंट में बताओ, कैलिब्रेशन में दिक्कत आई?
+  voice (Piper pratham, local) 55.6s at length 0.95
+
+== 3D model + drawings (render tools)
