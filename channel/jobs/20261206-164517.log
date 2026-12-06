@@ -98,3 +98,17 @@ Installed 12 packages in 14ms
 events 64 dur 63.66 → page/events.json
 
 == render (cloud, 10 parts)
+  dispatched 10 parts (job 1796555937)
+  0/10 parts (0 min)
+  0/10 parts (1 min)
+  6/10 parts (2 min)
+  6/10 parts (3 min)
+  7/10 parts (4 min)
+  7/10 parts (5 min)
+  7/10 parts (6 min)
+  8/10 parts (7 min)
+  8/10 parts (8 min)
+  10/10 parts (9 min)
+  $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1796555937/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-weighing-
+
+== sound + master
