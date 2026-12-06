@@ -76,11 +76,6 @@
       "module": ""
     },
     {
-      "topic": "Load cell (weighing scale)",
-      "hook": "How a metal bar feels your weight.",
-      "module": ""
-    },
-    {
       "topic": "Rain sensor",
       "hook": "How car wipers know it's raining.",
       "module": ""
@@ -178,6 +173,7 @@
     "Why a metal detector beeps for coins but not for plastic",
     "Pulse oximeter",
     "Why a cloudy day still gives tanning, with a UV index sensor",
-    "Water tank level float"
+    "Water tank level float",
+    "Digital weighing scale"
   ]
 }

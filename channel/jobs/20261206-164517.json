@@ -4,7 +4,7 @@
   "hook": "Weighing machine wajan nahi, sirf jhukav naapti hai",
   "lang": "hi",
   "started": "2026-12-06T16:45:17",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Digital weighing scale (open with this hook: \"Weighing machine wajan nahi, sirf jhukav naapti hai\")\" (hx711, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "hx711"
+  "module": "hx711",
+  "finished": "2026-12-06T16:59:35",
+  "uploadId": "xPw1xQvxn2k"
 }

@@ -1,0 +1,41 @@
+{
+  "file": "out/auto/weighing-scale-myth-bust.mp4",
+  "title": "Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #shorts",
+  "description": "Weighing machine wajan nahi naapti, ye sirf ek metal ka jhukav naapti hai!\nLoad cell + HX711 ka poora funda 3D mein.\n⚖️ Load cell mein 4 strain gauge hote hain\n🔌 HX711 sirf 2 taar se data deta hai\n📈 Gain 128, 64 ya 32 se signal bada hota hai\n🎯 Calibration factor = reading / known weight\nSubscribe karo Echo Lab 3D ko, har hafte ek sensor kholke dekhte hain!\n#shorts #hx711 #loadcell #arduino #weighingscale #electronics #echolab3d\n\nSources:\nhttps://randomnerdtutorials.com/arduino-load-cell-hx711/\nhttps://en.wikipedia.org/wiki/Strain_gauge\nhttps://lastminuteengineers.com/hx711-load-cell-digital-weighing-scale-arduino-tutorial/\nhttps://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/73/HX711.pdf (via search summary)",
+  "sources": [
+    "https://randomnerdtutorials.com/arduino-load-cell-hx711/",
+    "https://en.wikipedia.org/wiki/Strain_gauge",
+    "https://lastminuteengineers.com/hx711-load-cell-digital-weighing-scale-arduino-tutorial/",
+    "https://e2e.ti.com/cfs-file/__key/communityserver-discussions-components-files/73/HX711.pdf (via search summary)",
+    "https://en.wikipedia.org/wiki/Load_cell"
+  ],
+  "tags": [
+    "hx711 load cell",
+    "weighing scale kaise kaam karta hai",
+    "load cell arduino",
+    "strain gauge kya hai",
+    "wheatstone bridge",
+    "hx711 calibration",
+    "digital weighing machine",
+    "load cell hindi",
+    "arduino weighing scale",
+    "hx711 tutorial hindi",
+    "echo lab 3d",
+    "sensor explained hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Machine wajan nahi, jhukav naapti hai",
+  "format": "teardown3",
+  "captions": "out/auto/weighing-scale-myth-bust.srt",
+  "social": {
+    "instagram": "Weighing machine wajan nahi naapti! ⚖️\nWo sirf metal ka jhukav naapti hai.\nStrain gauge ka resistance badlta hai, HX711 use bada karta hai.\nSoftware calibration factor se grams banata hai.\nSave karo aur Arduino banane wale dost ko bhejo!\nComment mein batao: calibration mein kya dikkat aayi?\n#hx711 #loadcell #arduino #electronics #echolab3d",
+    "tiktok": "Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #hx711 #loadcell #arduino #electronics #echolab3d"
+  }
+}

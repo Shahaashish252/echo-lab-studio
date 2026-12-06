@@ -1,32 +1,31 @@
 {
-  "updated": "2026-12-05T23:47",
-  "videos": 48,
-  "summary": "Instagram is where the newer videos get most of their views, usually 1,000 to 1,400 each, but almost nobody shares or saves them, so reach is not turning into fans. YouTube only got real views (400 to 680) from the October to early November videos, and the newer ones get almost none there. The best results came from short, surprising 'X doesn't do Y, it only does Z' titles about everyday objects, and the weak ones are generic 'How does X work?' titles and very niche sensors.",
-  "winningPattern": "Everyday, relatable object or sensor + a myth-busting 'doesn't do X, only does Y' hook in Hinglish, with one emoji and #shorts. Instagram is the volume platform for these (Joystick, DHT11, Breathalyzer, Sensor Garmi at 1,100 to 1,400 views). The strongest shares come from a relatable real-life problem hook ('Badal mein bhi sunburn kyun?' with 33 shares, and the soil sensor video with 24 shares on only 150 views). The strongest YouTube results came from the 'Clap Switch', 'Gyro robot' and 'PIR sensor' videos, which were all about well-known maker topics posted in October.",
+  "updated": "2026-12-06T16:45",
+  "videos": 49,
+  "summary": "Instagram is where most of the audience is now: the newer 'X doesn't do Y, it only does Z' videos get roughly 150 to 1,400 views each, while the same style on YouTube gets almost nothing (usually under 50). YouTube's best results are the older October videos (about 400 to 680 views), but those were not reposted to Instagram. Shares and saves are rare, and the few videos that earned them (UV sensor, DHT11, breathalyzer, soil sensor) have a surprising-fact or 'I always wondered that' feel.",
+  "winningPattern": "A short Hinglish title that busts a myth about a familiar sensor or gadget: '[Device] doesn't do [obvious thing], it only does [real mechanism]', often with one emoji. Best on Instagram Reels, where it reaches 1,000+ people. The strongest videos tie to a real-life situation people have experienced (sunburn on a cloudy day, drunk-driving checks, a hot room, a game joystick). YouTube does better with plain curiosity questions or bold claims about a well-known gadget (PIR motion sensor, clap switch, gyro robot), which got 400 to 680 views.",
   "doMore": [
-    "Use the myth-bust hook ('X doesn't do Y, only Z') on everyday objects people already use or worry about, like sunburn, alcohol tests and water quality.",
-    "Pick topics tied to a personal real-life question or problem, since those got the shares (UV sunburn, soil sensor), and end with a line asking viewers to send it to a friend who would ask the same question.",
-    "Remake the proven YouTube topics (clap switch, PIR, gyro robot, line follower) with the newer sharper hook, since they already show YouTube demand.",
-    "Add a save-worthy ending such as a pin list, wiring tip or 'save this for your project' card, because saves and shares are close to zero on most videos.",
-    "Post the same video to YouTube and Instagram together, because the last 25 videos went almost only to Instagram and YouTube got almost nothing."
+    "Keep the 'X doesn't do Y, only Z' title but pick everyday-life subjects (sunburn, alcohol check, room heat, phone, car) over niche parts like encoders or geophones",
+    "Post every video on both platforms; the October YouTube hits were never put on Instagram, so test them there",
+    "Reuse YouTube's proven topics (PIR, clap switch, gyro/balancing robot, line follower) with the myth-busting hook on Instagram",
+    "End each video with a share or save prompt like 'send this to a friend who builds Arduino' since shares and saves are weak",
+    "Retitle and repost the UV 'badal mein bhi sunburn' idea: it earned the most shares (33) but has a duplicate with 0 views"
   ],
   "stopDoing": [
-    "Stop 'Kaise Kaam Karta Hai? 🤔' question titles with no surprise (Lift, Tap, Mall door, Smoke alarm), as they all got under 35 views.",
-    "Stop posting very niche parts (geophone, thermocouple, encoder, metal detector) without an everyday hook, since they sit around 150 to 500 views with no engagement.",
-    "Stop publishing the same topic repeatedly (clap switch has 4 videos, IR sensor has many), because it splits views instead of building them."
+    "Publishing niche or technical topics (encoder, metal detector, geophone, oximeter, lighter) that stall under 200 Instagram views",
+    "Posting the same idea twice (two UV videos, three clap-switch videos) and repeating question-style titles like 'Kaise Pata Chalta Hai? 🤔' that drew under 30 views"
   ],
   "nextTopics": [
-    "Phone ka fingerprint sensor",
-    "Gas stove leak alarm (MQ sensor)",
-    "Smartwatch heart rate",
-    "Water tank level float",
-    "Room AC thermostat"
+    "Fingerprint scanner",
+    "Phone proximity sensor during calls",
+    "Smart bulb or LDR auto light",
+    "Car reverse parking sensor",
+    "Digital weighing scale"
   ],
   "bestTimes": {
     "times": [
       "16:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (47 posts)"
+    "reason": "from our own posts: these hours averaged the most views (48 posts)"
   }
 }

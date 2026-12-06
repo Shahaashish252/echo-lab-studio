@@ -1017,5 +1017,14 @@
     "topic": "Water tank level float",
     "job": "20261205-234814",
     "postAt": "2026-12-07T16:00"
+  },
+  {
+    "id": "xPw1xQvxn2k",
+    "meta": "channel/videos/td3-weighing-scale-myth-bust.json",
+    "date": "2026-12-06",
+    "status": "approved",
+    "topic": "Digital weighing scale",
+    "job": "20261206-164517",
+    "postAt": "2026-12-08T16:00"
   }
 ]
