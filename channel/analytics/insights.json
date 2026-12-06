@@ -1,31 +1,32 @@
 {
-  "updated": "2026-12-06T16:45",
-  "videos": 49,
-  "summary": "Instagram is where most of the audience is now: the newer 'X doesn't do Y, it only does Z' videos get roughly 150 to 1,400 views each, while the same style on YouTube gets almost nothing (usually under 50). YouTube's best results are the older October videos (about 400 to 680 views), but those were not reposted to Instagram. Shares and saves are rare, and the few videos that earned them (UV sensor, DHT11, breathalyzer, soil sensor) have a surprising-fact or 'I always wondered that' feel.",
-  "winningPattern": "A short Hinglish title that busts a myth about a familiar sensor or gadget: '[Device] doesn't do [obvious thing], it only does [real mechanism]', often with one emoji. Best on Instagram Reels, where it reaches 1,000+ people. The strongest videos tie to a real-life situation people have experienced (sunburn on a cloudy day, drunk-driving checks, a hot room, a game joystick). YouTube does better with plain curiosity questions or bold claims about a well-known gadget (PIR motion sensor, clap switch, gyro robot), which got 400 to 680 views.",
+  "updated": "2026-12-06T23:34",
+  "videos": 48,
+  "summary": "Instagram is now where most views come from (about 1,000+ per video on the best ones), while YouTube Shorts gives only 5-50 views on recent videos after doing better in October (hundreds of views). The videos people share and save most are 'X doesn't do Y, it only does Z' explainers about surprising everyday sensors, especially the UV sensor video (33 shares) and the soil sensor video (24 shares). Question-style titles ('Kaise pata chalta hai? 🤔') and generic topics get almost no response, and several videos have zero engagement.",
+  "winningPattern": "A single sensor or everyday device + a myth-busting hook in the 'X nahi karta, sirf Y karta hai' format (Hindi, Hinglish, with a relatable surprise like 'badal mein bhi sunburn' or 'joystick mein sirf 2 resistor'), a short emoji-tagged title, posted on Instagram Reels. Best shares come from practical, personal-relevance topics (sunburn, plants, health) and best saves/likes from relatable gadget reveals (DHT11, breathalyzer, joystick).",
   "doMore": [
-    "Keep the 'X doesn't do Y, only Z' title but pick everyday-life subjects (sunburn, alcohol check, room heat, phone, car) over niche parts like encoders or geophones",
-    "Post every video on both platforms; the October YouTube hits were never put on Instagram, so test them there",
-    "Reuse YouTube's proven topics (PIR, clap switch, gyro/balancing robot, line follower) with the myth-busting hook on Instagram",
-    "End each video with a share or save prompt like 'send this to a friend who builds Arduino' since shares and saves are weak",
-    "Retitle and repost the UV 'badal mein bhi sunburn' idea: it earned the most shares (33) but has a duplicate with 0 views"
+    "Keep the 'X doesn't do A, only does B' myth-bust hook in the first line on screen",
+    "Pick topics tied to personal life (skin, plants, health, home safety) since they get shared the most",
+    "Post every video on Instagram Reels first, since it brings 10-50x more views than YouTube currently",
+    "Add a clear save/share prompt at the end, like 'Dost ko bhejo jo ye sochta hai'",
+    "Remake the UV, soil and clap switch topics with a stronger angle, as they already proved interest"
   ],
   "stopDoing": [
-    "Publishing niche or technical topics (encoder, metal detector, geophone, oximeter, lighter) that stall under 200 Instagram views",
-    "Posting the same idea twice (two UV videos, three clap-switch videos) and repeating question-style titles like 'Kaise Pata Chalta Hai? 🤔' that drew under 30 views"
+    "Question titles like 'Kaise Pata Chalta Hai? 🤔' with no surprising claim",
+    "Posting only to YouTube without Instagram, or posting near-duplicate topics (clap switch, UV, PIR repeated many times)",
+    "English-language videos, which got little response compared with Hindi"
   ],
   "nextTopics": [
+    "Fitness band heart rate with green light",
+    "Smart AC thermostat",
     "Fingerprint scanner",
-    "Phone proximity sensor during calls",
-    "Smart bulb or LDR auto light",
-    "Car reverse parking sensor",
-    "Digital weighing scale"
+    "Water level sensor in a tank",
+    "Power bank charge indicator"
   ],
   "bestTimes": {
     "times": [
       "16:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (48 posts)"
+    "reason": "from our own posts: these hours averaged the most views (47 posts)"
   }
 }

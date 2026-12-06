@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Fitness band heart rate with green light",
+      "hook": "Band dil nahi sunta, sirf aapki khoon ki roshni dekhta hai"
+    },
+    {
+      "topic": "Smart AC thermostat",
+      "hook": "AC thanda nahi karta, sirf garmi bahar phenkta hai ❄️"
+    },
+    {
+      "topic": "Fingerprint scanner",
+      "hook": "Fingerprint scanner ungli nahi dekhta, sirf uski photo kheenchta hai"
+    },
+    {
+      "topic": "Water level sensor in a tank",
+      "hook": "Tanki bhar gayi, ye kaise pata chalta hai? Paani nahi, current!"
+    },
+    {
+      "topic": "Power bank charge indicator",
+      "hook": "Power bank ke LED battery nahi gintey, sirf voltage padhte hain 🔋"
+    },
+    {
       "topic": "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
       "hook": "Tattoo se smartwatch ki reading galat kyun aati hai?",
       "module": "max30102"
