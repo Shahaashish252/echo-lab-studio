@@ -1,0 +1,16 @@
+{
+  "id": "20261206-164517",
+  "topic": "Digital weighing scale",
+  "hook": "Weighing machine wajan nahi, sirf jhukav naapti hai",
+  "lang": "hi",
+  "started": "2026-12-06T16:45:17",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Digital weighing scale (open with this hook: \"Weighing machine wajan nahi, sirf jhukav naapti hai\")\" (hx711, Claude)",
+      "at": "2026-12-06T16:45:17"
+    }
+  ],
+  "format": "teardown3",
+  "module": "hx711"
+}
