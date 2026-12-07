@@ -12,3 +12,38 @@
   Thermistor garmi nahi naapta, sirf resistance badalta hai 🌡️ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 8ms
+[0;93m2026-12-07 17:59:25.244170702 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.83s  थर्मामीटर गर्मी नहीं नापता, सिर्फ रेजिस्टेंस बदलता है
+  a2    3.44s  थर्मिस्टर मॉड्यूल, तीन पॉइंट तीन या पाँच वोल्ट
+  a3    2.67s  थर्मिस्टर गर्म होते ही रेजिस्टेंस घटाता है
+  a4    3.63s  यह गिरावट सीधी लाइन नहीं, एक्सपोनेंशियल होती है
+  a5    2.71s  कंपैरेटर चिप वोल्टेज को रेफरेंस से मिलाती है
+  a6    3.21s  पॉट रेफरेंस सेट करता है, नतीजा डी ओ पिन पर
+  b1    3.03s  थर्मिस्टर और दस के रेजिस्टर: वोल्टेज डिवाइडर
+  b2    2.60s  बीच का वोल्टेज ए ओ पिन पर आता है
+  b3    2.86s  कंपैरेटर इसे रेफरेंस से मिलाकर डी ओ देता है
+  b4    3.94s  गर्मी बढ़ी, रेजिस्टेंस घटा, इसलिए वोल्टेज बदला
+  b5    3.86s  ए डी सी से रेजिस्टेंस निकालो, फिर बी इक्वेशन लगाओ
+  b6    2.81s  पच्चीस डिग्री पर आउटपुट आधा वी सी सी होता है
+  c1    4.05s  माइनस पचपन से एक सौ पच्चीस, प्लस माइनस आधा डिग्री
+  c2    3.48s  कार इंजन, तरल की प्रोब, और रिले वाला पंखा
+  c3    3.17s  सेल्फ हीटिंग और केबल की एक सौ पाँच डिग्री लिमिट
+  c4    2.92s  पाँच रीडिंग का औसत लो, शोर कम होगा
+  c5    2.94s  सेव करो, कमेंट में बताओ, डी ओ कब जलता है?
+  voice (Piper pratham, local) 55.2s at length 1.05
+
+== 3D model + drawings (render tools)
