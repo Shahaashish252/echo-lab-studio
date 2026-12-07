@@ -1013,10 +1013,16 @@
     "id": "MSBbxLwsraM",
     "meta": "channel/videos/td3-float-switch-tank-level.json",
     "date": "2026-12-06",
-    "status": "approved",
+    "status": "published",
     "topic": "Water tank level float",
     "job": "20261205-234814",
-    "postAt": "2026-12-07T16:00"
+    "postAt": "2026-12-07T16:00",
+    "published": {
+      "youtube": "2026-12-07",
+      "instagram": "https://www.instagram.com/reel/DgpN-srAFww/",
+      "facebook": "https://www.facebook.com/reel/1472900031690899/"
+    },
+    "postedAt": "2026-12-07T16:03"
   },
   {
     "id": "xPw1xQvxn2k",
