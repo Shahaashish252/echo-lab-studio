@@ -1,26 +1,25 @@
 {
-  "updated": "2026-12-07T17:57",
+  "updated": "2026-12-08T04:37",
   "videos": 49,
-  "summary": "Your top performers by raw views are YouTube videos from October and early November (500-680 views each), mainly Clap Switch, Gyro robot and PIR sensor. Instagram is now getting 100-1,200 views per video, but the newer 'X doesn't do Y, only Z' videos get almost no YouTube views, so YouTube has dropped off. On Instagram, the strongest results for shares and saves came from the UV sensor, soil sensor and DHT11 videos, while many others got views but almost no shares or saves.",
-  "winningPattern": "Short, myth-busting 'sensor doesn't do X, it only does Y' titles about one familiar sensor or everyday device (UV, DHT11, breathalyzer, joystick, compass), narrated in Hindi. The Instagram versions of this pattern earn 600-1,200 views, with shares and saves highest when the claim surprises people or fixes a common misunderstanding (UV through clouds, soil sensor, DHT11 and heat). On YouTube, the best results were relatable, named-device hooks like Clap Switch, PIR motion sensor and Gyro robot, with a curiosity or 'why' angle.",
+  "summary": "Instagram is now where most views come from: the newer 'X doesn't do Y, it only does Z' videos get roughly 150 to 1,200 views each there, while YouTube Shorts barely move (mostly under 60 views). The YouTube-only videos from October (PIR motion sensor, gyro robot, clap switch, line follower) got 400 to 700 views each, which is still the best on that platform, but those did not carry over to the newer batch. Shares and saves are rare, so only a few videos (UV sensor, soil sensor, DHT11, breathalyzer) show real audience interest.",
+  "winningPattern": "Short Hindi videos on one common sensor or gadget, with a myth-busting title in the form '[Device] doesn't do [obvious thing], it only does [real mechanism]' plus one emoji, posted on Instagram Reels. The best performers add a surprising everyday angle (cloudy-day sunburn, fooling a PIR with a blanket, breathalyzer) that gives people a reason to share. On YouTube, the older curiosity titles ('Motion Sensor Aapko Dekhta Nahi', 'Clap Switch Taali Nahi, Sirf Shor Sunta Hai') on very familiar devices did best.",
   "doMore": [
-    "Keep the 'doesn't do X, only does Y' hook, but pick surprising everyday facts people can repeat to a friend, since those earn shares",
-    "Post the Clap Switch, PIR and Gyro robot style topics on YouTube, because named devices with a 'why' question pulled 400-680 views there",
-    "Revisit proven topics from a new angle: UV through clouds, DHT11 and heat, PIR fooled by a blanket",
-    "End each video with a question or 'send this to a friend who thinks...' line to push shares and saves",
-    "Post the same video on both platforms and compare, since your last videos were posted almost only to Instagram"
+    "Keep the 'doesn't do X, only does Y' title but pick everyday gadgets people already use or fear (sunburn, alcohol, heat, home safety).",
+    "Use a surprising, relatable situation in the first second (cloudy-day sunburn, tricking a sensor with a blanket) because those got the most shares.",
+    "Add a clear share or save reason at the end, like 'send this to the friend who says...' or 'save for your next project'.",
+    "Remake the proven YouTube hits (PIR, clap switch, gyro robot, line follower) in the Instagram style, since they never ran on Instagram.",
+    "Post the same video on both platforms and compare, rather than one-platform batches, so the test is fair."
   ],
   "stopDoing": [
-    "Stop making near-duplicate videos on the same topic (three Clap Switch, two UV, two Tap videos) that split views",
-    "Stop dry 'How does X work?' titles with no surprise, which got under 30 views",
-    "Stop posting to one platform only, since the YouTube numbers collapsed once the new videos stopped going there"
+    "Generic 'Kaise kaam karta hai? 🤔' titles on lift, tap, mall door or smoke detector; they all got under 35 views.",
+    "Niche modules or parts (encoder, geophone, KY-038, metal detector, float tank) that most viewers have never heard of."
   ],
   "nextTopics": [
-    "Smoke detector and steam false alarms",
-    "Ultrasonic sensor fooled by soft cloth",
-    "Phone proximity sensor turning off screen",
-    "Thermistor temperature reading",
-    "Accelerometer and phone auto-rotate"
+    "Fingerprint scanner doesn't see your finger",
+    "Smartphone proximity sensor turning the screen off on calls",
+    "Fooling a PIR sensor with glass or a blanket (Instagram remake)",
+    "Thermometer gun doesn't touch you but reads temperature",
+    "Wireless charging with no wire"
   ],
   "bestTimes": {
     "times": [

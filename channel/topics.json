@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Fingerprint scanner doesn't see your finger",
+      "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
+    },
+    {
+      "topic": "Smartphone proximity sensor turning the screen off on calls",
+      "hook": "Call pe screen band kyun hoti hai? Camera nahi, ye hai!"
+    },
+    {
+      "topic": "Fooling a PIR sensor with glass or a blanket (Instagram remake)",
+      "hook": "Ek kambal se chor bhi sensor ko chakma de sakta hai?"
+    },
+    {
+      "topic": "Thermometer gun doesn't touch you but reads temperature",
+      "hook": "Thermometer gun chhoota nahi, phir bhi bukhar kaise pakadta hai?"
+    },
+    {
+      "topic": "Wireless charging with no wire",
+      "hook": "Wireless charger mein hawa nahi, sirf magnetic field chalta hai!"
+    },
+    {
       "topic": "Power bank charge indicator",
       "hook": "Power bank ke LED battery nahi gintey, sirf voltage padhte hain 🔋",
       "module": ""
