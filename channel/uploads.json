@@ -1031,6 +1031,15 @@
     "status": "approved",
     "topic": "Digital weighing scale",
     "job": "20261206-164517",
-    "postAt": "2026-12-08T16:00"
+    "postAt": "2026-12-08T15:00"
+  },
+  {
+    "id": "Ah0cr2qo3wo",
+    "meta": "channel/videos/td3-thermistor-myth.json",
+    "date": "2026-12-07",
+    "status": "approved",
+    "topic": "Thermistor temperature reading",
+    "job": "20261207-175722",
+    "postAt": "2026-12-09T15:00"
   }
 ]

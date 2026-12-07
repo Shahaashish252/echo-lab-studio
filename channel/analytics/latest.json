@@ -1,9 +1,18 @@
 {
-  "updated": "06 Dec 2026, 23:34",
+  "updated": "07 Dec 2026, 18:14",
   "youtube": {
     "subs": 9,
-    "views": 4669,
+    "views": 4687,
     "videos": [
+      {
+        "title": "Tank overflow kyun nahi hota? Chip nahi, sirf float 💧 #shorts",
+        "id": "MSBbxLwsraM",
+        "status": "public",
+        "published": "2026-12-07",
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #shorts",
         "id": "xPw1xQvxn2k",
@@ -19,15 +28,6 @@
         "status": "public",
         "published": "2026-12-06",
         "views": 11,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Tank overflow kyun nahi hota? Chip nahi, sirf float 💧 #shorts",
-        "id": "MSBbxLwsraM",
-        "status": "private",
-        "published": "2026-12-05",
-        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +63,7 @@
         "id": "-aqszly0XkQ",
         "status": "public",
         "published": "2026-12-02",
-        "views": 16,
+        "views": 18,
         "likes": 0,
         "comments": 0
       },
@@ -90,7 +90,7 @@
         "id": "L7RarfOtAxY",
         "status": "public",
         "published": "2026-11-29",
-        "views": 7,
+        "views": 8,
         "likes": 0,
         "comments": 0
       },
@@ -621,7 +621,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 585,
+        "views": 588,
         "likes": 9,
         "comments": 2
       },
@@ -726,12 +726,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-08",
-        "views": 8,
-        "minutes": 1,
-        "subs": 0
-      },
       {
         "day": "2026-11-09",
         "views": 17,
@@ -881,22 +875,39 @@
         "views": 10,
         "minutes": 1,
         "subs": 1
+      },
+      {
+        "day": "2026-12-04",
+        "views": 14,
+        "minutes": 1,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 32,
+    "followers": 33,
     "posts": [
+      {
+        "title": "Tank overflow kyun nahi hota? 💧",
+        "url": "https://www.instagram.com/reel/DgpN-srAFww/",
+        "published": "2026-12-07",
+        "likes": 1,
+        "comments": 0,
+        "reach": 112,
+        "views": 126,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "Badal mein bhi tan? Sensor ko pata hai ☁️",
         "url": "https://www.instagram.com/reel/DgmsSQNgfzB/",
         "published": "2026-12-06",
-        "likes": 3,
+        "likes": 8,
         "comments": 0,
-        "reach": 135,
-        "views": 155,
-        "saved": 1,
+        "reach": 301,
+        "views": 336,
+        "saved": 2,
         "shares": 0
       },
       {
@@ -905,8 +916,8 @@
         "published": "2026-12-05",
         "likes": 2,
         "comments": 0,
-        "reach": 183,
-        "views": 205,
+        "reach": 185,
+        "views": 207,
         "saved": 2,
         "shares": 0
       },
@@ -916,8 +927,8 @@
         "published": "2026-12-04",
         "likes": 1,
         "comments": 0,
-        "reach": 144,
-        "views": 165,
+        "reach": 145,
+        "views": 166,
         "saved": 0,
         "shares": 0
       },
@@ -927,8 +938,8 @@
         "published": "2026-12-03",
         "likes": 3,
         "comments": 0,
-        "reach": 122,
-        "views": 141,
+        "reach": 123,
+        "views": 142,
         "saved": 0,
         "shares": 0
       },
@@ -939,7 +950,7 @@
         "likes": 8,
         "comments": 0,
         "reach": 300,
-        "views": 349,
+        "views": 350,
         "saved": 3,
         "shares": 2
       },
@@ -949,8 +960,8 @@
         "published": "2026-12-01",
         "likes": 24,
         "comments": 0,
-        "reach": 1102,
-        "views": 1207,
+        "reach": 1103,
+        "views": 1208,
         "saved": 3,
         "shares": 0
       },
@@ -960,8 +971,8 @@
         "published": "2026-11-30",
         "likes": 2,
         "comments": 0,
-        "reach": 126,
-        "views": 145,
+        "reach": 127,
+        "views": 146,
         "saved": 0,
         "shares": 0
       },
@@ -971,8 +982,8 @@
         "published": "2026-11-29",
         "likes": 11,
         "comments": 0,
-        "reach": 794,
-        "views": 930,
+        "reach": 795,
+        "views": 931,
         "saved": 6,
         "shares": 3
       },
@@ -982,8 +993,8 @@
         "published": "2026-11-28",
         "likes": 1,
         "comments": 0,
-        "reach": 115,
-        "views": 136,
+        "reach": 116,
+        "views": 137,
         "saved": 0,
         "shares": 0
       },
@@ -993,8 +1004,8 @@
         "published": "2026-11-28",
         "likes": 5,
         "comments": 0,
-        "reach": 291,
-        "views": 316,
+        "reach": 292,
+        "views": 317,
         "saved": 2,
         "shares": 2
       },
@@ -1004,8 +1015,8 @@
         "published": "2026-11-24",
         "likes": 8,
         "comments": 6,
-        "reach": 449,
-        "views": 500,
+        "reach": 450,
+        "views": 501,
         "saved": 1,
         "shares": 0
       },
@@ -1015,8 +1026,8 @@
         "published": "2026-11-23",
         "likes": 4,
         "comments": 0,
-        "reach": 130,
-        "views": 157,
+        "reach": 131,
+        "views": 158,
         "saved": 0,
         "shares": 0
       },
@@ -1151,17 +1162,6 @@
         "views": 152,
         "saved": 0,
         "shares": 0
-      },
-      {
-        "title": "Clap switch seeti se bhi ON kyun hota hai? 🎤",
-        "url": "https://www.instagram.com/reel/DfW3pLcCGyZ/",
-        "published": "2026-11-05",
-        "likes": 11,
-        "comments": 2,
-        "reach": 1184,
-        "views": 1405,
-        "saved": 2,
-        "shares": 3
       }
     ]
   }

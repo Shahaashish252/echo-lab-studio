@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-06T23:34",
-  "videos": 48,
-  "summary": "Instagram is now where most views come from (about 1,000+ per video on the best ones), while YouTube Shorts gives only 5-50 views on recent videos after doing better in October (hundreds of views). The videos people share and save most are 'X doesn't do Y, it only does Z' explainers about surprising everyday sensors, especially the UV sensor video (33 shares) and the soil sensor video (24 shares). Question-style titles ('Kaise pata chalta hai? 🤔') and generic topics get almost no response, and several videos have zero engagement.",
-  "winningPattern": "A single sensor or everyday device + a myth-busting hook in the 'X nahi karta, sirf Y karta hai' format (Hindi, Hinglish, with a relatable surprise like 'badal mein bhi sunburn' or 'joystick mein sirf 2 resistor'), a short emoji-tagged title, posted on Instagram Reels. Best shares come from practical, personal-relevance topics (sunburn, plants, health) and best saves/likes from relatable gadget reveals (DHT11, breathalyzer, joystick).",
+  "updated": "2026-12-07T17:57",
+  "videos": 49,
+  "summary": "Your top performers by raw views are YouTube videos from October and early November (500-680 views each), mainly Clap Switch, Gyro robot and PIR sensor. Instagram is now getting 100-1,200 views per video, but the newer 'X doesn't do Y, only Z' videos get almost no YouTube views, so YouTube has dropped off. On Instagram, the strongest results for shares and saves came from the UV sensor, soil sensor and DHT11 videos, while many others got views but almost no shares or saves.",
+  "winningPattern": "Short, myth-busting 'sensor doesn't do X, it only does Y' titles about one familiar sensor or everyday device (UV, DHT11, breathalyzer, joystick, compass), narrated in Hindi. The Instagram versions of this pattern earn 600-1,200 views, with shares and saves highest when the claim surprises people or fixes a common misunderstanding (UV through clouds, soil sensor, DHT11 and heat). On YouTube, the best results were relatable, named-device hooks like Clap Switch, PIR motion sensor and Gyro robot, with a curiosity or 'why' angle.",
   "doMore": [
-    "Keep the 'X doesn't do A, only does B' myth-bust hook in the first line on screen",
-    "Pick topics tied to personal life (skin, plants, health, home safety) since they get shared the most",
-    "Post every video on Instagram Reels first, since it brings 10-50x more views than YouTube currently",
-    "Add a clear save/share prompt at the end, like 'Dost ko bhejo jo ye sochta hai'",
-    "Remake the UV, soil and clap switch topics with a stronger angle, as they already proved interest"
+    "Keep the 'doesn't do X, only does Y' hook, but pick surprising everyday facts people can repeat to a friend, since those earn shares",
+    "Post the Clap Switch, PIR and Gyro robot style topics on YouTube, because named devices with a 'why' question pulled 400-680 views there",
+    "Revisit proven topics from a new angle: UV through clouds, DHT11 and heat, PIR fooled by a blanket",
+    "End each video with a question or 'send this to a friend who thinks...' line to push shares and saves",
+    "Post the same video on both platforms and compare, since your last videos were posted almost only to Instagram"
   ],
   "stopDoing": [
-    "Question titles like 'Kaise Pata Chalta Hai? 🤔' with no surprising claim",
-    "Posting only to YouTube without Instagram, or posting near-duplicate topics (clap switch, UV, PIR repeated many times)",
-    "English-language videos, which got little response compared with Hindi"
+    "Stop making near-duplicate videos on the same topic (three Clap Switch, two UV, two Tap videos) that split views",
+    "Stop dry 'How does X work?' titles with no surprise, which got under 30 views",
+    "Stop posting to one platform only, since the YouTube numbers collapsed once the new videos stopped going there"
   ],
   "nextTopics": [
-    "Fitness band heart rate with green light",
-    "Smart AC thermostat",
-    "Fingerprint scanner",
-    "Water level sensor in a tank",
-    "Power bank charge indicator"
+    "Smoke detector and steam false alarms",
+    "Ultrasonic sensor fooled by soft cloth",
+    "Phone proximity sensor turning off screen",
+    "Thermistor temperature reading",
+    "Accelerometer and phone auto-rotate"
   ],
   "bestTimes": {
     "times": [
-      "16:00",
+      "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (47 posts)"
+    "reason": "from our own posts: these hours averaged the most views (48 posts)"
   }
 }

@@ -4,7 +4,7 @@
   "hook": "Thermometer garmi nahi naapta, sirf resistance badalta hai 🌡️",
   "lang": "hi",
   "started": "2026-12-07T17:57:22",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Thermistor temperature reading (open with this hook: \"Thermometer garmi nahi naapta, sirf resistance badalta hai 🌡️\")\" (ntc, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "ntc"
+  "module": "ntc",
+  "finished": "2026-12-07T18:13:59",
+  "uploadId": "Ah0cr2qo3wo"
 }

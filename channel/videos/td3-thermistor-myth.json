@@ -1,0 +1,47 @@
+{
+  "file": "out/auto/thermistor-myth.mp4",
+  "title": "Thermistor garmi nahi naapta, sirf resistance badalta hai 🌡️ #shorts",
+  "description": "Thermometer garmi nahi naapta, sirf resistance badalta hai! 🌡️\nAO aur DO pin ka fark, aur temperature kaise calculate hota hai, 55 second mein.\n🔥 NTC ka resistance garmi se girta hai\n⚡ 10K resistor ke saath voltage divider banta hai\n🧮 ADC se R, phir B equation se temperature\n📏 5 readings ka average lo\nSubscribe karo Echo Lab 3D ke liye, roz ek sensor kholke dekhenge!\n#shorts #thermistor #NTC #arduino #electronics #sensors #hindi #echolab3d\n\nSources:\nhttps://www.electronics-tutorials.ws/io/thermistors.html\nhttps://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/\nhttps://learn.adafruit.com/thermistor/using-a-thermistor\nhttps://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation",
+  "sources": [
+    "https://www.electronics-tutorials.ws/io/thermistors.html",
+    "https://www.circuitbasics.com/arduino-thermistor-temperature-sensor-tutorial/",
+    "https://learn.adafruit.com/thermistor/using-a-thermistor",
+    "https://en.wikipedia.org/wiki/Steinhart%E2%80%93Hart_equation",
+    "https://learn.adafruit.com/thermistor/overview",
+    "https://protosupplies.com/product/digital-thermistor-temp-sensor-module/",
+    "https://docs.cirkitdesigner.com/component/1a4918f9-7ddf-4f82-8a0c-a9f56c069ab4/sensor-ntc-lm393",
+    "https://en.wikipedia.org/wiki/Thermistor"
+  ],
+  "tags": [
+    "thermistor kaise kaam karta hai",
+    "NTC thermistor hindi",
+    "thermistor module arduino",
+    "thermistor AO DO pin",
+    "LM393 comparator hindi",
+    "arduino temperature sensor",
+    "steinhart hart equation",
+    "B parameter equation",
+    "thermistor voltage divider",
+    "thermistor self heating",
+    "10K NTC thermistor",
+    "electronics hindi",
+    "sensor explained hindi",
+    "arduino projects hindi",
+    "Echo Lab 3D"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Garmi nahi naapta, sirf resistance badalta",
+  "format": "teardown3",
+  "captions": "out/auto/thermistor-myth.srt",
+  "social": {
+    "instagram": "Thermistor garmi nahi naapta! 🌡️\nWo sirf resistance badalta hai.\nArduino resistance padh hi nahi sakta, sirf voltage.\nIsliye divider + code temperature nikalte hain.\nSave karo, kaam aayega!\nComment mein batao: DO ka LED kab jalta hai, thanda ya garam?\n#thermistor #arduino #electronics #sensors #echolab3d",
+    "tiktok": "Thermistor garmi nahi naapta, sirf resistance badalta hai 🌡️ #thermistor #arduino #electronics #sensors #echolab3d"
+  }
+}
