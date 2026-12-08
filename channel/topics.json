@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Fooling a PIR sensor with a blanket and a hot water bottle",
+      "hook": "Ek kambal se chor bhi chhup sakta hai? PIR ka sach"
+    },
+    {
+      "topic": "Soil moisture sensor rusting in a week",
+      "hook": "Aapka soil sensor 7 din mein kyun kharab ho jata hai?"
+    },
+    {
+      "topic": "Why the clap switch turns on from a door slam",
+      "hook": "Taali nahi, darwaze ki awaaz se light kyun jali?"
+    },
+    {
+      "topic": "Why a smoke alarm beeps from cooking steam",
+      "hook": "Smoke alarm dhuan nahi, bas particles gintha hai"
+    },
+    {
+      "topic": "Why a fingerprint scanner fails with wet fingers",
+      "hook": "Geele haath pe fingerprint lock kyun nahi khulta?"
+    },
+    {
       "topic": "Wireless charging with no wire",
       "hook": "Wireless charger mein hawa nahi, sirf magnetic field chalta hai!",
       "module": ""
