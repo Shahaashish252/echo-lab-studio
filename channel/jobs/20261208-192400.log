@@ -13,3 +13,38 @@
   Ye sensor awaaz nahi samajhta, sirf loudness naapta hai 🔊 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 16ms
+[0;93m2026-12-08 19:27:22.770322121 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    4.18s  इस एल ई डी को हाथ नहीं, सिर्फ़ आपकी आवाज़ चलाती है
+  a2    2.84s  के वाई ज़ीरो थ्री एट, एक साउंड सेंसर
+  a3    2.75s  माइक पचास हर्ट्ज़ से दस किलोहर्ट्ज़ सुनता है
+  a4    3.21s  डायफ्राम कैपेसिटर है, चार्ज हमेशा रहता है
+  a5    2.96s  कमज़ोर सिग्नल बढ़कर कंपेरेटर चिप तक जाता है
+  a6    2.34s  पोटेंशियोमीटर थ्रेशोल्ड सेट करता है
+  b1    2.48s  माइक से आवाज़ के साथ बदलता वोल्टेज
+  b2    2.20s  ए ओ पर वही वोल्टेज बाहर आता है
+  b3    2.91s  कंपेरेटर थ्रेशोल्ड से मिलाकर डी ज़ीरो पलटता है
+  b4    3.29s  आवाज़ से कैपेसिटेंस बदलती है, वोल्टेज बनता है
+  b5    3.34s  तेज़ आवाज़ पर पलटता है; पोलैरिटी बोर्ड देखो
+  b6    3.10s  डी ज़ीरो पिन सात हाई, एल ई डी तेरह
+  c1    3.15s  सिर्फ़ तेज़ी नापता है, आवाज़ नहीं पहचानता
+  c2    3.10s  क्लैप स्विच, तीन क्लैप लाइट, साउंड डिटेक्टर
+  c3    2.96s  कोई भी शोर ट्रिगर करता है, कैलिब्रेशन ज़रूरी
+  c4    3.55s  पाँच वोल्ट दो, पोटेंशियोमीटर एंटीक्लॉकवाइज़ घुमाओ
+  c5    3.18s  सेव करो, कमेंट में बताओ आपने क्या बनाया
+  voice (Piper pratham, local) 51.5s at length 1.05
+
+== 3D model + drawings (render tools)
