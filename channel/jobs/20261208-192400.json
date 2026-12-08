@@ -4,7 +4,7 @@
   "hook": "Is LED ko haath nahi, sirf aapki awaaz chalati hai",
   "lang": "hi",
   "started": "2026-12-08T19:24:00",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Sound-controlled LED with a mic module (open with this hook: \"Is LED ko haath nahi, sirf aapki awaaz chalati hai\")\" (sound, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "sound"
+  "module": "sound",
+  "finished": "2026-12-08T19:43:02",
+  "uploadId": "RzDF_o-OS2k"
 }

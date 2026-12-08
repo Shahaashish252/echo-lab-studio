@@ -1,31 +1,32 @@
 {
-  "updated": "2026-12-08T04:37",
-  "videos": 49,
-  "summary": "Instagram is now where most views come from: the newer 'X doesn't do Y, it only does Z' videos get roughly 150 to 1,200 views each there, while YouTube Shorts barely move (mostly under 60 views). The YouTube-only videos from October (PIR motion sensor, gyro robot, clap switch, line follower) got 400 to 700 views each, which is still the best on that platform, but those did not carry over to the newer batch. Shares and saves are rare, so only a few videos (UV sensor, soil sensor, DHT11, breathalyzer) show real audience interest.",
-  "winningPattern": "Short Hindi videos on one common sensor or gadget, with a myth-busting title in the form '[Device] doesn't do [obvious thing], it only does [real mechanism]' plus one emoji, posted on Instagram Reels. The best performers add a surprising everyday angle (cloudy-day sunburn, fooling a PIR with a blanket, breathalyzer) that gives people a reason to share. On YouTube, the older curiosity titles ('Motion Sensor Aapko Dekhta Nahi', 'Clap Switch Taali Nahi, Sirf Shor Sunta Hai') on very familiar devices did best.",
+  "updated": "2026-12-08T19:23",
+  "videos": 50,
+  "summary": "YouTube is where the real audience is: the October and early-November videos with a question or 'X doesn't do Y' hook reached 400 to 700 views each, while newer videos there get under 100. Instagram shows up with 150 to 1,200 views per video from late November, but almost no shares or saves, apart from a few standouts like the UV sensor and soil sensor videos, which got 33 and 24 shares. The weakest videos are the generic 'Kaise kaam karta hai?' titles, the English video, and anything under about 150 views with zero engagement.",
+  "winningPattern": "Top YouTube videos: a relatable everyday device (clap switch, PIR motion sensor, line follower, gyro robot) with a short Hindi 'It doesn't do X, it only does Y' or 'why does it fail/work' hook, about 6 to 10 words with one emoji, posted on YouTube Shorts. Top Instagram videos: the same myth-busting 'X doesn't do Y, only Z' title on a surprising everyday sensor (UV, DHT11, breathalyzer, joystick, compass), where shares come from a fact people want to send to friends (UV through clouds, soil sensor). Clap switch, PIR and motion topics repeat well, and Hindi works on both platforms.",
   "doMore": [
-    "Keep the 'doesn't do X, only does Y' title but pick everyday gadgets people already use or fear (sunburn, alcohol, heat, home safety).",
-    "Use a surprising, relatable situation in the first second (cloudy-day sunburn, tricking a sensor with a blanket) because those got the most shares.",
-    "Add a clear share or save reason at the end, like 'send this to the friend who says...' or 'save for your next project'.",
-    "Remake the proven YouTube hits (PIR, clap switch, gyro robot, line follower) in the Instagram style, since they never ran on Instagram.",
-    "Post the same video on both platforms and compare, rather than one-platform batches, so the test is fair."
+    "Make follow-ups to the proven YouTube hits: clap switch, PIR motion sensor, line follower, gyro robot, each with a new angle or myth.",
+    "Use the 'Sensor doesn't do X, only does Y' title, but pair it with a shock fact people want to share, like the UV-through-clouds one that got 33 shares.",
+    "Cross-post winners to both platforms: the Instagram-only videos from late November never went to YouTube, and the YouTube hits never went to Instagram.",
+    "Pick everyday objects viewers touch daily (sunburn, dustbin, phone, taps, alarms) and explain the surprising mechanism in the first 2 seconds.",
+    "End with a save or share prompt such as 'Send this to a friend who thinks X' since saves and shares are weak."
   ],
   "stopDoing": [
-    "Generic 'Kaise kaam karta hai? 🤔' titles on lift, tap, mall door or smoke detector; they all got under 35 views.",
-    "Niche modules or parts (encoder, geophone, KY-038, metal detector, float tank) that most viewers have never heard of."
+    "Generic 'Kaise kaam karta hai? 🤔' titles with no surprising claim.",
+    "Niche module videos (CO2, TDS, KY-038, encoder, FC-51) with no everyday hook, which stay under 350 views.",
+    "English-language Shorts, since the audience and every top performer is Hindi."
   ],
   "nextTopics": [
-    "Fingerprint scanner doesn't see your finger",
-    "Smartphone proximity sensor turning the screen off on calls",
-    "Fooling a PIR sensor with glass or a blanket (Instagram remake)",
-    "Thermometer gun doesn't touch you but reads temperature",
-    "Wireless charging with no wire"
+    "Clap switch false triggers with a new myth",
+    "PIR sensor and why it misses slow movement",
+    "How a smartphone knows it is being rotated (gyro/accelerometer)",
+    "Automatic hand dryer or tap and infrared reflection",
+    "Why a line follower robot gets lost on glossy tiles"
   ],
   "bestTimes": {
     "times": [
       "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (48 posts)"
+    "reason": "from our own posts: these hours averaged the most views (49 posts)"
   }
 }

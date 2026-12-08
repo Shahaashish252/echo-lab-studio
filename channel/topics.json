@@ -1,24 +1,9 @@
 {
   "queue": [
     {
-      "topic": "Fingerprint scanner doesn't see your finger",
-      "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
-    },
-    {
-      "topic": "Smartphone proximity sensor turning the screen off on calls",
-      "hook": "Call pe screen band kyun hoti hai? Camera nahi, ye hai!"
-    },
-    {
-      "topic": "Fooling a PIR sensor with glass or a blanket (Instagram remake)",
-      "hook": "Ek kambal se chor bhi sensor ko chakma de sakta hai?"
-    },
-    {
-      "topic": "Thermometer gun doesn't touch you but reads temperature",
-      "hook": "Thermometer gun chhoota nahi, phir bhi bukhar kaise pakadta hai?"
-    },
-    {
       "topic": "Wireless charging with no wire",
-      "hook": "Wireless charger mein hawa nahi, sirf magnetic field chalta hai!"
+      "hook": "Wireless charger mein hawa nahi, sirf magnetic field chalta hai!",
+      "module": ""
     },
     {
       "topic": "Power bank charge indicator",
@@ -29,11 +14,6 @@
       "topic": "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
       "hook": "Tattoo se smartwatch ki reading galat kyun aati hai?",
       "module": "max30102"
-    },
-    {
-      "topic": "Wireless charger",
-      "hook": "Wireless charging hawa se nahi, magnetic field se hoti hai",
-      "module": ""
     },
     {
       "topic": "Smart bulb or AC thermostat not measuring room feel",
@@ -54,11 +34,6 @@
       "topic": "Buzzer that works as a microphone",
       "hook": "Yeh buzzer bajta nahi, sunta bhi hai",
       "module": ""
-    },
-    {
-      "topic": "Sound-controlled LED with a mic module",
-      "hook": "Is LED ko haath nahi, sirf aapki awaaz chalati hai",
-      "module": "sound"
     },
     {
       "topic": "Touch sensor lamp that reacts to your finger",
@@ -200,6 +175,7 @@
     "Why a cloudy day still gives tanning, with a UV index sensor",
     "Water tank level float",
     "Digital weighing scale",
-    "Thermistor temperature reading"
+    "Thermistor temperature reading",
+    "Sound-controlled LED with a mic module"
   ]
 }

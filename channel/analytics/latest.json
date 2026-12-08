@@ -1,9 +1,18 @@
 {
-  "updated": "08 Dec 2026, 04:37",
+  "updated": "08 Dec 2026, 19:43",
   "youtube": {
     "subs": 9,
-    "views": 4688,
+    "views": 4710,
     "videos": [
+      {
+        "title": "Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #shorts",
+        "id": "xPw1xQvxn2k",
+        "status": "public",
+        "published": "2026-12-08",
+        "views": 8,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Thermistor garmi nahi naapta, sirf resistance badalta hai 🌡️ #shorts",
         "id": "Ah0cr2qo3wo",
@@ -18,16 +27,7 @@
         "id": "MSBbxLwsraM",
         "status": "public",
         "published": "2026-12-07",
-        "views": 16,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #shorts",
-        "id": "xPw1xQvxn2k",
-        "status": "private",
-        "published": "2026-12-06",
-        "views": 0,
+        "views": 18,
         "likes": 0,
         "comments": 0
       },
@@ -54,7 +54,7 @@
         "id": "WKbcapHhB7Y",
         "status": "public",
         "published": "2026-12-04",
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 0
       },
@@ -898,13 +898,24 @@
     "followers": 32,
     "posts": [
       {
+        "title": "Weighing machine wajan nahi naapti! ⚖️",
+        "url": "https://www.instagram.com/reel/Dgrr6GPiqtb/",
+        "published": "2026-12-08",
+        "likes": 1,
+        "comments": 0,
+        "reach": 122,
+        "views": 138,
+        "saved": 0,
+        "shares": 0
+      },
+      {
         "title": "Tank overflow kyun nahi hota? 💧",
         "url": "https://www.instagram.com/reel/DgpN-srAFww/",
         "published": "2026-12-07",
         "likes": 1,
         "comments": 0,
-        "reach": 129,
-        "views": 144,
+        "reach": 137,
+        "views": 152,
         "saved": 0,
         "shares": 0
       },
@@ -914,8 +925,8 @@
         "published": "2026-12-06",
         "likes": 8,
         "comments": 0,
-        "reach": 303,
-        "views": 337,
+        "reach": 305,
+        "views": 338,
         "saved": 2,
         "shares": 0
       },
@@ -1121,7 +1132,7 @@
         "title": "Ye sensor aag nahi dekhta, bas garmi pakadta hai 🔥",
         "url": "https://www.instagram.com/reel/Dfwg517jrC5/",
         "published": "2026-11-15",
-        "likes": 33,
+        "likes": 32,
         "comments": 4,
         "reach": 1103,
         "views": 1224,
@@ -1159,17 +1170,6 @@
         "reach": 286,
         "views": 308,
         "saved": 2,
-        "shares": 0
-      },
-      {
-        "title": "Clap switch shor mein pagal kyun ho jata hai? 👏",
-        "url": "https://www.instagram.com/reel/DfpMYVMjFOb/",
-        "published": "2026-11-12",
-        "likes": 4,
-        "comments": 4,
-        "reach": 131,
-        "views": 152,
-        "saved": 0,
         "shares": 0
       }
     ]

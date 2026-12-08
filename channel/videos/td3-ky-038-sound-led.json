@@ -1,0 +1,44 @@
+{
+  "file": "out/auto/ky-038-sound-led.mp4",
+  "title": "Ye sensor awaaz nahi samajhta, sirf loudness naapta hai 🔊 #shorts",
+  "description": "Is LED ko haath nahi, sirf aapki awaaz chalati hai!\nKY-038 sirf dekhta hai ki awaaz threshold se tez hai ya nahi.\n🎤 Electret mic 50 Hz se 10 kHz tak sunta hai\n⚙️ LM393 comparator potentiometer threshold se compare karta hai\n💡 D0 pin 7 se LED pin 13 jalao\n🚫 Voice nahi pehchanta, har tez shor trigger karta hai\nSubscribe karo Echo Lab 3D ke liye!\n#shorts #KY038 #Arduino #SoundSensor #ClapSwitch #Electronics #HindiTech #DIY\n\nSources:\nhttps://lastminuteengineers.com/sound-sensor-arduino-tutorial/\nhttps://en.wikipedia.org/wiki/Electret_microphone\nhttps://en.wikipedia.org/wiki/Comparator\nhttps://randomnerdtutorials.com/guide-for-microphone-sound-sensor-with-arduino/",
+  "sources": [
+    "https://lastminuteengineers.com/sound-sensor-arduino-tutorial/",
+    "https://en.wikipedia.org/wiki/Electret_microphone",
+    "https://en.wikipedia.org/wiki/Comparator",
+    "https://randomnerdtutorials.com/guide-for-microphone-sound-sensor-with-arduino/",
+    "https://microcontrollerslab.com/ky-038-microphone-sound-sensor-module-arduino-tutorial",
+    "https://www.datasheetcafe.com/ky-038-datasheet-microphone-sound-sensor/",
+    "https://45-in-1-sensor-kit.readthedocs.io/en/latest/38.microphone_sound_sensor_module.html"
+  ],
+  "tags": [
+    "KY-038 kaise kaam karta hai",
+    "sound sensor Arduino Hindi",
+    "clap switch Arduino",
+    "KY-038 sound sensor",
+    "LM393 comparator",
+    "electret microphone",
+    "sound sensor LED",
+    "Arduino project Hindi",
+    "sound sensor D0 A0",
+    "clap switch kaise banaye",
+    "microphone module Arduino",
+    "Arduino for beginners Hindi",
+    "sound sensor potentiometer"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Is LED ko haath nahi, sirf awaaz chalati hai",
+  "format": "teardown3",
+  "captions": "out/auto/ky-038-sound-led.srt",
+  "social": {
+    "instagram": "Is LED ko haath nahi, sirf awaaz chalati hai 🔊\nKY-038 ko pata hi nahi sound kya hai.\nWo bas check karta hai ki mic ka voltage threshold se upar hai ya nahi.\nClap, chillana, darwaza band hona: sab ek jaise!\nSave karo, jab clap switch banao.\nComment mein batao: aap isse kya chalaoge?\n#Arduino #KY038 #ClapSwitch #Electronics #EchoLab3D",
+    "tiktok": "Ye module awaaz nahi samajhta, sirf loudness naapta hai 🔊 #Arduino #KY038 #ClapSwitch #Electronics #EchoLab3D"
+  }
+}

@@ -1047,5 +1047,14 @@
     "topic": "Thermistor temperature reading",
     "job": "20261207-175722",
     "postAt": "2026-12-09T15:00"
+  },
+  {
+    "id": "RzDF_o-OS2k",
+    "meta": "channel/videos/td3-ky-038-sound-led.json",
+    "date": "2026-12-08",
+    "status": "approved",
+    "topic": "Sound-controlled LED with a mic module",
+    "job": "20261208-192400",
+    "postAt": "2026-12-10T15:00"
   }
 ]
