@@ -37,5 +37,6 @@
   "social": {
     "instagram": "Weighing machine wajan nahi naapti! ⚖️\nWo sirf metal ka jhukav naapti hai.\nStrain gauge ka resistance badlta hai, HX711 use bada karta hai.\nSoftware calibration factor se grams banata hai.\nSave karo aur Arduino banane wale dost ko bhejo!\nComment mein batao: calibration mein kya dikkat aayi?\n#hx711 #loadcell #arduino #electronics #echolab3d",
     "tiktok": "Weighing machine wajan nahi, sirf jhukav naapti hai ⚖️ #hx711 #loadcell #arduino #electronics #echolab3d"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/weighing-scale-myth-bust.cover.jpg"
 }

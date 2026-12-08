@@ -1028,10 +1028,16 @@
     "id": "xPw1xQvxn2k",
     "meta": "channel/videos/td3-weighing-scale-myth-bust.json",
     "date": "2026-12-06",
-    "status": "approved",
+    "status": "published",
     "topic": "Digital weighing scale",
     "job": "20261206-164517",
-    "postAt": "2026-12-08T15:00"
+    "postAt": "2026-12-08T15:00",
+    "published": {
+      "youtube": "2026-12-08",
+      "instagram": "https://www.instagram.com/reel/Dgrr6GPiqtb/",
+      "facebook": "https://www.facebook.com/reel/1047380635044547/"
+    },
+    "postedAt": "2026-12-08T15:02"
   },
   {
     "id": "Ah0cr2qo3wo",
