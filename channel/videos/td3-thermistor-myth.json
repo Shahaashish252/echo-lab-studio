@@ -43,5 +43,6 @@
   "social": {
     "instagram": "Thermistor garmi nahi naapta! 🌡️\nWo sirf resistance badalta hai.\nArduino resistance padh hi nahi sakta, sirf voltage.\nIsliye divider + code temperature nikalte hain.\nSave karo, kaam aayega!\nComment mein batao: DO ka LED kab jalta hai, thanda ya garam?\n#thermistor #arduino #electronics #sensors #echolab3d",
     "tiktok": "Thermistor garmi nahi naapta, sirf resistance badalta hai 🌡️ #thermistor #arduino #electronics #sensors #echolab3d"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/thermistor-myth.cover.jpg"
 }

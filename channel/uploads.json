@@ -1043,10 +1043,16 @@
     "id": "Ah0cr2qo3wo",
     "meta": "channel/videos/td3-thermistor-myth.json",
     "date": "2026-12-07",
-    "status": "approved",
+    "status": "published",
     "topic": "Thermistor temperature reading",
     "job": "20261207-175722",
-    "postAt": "2026-12-09T15:00"
+    "postAt": "2026-12-09T15:00",
+    "published": {
+      "youtube": "2026-12-10",
+      "instagram": "https://www.instagram.com/reel/DgvRSq4BGch/",
+      "facebook": "https://www.facebook.com/reel/1719952439760362/"
+    },
+    "postedAt": "2026-12-10T00:27"
   },
   {
     "id": "RzDF_o-OS2k",
