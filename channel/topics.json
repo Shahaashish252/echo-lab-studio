@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "PIR sensor blanket trick follow-up: what else fools it",
+      "hook": "Kambal ke neeche chhup gaye? PIR phir bhi pakad lega!"
+    },
+    {
+      "topic": "Self-balancing robot without a gyro vs with one",
+      "hook": "Is robot ko gyro hata do, 1 second mein gir jaayega"
+    },
+    {
+      "topic": "Clap switch triggered by everyday sounds",
+      "hook": "Taali nahi, ye 3 awaazein bhi light jala dengi"
+    },
+    {
+      "topic": "Why cloudy days still burn you, with a simple UV demo",
+      "hook": "Badal mein dhoop nahi dikhti, UV phir bhi aa jaata hai"
+    },
+    {
+      "topic": "How a line follower robot decides left or right with no brain",
+      "hook": "Is robot ke paas dimaag nahi, phir bhi raasta kaise dhundta hai?"
+    },
+    {
       "topic": "Fooling a PIR sensor with a blanket and a hot water bottle",
       "hook": "Ek kambal se chor bhi chhup sakta hai? PIR ka sach"
     },

@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-09T03:00",
+  "updated": "2026-12-09T21:17",
   "videos": 51,
-  "summary": "Instagram is where the newer videos get most of their views (about 150 to 1,200 each), but almost nobody shares or saves them, so growth is shallow. YouTube had a few hits in October and early November (about 400 to 680 views for PIR, Gyro, Clap Switch, Line Follower), but the newest YouTube uploads have almost no views and many recent videos were only posted on Instagram. Videos that say 'this sensor does NOT do what you think' with a surprising everyday angle get the most likes and shares, while generic 'how does X work?' titles and plain product explainers get very little.",
-  "winningPattern": "A familiar sensor or everyday gadget, a myth-busting 'X doesn't do Y, it only does Z' hook in Hinglish, and a short punchy title with one emoji. On YouTube the best were curiosity-driven PIR, Gyro, and Clap Switch videos with a surprising twist, often a single sensor in a relatable situation. On Instagram the best were the UV sensor in cloudy weather (33 shares), the soil sensor (24 shares), DHT11 (32 likes, 10 saves), and the Breathalyzer and Joystick (24 to 26 likes). A relatable real-life problem (sunburn on a cloudy day, plants, heat, alcohol) beats a pure component explainer.",
+  "summary": "Your best results come from YouTube Shorts in October with curiosity-style titles on familiar gadgets (PIR motion sensor ~589 views, Gyro robot ~682, Clap Switch ~598 and ~519). Instagram gives you about 150 to 1,200 views per video, but almost nobody shares or saves outside a few (UV sensor 33 shares, soil sensor 24 shares), and YouTube views have collapsed to 0 to 76 since November. The newer 'X doesn't do Y, it only does Z' titles get decent Instagram reach but almost no YouTube traction, and the shares/saves show people mostly don't find them worth passing on.",
+  "winningPattern": "Relatable everyday device or robot behaviour (PIR motion sensor, clap switch, gyro robot, line follower) with a 'it doesn't do what you think, it does this' hook, or a direct curiosity question. Short Hindi title that names a single familiar thing, posted on YouTube Shorts. On Instagram, the 'X nahi, sirf Y' format with a surprising myth-bust gets the most reach, and the ones that get shares have a relatable real-life problem (sunburn on cloudy days, soil moisture).",
   "doMore": [
-    "Lead with a relatable real-life situation (sunburn in clouds, dry plants, drunk driving) and then reveal the sensor myth.",
-    "Post every video on both YouTube and Instagram, since recent videos were mostly Instagram only and YouTube views dropped to near zero.",
-    "Make follow-ups to winners: the UV sensor, soil moisture, DHT11, clap switch, and PIR tricks, each with a new angle or a fun experiment (like fooling PIR with a blanket).",
-    "End with a share or save prompt such as 'send this to a friend who builds Arduino projects' or 'save for your next project', since shares and saves are low on most videos.",
-    "Keep the 'X nahi, sirf Y' title format, but put the surprising fact in the first 3 words and keep the title under about 60 characters."
+    "Return to the proven topics (PIR, clap switch, gyro/balancing robot, line follower) with a fresh angle, e.g. a follow-up or a 'what happens if' test",
+    "Open with a real-life problem or myth the viewer already believes (like cloudy-day sunburn) rather than a sensor name",
+    "Publish on both platforms for the strongest ideas, since Instagram reach is solid but YouTube has gone quiet on the newer batch",
+    "End with a share or save reason: 'send this to a friend who does X' or 'save for your next project'",
+    "Keep titles to one familiar object plus one surprise, and test the 'Kyun?' question and 'Nahi, sirf' formats against each other"
   ],
   "stopDoing": [
-    "Generic 'Kaise kaam karta hai? 🤔' titles with no surprise; they average under 30 views.",
-    "Repeating near-duplicate videos (three UV, three clap switch, several PIR/IR ones) in a short time; they split views instead of building them.",
-    "Posting only to one platform, or niche component videos (encoder, weighing machine, metal detector) with no relatable hook."
+    "Posting a different sensor every day with the same 'X nahi, sirf Y' template; the format is worn out and YouTube views are near zero",
+    "Niche module topics few people search or care about (geophone, TDS meter, encoder, CO2, FC-51), which get under 200 views and no shares",
+    "Generic 'Kaise Kaam Karta Hai? 🤔' titles with no surprise; they sit at 4 to 30 views"
   ],
   "nextTopics": [
-    "Fooling a PIR sensor with a blanket and a hot water bottle",
-    "Soil moisture sensor rusting in a week",
-    "Why the clap switch turns on from a door slam",
-    "Why a smoke alarm beeps from cooking steam",
-    "Why a fingerprint scanner fails with wet fingers"
+    "PIR sensor blanket trick follow-up: what else fools it",
+    "Self-balancing robot without a gyro vs with one",
+    "Clap switch triggered by everyday sounds",
+    "Why cloudy days still burn you, with a simple UV demo",
+    "How a line follower robot decides left or right with no brain"
   ],
   "bestTimes": {
     "times": [
