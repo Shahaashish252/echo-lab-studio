@@ -1,0 +1,45 @@
+{
+  "file": "out/auto/phone-screen-rotate-adxl345.mp4",
+  "title": "Phone Ghoomta Nahi Dekhta, Sirf Gravity Pakadta Hai 📱 #shorts",
+  "description": "Phone apni rotation nahi dekhta! Uska accelerometer sirf gravity ki disha mehsoos karta hai.\nADXL345 ke andar kya hota hai, 3D mein dekho.\n📱 Screen portrait ya landscape kaise hoti hai\n🧲 Proof mass aur capacitor ka khel\n🔢 Z axis par 256 counts matlab 1 g\n🪂 Free fall mein reading 0 g\nSubscribe karo Echo Lab 3D, har hafte ek sensor kholke dekhenge!\n#shorts #adxl345 #accelerometer #electronics #arduino #sensors #echolab3d #hindi\n\nSources:\nhttps://en.wikipedia.org/wiki/Accelerometer\nhttps://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/\nhttps://docs.sunfounder.com/projects/sf-components/en/latest/modules/module_adxl345.html\nhttps://learn.adafruit.com/adxl345-digital-accelerometer/overview",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Accelerometer",
+    "https://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/",
+    "https://docs.sunfounder.com/projects/sf-components/en/latest/modules/module_adxl345.html",
+    "https://learn.adafruit.com/adxl345-digital-accelerometer/overview",
+    "https://howtomechatronics.com/tutorials/arduino/how-to-track-orientation-with-arduino-and-adxl345-accelerometer/",
+    "https://wolles-elektronikkiste.de/en?p=10861",
+    "https://en.wikipedia.org/wiki/Gravity_of_Earth"
+  ],
+  "tags": [
+    "ADXL345",
+    "accelerometer kaise kaam karta hai",
+    "phone screen rotate kaise hota hai",
+    "accelerometer in hindi",
+    "ADXL345 arduino",
+    "MEMS accelerometer",
+    "gravity sensor",
+    "roll pitch arduino",
+    "free fall detection",
+    "tilt sensor",
+    "gyro vs accelerometer",
+    "electronics for students",
+    "Echo Lab 3D",
+    "sensor explained hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Sirf gravity mehsoos karta, ghoomna nahi",
+  "format": "teardown3",
+  "captions": "out/auto/phone-screen-rotate-adxl345.srt",
+  "social": {
+    "instagram": "📱 Phone ghoomna nahi dekhta, sirf gravity mehsoos karta hai!\nAndar ek chhota proof mass hai, jo gravity se hilta hai.\nZ axis par 256 counts matlab 1 g.\nFree fall mein reading 0 g ho jati hai.\nSave karo aur us dost ko bhejo jo sochta hai phone rotation dekhta hai!\nComment mein batao: gyro kab chahiye?\n#adxl345 #accelerometer #electronics #arduino #echolab3d",
+    "tiktok": "Phone ghoomta nahi dekhta, sirf gravity mehsoos karta hai! 📱 #adxl345 #accelerometer #electronics #arduino #shorts"
+  }
+}

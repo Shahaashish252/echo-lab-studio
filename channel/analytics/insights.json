@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-09T21:17",
-  "videos": 51,
-  "summary": "Your best results come from YouTube Shorts in October with curiosity-style titles on familiar gadgets (PIR motion sensor ~589 views, Gyro robot ~682, Clap Switch ~598 and ~519). Instagram gives you about 150 to 1,200 views per video, but almost nobody shares or saves outside a few (UV sensor 33 shares, soil sensor 24 shares), and YouTube views have collapsed to 0 to 76 since November. The newer 'X doesn't do Y, it only does Z' titles get decent Instagram reach but almost no YouTube traction, and the shares/saves show people mostly don't find them worth passing on.",
-  "winningPattern": "Relatable everyday device or robot behaviour (PIR motion sensor, clap switch, gyro robot, line follower) with a 'it doesn't do what you think, it does this' hook, or a direct curiosity question. Short Hindi title that names a single familiar thing, posted on YouTube Shorts. On Instagram, the 'X nahi, sirf Y' format with a surprising myth-bust gets the most reach, and the ones that get shares have a relatable real-life problem (sunburn on cloudy days, soil moisture).",
+  "updated": "2026-12-10T05:47",
+  "videos": 52,
+  "summary": "Instagram is where the newer Hindi videos get most of their views, with the best ones reaching about 1,000 to 1,200 views, and those same videos get almost no views on YouTube. The older YouTube-only videos from October got the biggest YouTube numbers (about 400 to 680 views), but newer YouTube posts are mostly under 50 views. Shares and saves are rare, and the few videos that earned them were the 'X doesn't do Y, it only does Z' videos on everyday sensor topics like UV, DHT11 and soil moisture.",
+  "winningPattern": "Short Hindi 'myth-flip' titles in the form 'Sensor X doesn't do the obvious thing, it only does Z' (e.g. 'DHT11 Aag Nahi Dekhta, Sirf Garmi Pakadta Hai', 'Breathalyzer sharab ko sunghta nahi'), about a familiar device or a surprising everyday situation (sunburn on cloudy days), with an emoji and #shorts, posted on Instagram Reels. On YouTube, the early winners were curiosity or 'sensor can't see/hear what you think' titles on popular topics (PIR motion sensor, gyro robot, clap switch) that people already search for.",
   "doMore": [
-    "Return to the proven topics (PIR, clap switch, gyro/balancing robot, line follower) with a fresh angle, e.g. a follow-up or a 'what happens if' test",
-    "Open with a real-life problem or myth the viewer already believes (like cloudy-day sunburn) rather than a sensor name",
-    "Publish on both platforms for the strongest ideas, since Instagram reach is solid but YouTube has gone quiet on the newer batch",
-    "End with a share or save reason: 'send this to a friend who does X' or 'save for your next project'",
-    "Keep titles to one familiar object plus one surprise, and test the 'Kyun?' question and 'Nahi, sirf' formats against each other"
+    "Keep the 'X doesn't do Y, only does Z' title and open the video with that exact line on screen",
+    "Pick relatable everyday situations (sunburn under clouds, why a dustbin opens for a hand) over bare component names",
+    "Post on Instagram first and keep it as the main platform, since it is giving 10 to 50 times more views than YouTube lately",
+    "Make explicit share bait: end with a question or a 'send this to a friend who thinks...' line, because shares and saves are where the score comes from",
+    "Revisit proven YouTube topics (PIR, clap switch, gyro robot, line follower) with fresh angles, and test them on Reels too"
   ],
   "stopDoing": [
-    "Posting a different sensor every day with the same 'X nahi, sirf Y' template; the format is worn out and YouTube views are near zero",
-    "Niche module topics few people search or care about (geophone, TDS meter, encoder, CO2, FC-51), which get under 200 views and no shares",
-    "Generic 'Kaise Kaam Karta Hai? 🤔' titles with no surprise; they sit at 4 to 30 views"
+    "Stop publishing niche part-number topics (KY-038, FC-51, encoder, thermistor, TDS) that get under 200 views and almost no engagement",
+    "Stop posting near-duplicate topics (UV sensor and clap switch each appeared several times), since they split the audience",
+    "Stop cross-posting the same video to YouTube expecting results, as new YouTube Shorts are getting under 50 views"
   ],
   "nextTopics": [
-    "PIR sensor blanket trick follow-up: what else fools it",
-    "Self-balancing robot without a gyro vs with one",
-    "Clap switch triggered by everyday sounds",
-    "Why cloudy days still burn you, with a simple UV demo",
-    "How a line follower robot decides left or right with no brain"
+    "Why PIR sensor ignores a person under a blanket, with a real-life demo",
+    "Why a clap switch gets triggered by a whistle",
+    "How a phone knows it is rotating its screen",
+    "Why automatic tap turns on for a hand but not a steel plate",
+    "Why a smoke alarm beeps while cooking"
   ],
   "bestTimes": {
     "times": [
       "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (50 posts)"
+    "reason": "from our own posts: these hours averaged the most views (51 posts)"
   }
 }

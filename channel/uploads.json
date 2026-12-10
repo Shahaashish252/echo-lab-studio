@@ -1062,5 +1062,14 @@
     "topic": "Sound-controlled LED with a mic module",
     "job": "20261208-192400",
     "postAt": "2026-12-10T15:00"
+  },
+  {
+    "id": "QW-beD-mgIc",
+    "meta": "channel/videos/td3-phone-screen-rotate-adxl345.json",
+    "date": "2026-12-10",
+    "status": "approved",
+    "topic": "How a phone knows it is rotating its screen",
+    "job": "20261210-054718",
+    "postAt": "2026-12-11T15:00"
   }
 ]
