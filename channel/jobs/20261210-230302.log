@@ -116,3 +116,17 @@ events 64 dur 64.62 → page/events.json
   $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1796924189/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-dht11-hum
 
 == sound + master
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with numpy --with scipy --with soundfile --with soxr python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/mix.
+Downloading scipy (33.7MiB)
+ Downloaded scipy
+Installed 7 packages in 18ms
+mix 65.1 s
+  $ sh core/render/mux.sh /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-dht11-humidity-sticky-heat.video.mp4 /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/mix.wav /home/r
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/dht11-humidity-sticky-heat.mp4
+    I:         -14.3 LUFS
+    LRA:         2.2 LU
+    Peak:       -1.3 dBFS
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python core/render/srt.py /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/cues.json /home/runner/work/echo-lab-studio/echo-lab-studio/ou
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/dht11-humidity-sticky-heat.srt 17 cues
+
+== youtube upload
