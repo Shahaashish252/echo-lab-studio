@@ -11,3 +11,82 @@
   Garmi Nahi, Nami Chipchipa Banati Hai! DHT11 🥵 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading piper-tts (33.2MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+Downloading soundfile (1.3MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 18ms
+[0;93m2026-12-10 23:05:44.666659482 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.27s  वही तीस डिग्री, फिर भी चिपचिपा दिन। क्यों?
+  a2    4.07s  डी एच टी ग्यारह, तीन पिन, नमी और तापमान।
+  a3    2.85s  दो इलेक्ट्रोड के बीच नमी सोखने वाली परत।
+  a4    3.82s  यह नमी नहीं गिनता, सिर्फ कैपेसिटेंस बदलता देखता है।
+  a5    3.31s  दूसरा हिस्सा थर्मिस्टर: गर्मी बढ़ी तो रेजिस्टेंस घटे।
+  a6    3.42s  पीछे छोटी चिप इन्हें डिजिटल सिग्नल बनाकर भेजती है।
+  b1    3.33s  पहले होस्ट डेटा लाइन अठारह मिलीसेकंड लो खींचता है।
+  b2    2.37s  फिर सेंसर पल्स भेजकर जवाब देता है।
+  b3    3.42s  फिर चालीस बिट आते हैं: नमी, तापमान, चेकसम।
+  b4    3.80s  नमी ज़्यादा, पसीना कम सूखता, गर्मी ज़्यादा लगती।
+  b5    3.58s  गर्म हवा में रिलेटिव ह्यूमिडिटी घटती, ठंडी में बढ़ती।
+  b6    4.67s  बत्तीस डिग्री, सत्तर प्रतिशत नमी, महसूस होता इकतालीस डिग्री।
+  c1    3.38s  बीस से अस्सी प्रतिशत नमी, शून्य से पचास डिग्री।
+  c2    4.26s  रूम मॉनिटर, वेदर डिस्प्ले, और फील्स-लाइक हीट इंडेक्स।
+  c3    2.97s  तीन पॉइंट तीन वोल्ट पर लंबी तार, ख़राब पीस।
+  c4    2.99s  पाँच वोल्ट दें, एक सेकंड में एक रीडिंग।
+  c5    3.12s  सेव करो, कमेंट में अपने शहर की नमी बताओ।
+  voice (Piper pratham, local) 58.6s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-10 23:05:48.499195579 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.13s  वही तीस डिग्री, फिर भी चिपचिपा दिन। क्यों?
+  a2    3.93s  डी एच टी ग्यारह, तीन पिन, नमी और तापमान।
+  a3    2.67s  दो इलेक्ट्रोड के बीच नमी सोखने वाली परत।
+  a4    3.70s  यह नमी नहीं गिनता, सिर्फ कैपेसिटेंस बदलता देखता है।
+  a5    3.44s  दूसरा हिस्सा थर्मिस्टर: गर्मी बढ़ी तो रेजिस्टेंस घटे।
+  a6    3.52s  पीछे छोटी चिप इन्हें डिजिटल सिग्नल बनाकर भेजती है।
+  b1    3.44s  पहले होस्ट डेटा लाइन अठारह मिलीसेकंड लो खींचता है।
+  b2    2.36s  फिर सेंसर पल्स भेजकर जवाब देता है।
+  b3    3.64s  फिर चालीस बिट आते हैं: नमी, तापमान, चेकसम।
+  b4    3.78s  नमी ज़्यादा, पसीना कम सूखता, गर्मी ज़्यादा लगती।
+  b5    3.63s  गर्म हवा में रिलेटिव ह्यूमिडिटी घटती, ठंडी में बढ़ती।
+  b6    4.41s  बत्तीस डिग्री, सत्तर प्रतिशत नमी, महसूस होता इकतालीस डिग्री।
+  c1    3.38s  बीस से अस्सी प्रतिशत नमी, शून्य से पचास डिग्री।
+  c2    4.13s  रूम मॉनिटर, वेदर डिस्प्ले, और फील्स-लाइक हीट इंडेक्स।
+  c3    3.03s  तीन पॉइंट तीन वोल्ट पर लंबी तार, ख़राब पीस।
+  c4    2.87s  पाँच वोल्ट दें, एक सेकंड में एक रीडिंग।
+  c5    3.21s  सेव करो, कमेंट में अपने शहर की नमी बताओ।
+  voice (Piper pratham, local) 58.3s at length 1.0
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-10 23:05:52.053635680 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.23s  वही तीस डिग्री, फिर भी चिपचिपा दिन। क्यों?
+  a2    3.87s  डी एच टी ग्यारह, तीन पिन, नमी और तापमान।
+  a3    2.74s  दो इलेक्ट्रोड के बीच नमी सोखने वाली परत।
+  a4    3.56s  यह नमी नहीं गिनता, सिर्फ कैपेसिटेंस बदलता देखता है।
+  a5    3.24s  दूसरा हिस्सा थर्मिस्टर: गर्मी बढ़ी तो रेजिस्टेंस घटे।
+  a6    3.38s  पीछे छोटी चिप इन्हें डिजिटल सिग्नल बनाकर भेजती है।
+  b1    3.38s  पहले होस्ट डेटा लाइन अठारह मिलीसेकंड लो खींचता है।
+  b2    2.27s  फिर सेंसर पल्स भेजकर जवाब देता है।
+  b3    3.47s  फिर चालीस बिट आते हैं: नमी, तापमान, चेकसम।
+  b4    3.67s  नमी ज़्यादा, पसीना कम सूखता, गर्मी ज़्यादा लगती।
+  b5    3.48s  गर्म हवा में रिलेटिव ह्यूमिडिटी घटती, ठंडी में बढ़ती।
+  b6    4.46s  बत्तीस डिग्री, सत्तर प्रतिशत नमी, महसूस होता इकतालीस डिग्री।
+  c1    3.36s  बीस से अस्सी प्रतिशत नमी, शून्य से पचास डिग्री।
+  c2    3.89s  रूम मॉनिटर, वेदर डिस्प्ले, और फील्स-लाइक हीट इंडेक्स।
+  c3    2.87s  तीन पॉइंट तीन वोल्ट पर लंबी तार, ख़राब पीस।
+  c4    2.76s  पाँच वोल्ट दें, एक सेकंड में एक रीडिंग।
+  c5    2.94s  सेव करो, कमेंट में अपने शहर की नमी बताओ।
+  voice (Piper pratham, local) 56.5s at length 0.95
+
+== 3D model + drawings (render tools)
