@@ -1,0 +1,16 @@
+{
+  "id": "20261210-054718",
+  "topic": "How a phone knows it is rotating its screen",
+  "hook": "Phone ghoomta nahi dekhta, sirf gravity mehsoos karta hai!",
+  "lang": "hi",
+  "started": "2026-12-10T05:47:18",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"How a phone knows it is rotating its screen (open with this hook: \"Phone ghoomta nahi dekhta, sirf gravity mehsoos karta hai!\")\" (adxl345, Claude)",
+      "at": "2026-12-10T05:47:18"
+    }
+  ],
+  "format": "teardown3",
+  "module": "adxl345"
+}
