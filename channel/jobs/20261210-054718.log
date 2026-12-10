@@ -13,3 +13,38 @@
   Phone Ghoomta Nahi Dekhta, Sirf Gravity Pakadta Hai 📱 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 24ms
+[0;93m2026-12-10 05:51:48.017150689 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.31s  फोन घूमता नहीं देखता, सिर्फ़ ग्रेविटी महसूस करता है!
+  a2    2.42s  ए डी एक्स एल: दो से सोलह जी रेंज।
+  a3    3.43s  अंदर एक छोटा प्रूफ मास, स्प्रिंग्स से लटका हुआ।
+  a4    2.40s  ये चिप फ्री फॉल में शून्य जी पढ़ती है!
+  a5    3.47s  प्रूफ मास और फिक्स्ड प्लेट्स मिलकर कैपेसिटर बनाते हैं।
+  a6    2.73s  ऑन चिप सर्किट कैपेसिटेंस को सिग्नल बनाता है।
+  b1    3.12s  ग्रेविटी मास को खींचती है, गैप बदलता है।
+  b2    3.39s  कैपेसिटेंस बदलती है, सर्किट उसे सिग्नल बनाता है।
+  b3    3.12s  डिजिटल एक्स वाय ज़ेड नंबर, आई टू सी से।
+  b4    3.78s  सेंसर सिर्फ़ ग्रेविटी की दिशा पढ़ता है, घूमना नहीं।
+  b5    3.03s  बड़ी वैल्यू वाला एक्सिस, ग्रेविटी की दिशा है।
+  b6    3.63s  लेटे फोन में ज़ेड दो सौ छप्पन काउंट, यानी एक जी।
+  c1    3.13s  दो से सोलह जी, दस से बत्तीस सौ हर्ट्ज़।
+  c2    3.54s  फोन स्क्रीन, टैबलेट और फ्री फॉल डिटेक्शन में इस्तेमाल।
+  c3    3.38s  हिलती गाड़ी में एंगल बिगड़ता है, यॉ नहीं मिलता।
+  c4    2.23s  टिल्ट के लिए प्लस माइनस दो जी चुनो।
+  c5    3.08s  सेव करो! कमेंट में बताओ, गायरो कब चाहिए?
+  voice (Piper pratham, local) 53.2s at length 1.05
+
+== 3D model + drawings (render tools)
