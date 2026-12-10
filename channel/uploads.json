@@ -1058,10 +1058,17 @@
     "id": "RzDF_o-OS2k",
     "meta": "channel/videos/td3-ky-038-sound-led.json",
     "date": "2026-12-08",
-    "status": "approved",
+    "status": "published",
     "topic": "Sound-controlled LED with a mic module",
     "job": "20261208-192400",
-    "postAt": "2026-12-10T15:00"
+    "postAt": "2026-12-10T15:00",
+    "published": {
+      "youtube": "2026-12-10",
+      "instagram": "https://www.instagram.com/reel/Dgw1gcOpKua/",
+      "instagram_story": "18125265811960612",
+      "facebook": "https://www.facebook.com/reel/1199591085977319/"
+    },
+    "postedAt": "2026-12-10T15:03"
   },
   {
     "id": "QW-beD-mgIc",

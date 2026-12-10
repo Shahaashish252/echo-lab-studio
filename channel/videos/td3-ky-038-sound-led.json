@@ -40,5 +40,6 @@
   "social": {
     "instagram": "Is LED ko haath nahi, sirf awaaz chalati hai 🔊\nKY-038 ko pata hi nahi sound kya hai.\nWo bas check karta hai ki mic ka voltage threshold se upar hai ya nahi.\nClap, chillana, darwaza band hona: sab ek jaise!\nSave karo, jab clap switch banao.\nComment mein batao: aap isse kya chalaoge?\n#Arduino #KY038 #ClapSwitch #Electronics #EchoLab3D",
     "tiktok": "Ye module awaaz nahi samajhta, sirf loudness naapta hai 🔊 #Arduino #KY038 #ClapSwitch #Electronics #EchoLab3D"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/ky-038-sound-led.cover.jpg"
 }
