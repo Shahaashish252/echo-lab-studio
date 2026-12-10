@@ -1,2 +1,10 @@
 
 == research & storyboard: "Room humidity: why 30°C feels sticky but 30°C feels fine (open with this hook: "Same 30 degrees, but one day feels sticky. Here's why.")" (dht, Claude)
+  17 facts from 5 sources
+    https://ece-classes.usc.edu/ee459/library/datasheets/DHT11_Notes.txt
+    https://en.wikipedia.org/wiki/Heat_index
+    https://en.wikipedia.org/wiki/Relative_humidity
+    https://lastminuteengineers.com/dht11-module-arduino-tutorial/
+    https://learn.adafruit.com/dht
+
+== storyboard (script from the research)
