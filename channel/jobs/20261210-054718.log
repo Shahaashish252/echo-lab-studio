@@ -1,2 +1,11 @@
 
 == research & storyboard: "How a phone knows it is rotating its screen (open with this hook: "Phone ghoomta nahi dekhta, sirf gravity mehsoos karta hai!")" (adxl345, Claude)
+  20 facts from 7 sources
+    https://docs.sunfounder.com/projects/sf-components/en/latest/modules/module_adxl345.html
+    https://en.wikipedia.org/wiki/Accelerometer
+    https://en.wikipedia.org/wiki/Gravity_of_Earth
+    https://howtomechatronics.com/tutorials/arduino/how-to-track-orientation-with-arduino-and-adxl345-accelerometer/
+    https://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/
+    https://learn.adafruit.com/adxl345-digital-accelerometer/overview
+
+== storyboard (script from the research)
