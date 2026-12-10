@@ -1,0 +1,44 @@
+{
+  "file": "out/auto/dht11-humidity-sticky-heat.mp4",
+  "title": "Garmi Nahi, Nami Chipchipa Banati Hai! DHT11 🥵 #shorts",
+  "description": "Same 30 degree, phir bhi ek din chipchipa kyun lagta hai?\nJawab hai nami, aur DHT11 usse kaise napta hai.\n🌡️ DHT11 mein capacitive humidity sensor aur thermistor hota hai\n💧 Zyada nami mein pasina kam sukhta hai, isliye garmi zyada lagti hai\n📡 Data line 18 ms LOW se start, phir 40 bit ka data\n⚠️ Range 20-80% RH ±5%, 0-50 °C ±2 °C, 1 reading per second\nSubscribe karo Echo Lab 3D for more sensor teardowns!\n#shorts #DHT11 #Arduino #humidity #sensors #electronics #hindi #EchoLab3D\n\nSources:\nhttps://en.wikipedia.org/wiki/Heat_index\nhttps://en.wikipedia.org/wiki/Relative_humidity\nhttps://learn.adafruit.com/dht\nhttps://lastminuteengineers.com/dht11-module-arduino-tutorial/",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Heat_index",
+    "https://en.wikipedia.org/wiki/Relative_humidity",
+    "https://learn.adafruit.com/dht",
+    "https://lastminuteengineers.com/dht11-module-arduino-tutorial/",
+    "https://ece-classes.usc.edu/ee459/library/datasheets/DHT11_Notes.txt"
+  ],
+  "tags": [
+    "DHT11 kaise kaam karta hai",
+    "DHT11 Arduino hindi",
+    "humidity sensor explained",
+    "relative humidity kya hota hai",
+    "heat index kya hai",
+    "30 degree chipchipa kyun",
+    "DHT11 pull-up resistor",
+    "DHT11 vs DHT22",
+    "DHT11 NaN error",
+    "DHT11 sampling rate",
+    "capacitive humidity sensor",
+    "NTC thermistor",
+    "Arduino sensor projects hindi",
+    "Echo Lab 3D",
+    "garmi mein pasina kyun nahi sukhta"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Same 30 degree, phir bhi chipchipa din. Kyun?",
+  "format": "teardown3",
+  "captions": "out/auto/dht11-humidity-sticky-heat.srt",
+  "social": {
+    "instagram": "Same 30 degree, par kabhi chipchipa kyun lagta hai? 🥵\nGarmi nahi, nami ka khel hai: pasina kam sukhta hai.\nDHT11 nami nahi ginta, sirf capacitance badalta dekhta hai.\n32 °C par 70% nami = feels like 41 °C!\nSave karo, dosto ko bhejo.\nAapke shehar mein sabse zyada chipchipa mausam kab hota hai? Comment karo!\n#DHT11 #Arduino #humidity #electronics #EchoLab3D",
+    "tiktok": "Same 30 degree, phir bhi chipchipa kyun? 🥵 DHT11 ka raaz! #DHT11 #Arduino #humidity #electronics #hindi"
+  }
+}

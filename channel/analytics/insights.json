@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-10T05:47",
-  "videos": 52,
-  "summary": "Instagram is where the newer Hindi videos get most of their views, with the best ones reaching about 1,000 to 1,200 views, and those same videos get almost no views on YouTube. The older YouTube-only videos from October got the biggest YouTube numbers (about 400 to 680 views), but newer YouTube posts are mostly under 50 views. Shares and saves are rare, and the few videos that earned them were the 'X doesn't do Y, it only does Z' videos on everyday sensor topics like UV, DHT11 and soil moisture.",
-  "winningPattern": "Short Hindi 'myth-flip' titles in the form 'Sensor X doesn't do the obvious thing, it only does Z' (e.g. 'DHT11 Aag Nahi Dekhta, Sirf Garmi Pakadta Hai', 'Breathalyzer sharab ko sunghta nahi'), about a familiar device or a surprising everyday situation (sunburn on cloudy days), with an emoji and #shorts, posted on Instagram Reels. On YouTube, the early winners were curiosity or 'sensor can't see/hear what you think' titles on popular topics (PIR motion sensor, gyro robot, clap switch) that people already search for.",
+  "updated": "2026-12-10T23:02",
+  "videos": 53,
+  "summary": "Your best numbers come from two places: a handful of early YouTube videos that reached 400-680 views, and Instagram videos that regularly reach 700-1,200 views. YouTube views dropped to very low levels after mid-November, while Instagram is now your main source of reach. The standout winners are 'X doesn't do the obvious thing, it only does this' videos about familiar gadgets (PIR, clap switch, gyro robot, DHT11, breathalyzer, joystick), and shares are rare except on a few such as the UV sensor and soil sensor.",
+  "winningPattern": "Short 'Nahi... sirf...' myth-flip titles about a sensor people already use or know (PIR motion sensor, clap switch, gyro robot, breathalyzer, DHT11, UV in clouds). On YouTube the top hits were curiosity questions or bold claims about everyday devices ('Motion Sensor Aapko Dekhta Nahi', 'Gyro Ke Bina Robot Gir Jaata', 'Clap Switch Taali Nahi, Sirf Shor Sunta Hai'). On Instagram the same myth-flip format plus a surprising, relatable scenario (sunburn under clouds, fooling a PIR with a blanket, joystick with 2 resistors) drew the most views, likes and shares.",
   "doMore": [
-    "Keep the 'X doesn't do Y, only does Z' title and open the video with that exact line on screen",
-    "Pick relatable everyday situations (sunburn under clouds, why a dustbin opens for a hand) over bare component names",
-    "Post on Instagram first and keep it as the main platform, since it is giving 10 to 50 times more views than YouTube lately",
-    "Make explicit share bait: end with a question or a 'send this to a friend who thinks...' line, because shares and saves are where the score comes from",
-    "Revisit proven YouTube topics (PIR, clap switch, gyro robot, line follower) with fresh angles, and test them on Reels too"
+    "Keep the myth-flip title 'X nahi Y, sirf Z' but pair it with an everyday situation viewers have lived (sunburn in clouds, fooling a sensor).",
+    "Post every video on Instagram first as it gives 10-30x more views than YouTube right now, and still cross-post to YouTube.",
+    "Revisit proven topics from new angles: PIR, clap switch, gyro/balance robots and UV, each had several hits.",
+    "Add a 'try this at home' trick (blanket vs PIR, whistle vs clap switch) to drive shares and saves.",
+    "Use a clear single-line on-screen question or claim in the first second; the 'Kaise kaam karta hai? 🤔' style titles scored lowest, so replace them."
   ],
   "stopDoing": [
-    "Stop publishing niche part-number topics (KY-038, FC-51, encoder, thermistor, TDS) that get under 200 views and almost no engagement",
-    "Stop posting near-duplicate topics (UV sensor and clap switch each appeared several times), since they split the audience",
-    "Stop cross-posting the same video to YouTube expecting results, as new YouTube Shorts are getting under 50 views"
+    "Generic 'X Kaise Kaam Karta Hai? 🤔' titles with no surprising claim",
+    "Niche sensor modules with no everyday link (geophone, encoder, TDS meter, KY-038) as lead topics",
+    "Posting only on one platform; many videos exist on just YouTube or just Instagram"
   ],
   "nextTopics": [
-    "Why PIR sensor ignores a person under a blanket, with a real-life demo",
-    "Why a clap switch gets triggered by a whistle",
-    "How a phone knows it is rotating its screen",
-    "Why automatic tap turns on for a hand but not a steel plate",
-    "Why a smoke alarm beeps while cooking"
+    "Fooling a PIR sensor with glass or a blanket",
+    "Whistle or clap triggering a clap switch",
+    "Why balance robots fall without a gyro",
+    "Fire alarm falsely triggered by steam",
+    "Phone proximity sensor turning off screen at ear"
   ],
   "bestTimes": {
     "times": [
       "15:00",
       "21:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (51 posts)"
+    "reason": "from our own posts: these hours averaged the most views (52 posts)"
   }
 }

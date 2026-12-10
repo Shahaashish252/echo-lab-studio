@@ -1078,5 +1078,14 @@
     "topic": "How a phone knows it is rotating its screen",
     "job": "20261210-054718",
     "postAt": "2026-12-11T15:00"
+  },
+  {
+    "id": "72cc3nboM5U",
+    "meta": "channel/videos/td3-dht11-humidity-sticky-heat.json",
+    "date": "2026-12-10",
+    "status": "approved",
+    "topic": "Room humidity: why 30°C feels sticky but 30°C feels fine",
+    "job": "20261210-230302",
+    "postAt": "2026-12-12T15:00"
   }
 ]

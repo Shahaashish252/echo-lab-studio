@@ -1,6 +1,11 @@
 {
   "queue": [
     {
+      "topic": "Why balance robots fall without a gyro",
+      "hook": "Gyro hataya aur robot 1 second mein gir gaya!",
+      "module": ""
+    },
+    {
       "topic": "Why cloudy days still burn you, with a simple UV demo",
       "hook": "Badal mein dhoop nahi dikhti, UV phir bhi aa jaata hai",
       "module": "uv_guva"
@@ -91,11 +96,6 @@
       "module": ""
     },
     {
-      "topic": "Room humidity: why 30°C feels sticky but 30°C feels fine",
-      "hook": "Same 30 degrees, but one day feels sticky. Here's why.",
-      "module": "dht"
-    },
-    {
       "topic": "Lie detector sweat sensor: how skin changes under stress",
       "hook": "Jhooth bolne par haath kyun paseej jaate hain? 🤔",
       "module": "gsr"
@@ -182,6 +182,7 @@
     "Digital weighing scale",
     "Thermistor temperature reading",
     "Sound-controlled LED with a mic module",
-    "How a phone knows it is rotating its screen"
+    "How a phone knows it is rotating its screen",
+    "Room humidity: why 30°C feels sticky but 30°C feels fine"
   ]
 }

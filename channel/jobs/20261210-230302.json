@@ -4,7 +4,7 @@
   "hook": "Same 30 degrees, but one day feels sticky. Here's why.",
   "lang": "hi",
   "started": "2026-12-10T23:03:02",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Room humidity: why 30°C feels sticky but 30°C feels fine (open with this hook: \"Same 30 degrees, but one day feels sticky. Here's why.\")\" (dht, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "dht"
+  "module": "dht",
+  "finished": "2026-12-10T23:22:42",
+  "uploadId": "72cc3nboM5U"
 }
