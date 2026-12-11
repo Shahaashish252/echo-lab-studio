@@ -21,6 +21,10 @@
     {
       "name": "3D model + drawings (render tools)",
       "at": "2026-12-12T00:31:06"
+    },
+    {
+      "name": "render (cloud, 10 parts)",
+      "at": "2026-12-12T00:31:37"
     }
   ],
   "format": "teardown3",
