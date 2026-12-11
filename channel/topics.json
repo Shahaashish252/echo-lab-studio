@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
+      "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!"
+    },
+    {
+      "topic": "Fooling a PIR sensor with a blanket, tested on camera",
+      "hook": "Kambal ke neeche chhupo, PIR sensor ko pata hi nahi chalega"
+    },
+    {
+      "topic": "Why phone auto-brightness fails under a lamp",
+      "hook": "Phone ki brightness torch se kyun badh jaati hai?"
+    },
+    {
+      "topic": "Why a fire alarm rings from cooking smoke",
+      "hook": "Toast jalao, poori building ka alarm baj jayega, kyun?"
+    },
+    {
+      "topic": "Why a soil moisture sensor rusts and gives wrong readings",
+      "hook": "Soil sensor 2 hafte mein kharab kyun ho jaata hai?"
+    },
+    {
       "topic": "Why balance robots fall without a gyro",
       "hook": "Gyro hataya aur robot 1 second mein gir gaya!",
       "module": ""

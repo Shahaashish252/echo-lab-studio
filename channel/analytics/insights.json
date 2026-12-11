@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-10T23:02",
+  "updated": "2026-12-11T08:18",
   "videos": 53,
-  "summary": "Your best numbers come from two places: a handful of early YouTube videos that reached 400-680 views, and Instagram videos that regularly reach 700-1,200 views. YouTube views dropped to very low levels after mid-November, while Instagram is now your main source of reach. The standout winners are 'X doesn't do the obvious thing, it only does this' videos about familiar gadgets (PIR, clap switch, gyro robot, DHT11, breathalyzer, joystick), and shares are rare except on a few such as the UV sensor and soil sensor.",
-  "winningPattern": "Short 'Nahi... sirf...' myth-flip titles about a sensor people already use or know (PIR motion sensor, clap switch, gyro robot, breathalyzer, DHT11, UV in clouds). On YouTube the top hits were curiosity questions or bold claims about everyday devices ('Motion Sensor Aapko Dekhta Nahi', 'Gyro Ke Bina Robot Gir Jaata', 'Clap Switch Taali Nahi, Sirf Shor Sunta Hai'). On Instagram the same myth-flip format plus a surprising, relatable scenario (sunburn under clouds, fooling a PIR with a blanket, joystick with 2 resistors) drew the most views, likes and shares.",
+  "summary": "Almost all views are tiny. The few videos that did well were on YouTube in October-early November (about 400-680 views each), with simple everyday-gadget questions like PIR motion sensor, clap switch and a balancing robot. Since mid-November the channel moved to Instagram with 'X doesn't do Y, only Z' titles, which got 1,000+ views on some videos (DHT11, Breathalyzer, Joystick), but YouTube views fell to near zero and shares/saves are very low. The only strong share signals came from the UV sensor (33 shares) and soil sensor (24 shares) videos, which tell a surprising, practical story.",
+  "winningPattern": "Everyday or hobby gadget that people already know (PIR, clap switch, breathalyzer, DHT11, joystick, UV sensor) + a myth-busting 'X doesn't do Y, it only does Z' hook in Hinglish, short title with one emoji. Best reach so far: Instagram for the 'doesn't do X, only Y' style (1,000-1,200 views), YouTube for plain curiosity questions on familiar devices (400-680 views). Shares come when the video fixes a real-life confusion, like getting sunburn on a cloudy day.",
   "doMore": [
-    "Keep the myth-flip title 'X nahi Y, sirf Z' but pair it with an everyday situation viewers have lived (sunburn in clouds, fooling a sensor).",
-    "Post every video on Instagram first as it gives 10-30x more views than YouTube right now, and still cross-post to YouTube.",
-    "Revisit proven topics from new angles: PIR, clap switch, gyro/balance robots and UV, each had several hits.",
-    "Add a 'try this at home' trick (blanket vs PIR, whistle vs clap switch) to drive shares and saves.",
-    "Use a clear single-line on-screen question or claim in the first second; the 'Kaise kaam karta hai? 🤔' style titles scored lowest, so replace them."
+    "Pick topics people meet in daily life (sunburn, alcohol test, room temperature, plants) and open with the surprising fact in the first line",
+    "Keep the 'X doesn't do Y, only Z' title but add a real-life situation, like the cloudy-day sunburn one that earned 33 shares",
+    "Post the same strong video on both YouTube and Instagram; most Instagram winners never went to YouTube and the YouTube winners never went to Instagram",
+    "End with a prompt that invites sharing or saving, such as 'send this to a friend who builds Arduino projects'",
+    "Make follow-ups to winners: PIR with a blanket trick, clap switch fooled by a whistle, Arduino Uno basics, then check whether they repeat the result"
   ],
   "stopDoing": [
-    "Generic 'X Kaise Kaam Karta Hai? 🤔' titles with no surprising claim",
-    "Niche sensor modules with no everyday link (geophone, encoder, TDS meter, KY-038) as lead topics",
-    "Posting only on one platform; many videos exist on just YouTube or just Instagram"
+    "Stop posting niche module-only topics with no daily-life link (encoder, float switch, geophone, weighing machine, loudness sensor); they got under 200 views",
+    "Stop posting only to one platform; YouTube dropped to near zero for the 'doesn't do X' videos, so test them there too",
+    "Stop dull 'How does X work? 🤔' titles on every device in a row; they all stayed under 40 views"
   ],
   "nextTopics": [
-    "Fooling a PIR sensor with glass or a blanket",
-    "Whistle or clap triggering a clap switch",
-    "Why balance robots fall without a gyro",
-    "Fire alarm falsely triggered by steam",
-    "Phone proximity sensor turning off screen at ear"
+    "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
+    "Fooling a PIR sensor with a blanket, tested on camera",
+    "Why phone auto-brightness fails under a lamp",
+    "Why a fire alarm rings from cooking smoke",
+    "Why a soil moisture sensor rusts and gives wrong readings"
   ],
   "bestTimes": {
     "times": [
