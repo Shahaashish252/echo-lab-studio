@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-11T08:18",
-  "videos": 53,
-  "summary": "Almost all views are tiny. The few videos that did well were on YouTube in October-early November (about 400-680 views each), with simple everyday-gadget questions like PIR motion sensor, clap switch and a balancing robot. Since mid-November the channel moved to Instagram with 'X doesn't do Y, only Z' titles, which got 1,000+ views on some videos (DHT11, Breathalyzer, Joystick), but YouTube views fell to near zero and shares/saves are very low. The only strong share signals came from the UV sensor (33 shares) and soil sensor (24 shares) videos, which tell a surprising, practical story.",
-  "winningPattern": "Everyday or hobby gadget that people already know (PIR, clap switch, breathalyzer, DHT11, joystick, UV sensor) + a myth-busting 'X doesn't do Y, it only does Z' hook in Hinglish, short title with one emoji. Best reach so far: Instagram for the 'doesn't do X, only Y' style (1,000-1,200 views), YouTube for plain curiosity questions on familiar devices (400-680 views). Shares come when the video fixes a real-life confusion, like getting sunburn on a cloudy day.",
+  "updated": "2026-12-12T00:28",
+  "videos": 54,
+  "summary": "Instagram is where the newer 'X doesn't do Y, it only does Z' videos get reach (about 700-1,200 views on the best ones), while YouTube gives those same videos almost nothing (under 50 views). YouTube's best results (400-700 views) came from October-early November videos like the PIR motion sensor, gyro robot and clap switch, but those were never posted to Instagram. Shares and saves are rare overall; the standout is the UV sensor and soil sensor videos, which got 33 and 24 shares despite modest views.",
+  "winningPattern": "Hindi, 'Myth-flip' title: '[Familiar sensor/device] doesn't do [the obvious thing], it only does [the real mechanism]' with one emoji, on Instagram Reels. Subjects that are relatable everyday-health or safety items (sunburn/UV, DHT11 heat, breathalyzer, joystick, compass) pulled the most views. On YouTube, the winners were curiosity-question or bold-claim titles about popular maker modules (PIR, clap switch, gyro, line follower), especially a series on one topic (clap switch had 3 videos in the top results).",
   "doMore": [
-    "Pick topics people meet in daily life (sunburn, alcohol test, room temperature, plants) and open with the surprising fact in the first line",
-    "Keep the 'X doesn't do Y, only Z' title but add a real-life situation, like the cloudy-day sunburn one that earned 33 shares",
-    "Post the same strong video on both YouTube and Instagram; most Instagram winners never went to YouTube and the YouTube winners never went to Instagram",
-    "End with a prompt that invites sharing or saving, such as 'send this to a friend who builds Arduino projects'",
-    "Make follow-ups to winners: PIR with a blanket trick, clap switch fooled by a whistle, Arduino Uno basics, then check whether they repeat the result"
+    "Post the myth-flip format to Instagram first, and keep topics tied to a real-life scenario (cloudy-day sunburn, alcohol, heat) since those drive shares",
+    "Re-upload the proven YouTube winners (PIR, gyro robot, clap switch, line follower) to Instagram as Reels, since they have 0 IG views today",
+    "Make short series on one popular module (PIR, clap switch, gyro) because repeat topics held YouTube views at 400-600",
+    "End with a share prompt like 'send this to a friend who thinks X' to lift shares, the best predictor of reach",
+    "Test the YouTube side separately with the question/bold-claim titles that worked in October, not the Instagram myth-flip titles"
   ],
   "stopDoing": [
-    "Stop posting niche module-only topics with no daily-life link (encoder, float switch, geophone, weighing machine, loudness sensor); they got under 200 views",
-    "Stop posting only to one platform; YouTube dropped to near zero for the 'doesn't do X' videos, so test them there too",
-    "Stop dull 'How does X work? 🤔' titles on every device in a row; they all stayed under 40 views"
+    "Stop posting the identical myth-flip titles to YouTube, where they average under 40 views",
+    "Stop niche, low-curiosity topics (weighing machine, tank float, encoder, lighter) that got near-zero saves and shares",
+    "Stop publishing the same topic under many near-duplicate question titles (automatic tap, washroom tap, IR sensor variants) with no new angle"
   ],
   "nextTopics": [
-    "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
-    "Fooling a PIR sensor with a blanket, tested on camera",
-    "Why phone auto-brightness fails under a lamp",
-    "Why a fire alarm rings from cooking smoke",
-    "Why a soil moisture sensor rusts and gives wrong readings"
+    "PIR sensor and myth-flip for Instagram",
+    "Gyro in phones and robots",
+    "Smoke detector with real-life safety angle",
+    "Fingerprint sensor",
+    "Pulse/heart-rate sensor with health angle"
   ],
   "bestTimes": {
     "times": [
       "15:00",
-      "21:00"
+      "22:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (52 posts)"
+    "reason": "from our own posts: these hours averaged the most views (53 posts)"
   }
 }

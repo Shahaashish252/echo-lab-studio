@@ -4,7 +4,7 @@
   "hook": "Gyro rotation nahi naapta, sirf ghoomne ki speed pakadta hai",
   "lang": "hi",
   "started": "2026-12-12T00:28:54",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Gyro in phones and robots (open with this hook: \"Gyro rotation nahi naapta, sirf ghoomne ki speed pakadta hai\")\" (mpu6050, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "mpu6050"
+  "module": "mpu6050",
+  "finished": "2026-12-12T00:44:25",
+  "uploadId": "14AiwryGO8k"
 }

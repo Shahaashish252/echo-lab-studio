@@ -1093,5 +1093,14 @@
     "topic": "Room humidity: why 30°C feels sticky but 30°C feels fine",
     "job": "20261210-230302",
     "postAt": "2026-12-12T15:00"
+  },
+  {
+    "id": "14AiwryGO8k",
+    "meta": "channel/videos/td3-gyro-speed-not-angle.json",
+    "date": "2026-12-12",
+    "status": "approved",
+    "topic": "Gyro in phones and robots",
+    "job": "20261212-002854",
+    "postAt": "2026-12-13T15:00"
   }
 ]

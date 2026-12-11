@@ -1,9 +1,18 @@
 {
-  "updated": "11 Dec 2026, 08:18",
+  "updated": "12 Dec 2026, 00:44",
   "youtube": {
     "subs": 9,
-    "views": 4787,
+    "views": 4799,
     "videos": [
+      {
+        "title": "Phone Ghoomta Nahi Dekhta, Sirf Gravity Pakadta Hai 📱 #shorts",
+        "id": "QW-beD-mgIc",
+        "status": "public",
+        "published": "2026-12-11",
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Garmi Nahi, Nami Chipchipa Banati Hai! DHT11 🥵 #shorts",
         "id": "72cc3nboM5U",
@@ -23,15 +32,6 @@
         "comments": 0
       },
       {
-        "title": "Phone Ghoomta Nahi Dekhta, Sirf Gravity Pakadta Hai 📱 #shorts",
-        "id": "QW-beD-mgIc",
-        "status": "private",
-        "published": "2026-12-10",
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      {
         "title": "Thermistor garmi nahi naapta, sirf resistance badalta hai 🌡️ #shorts",
         "id": "Ah0cr2qo3wo",
         "status": "public",
@@ -45,7 +45,7 @@
         "id": "xPw1xQvxn2k",
         "status": "public",
         "published": "2026-12-08",
-        "views": 28,
+        "views": 29,
         "likes": 0,
         "comments": 0
       },
@@ -99,7 +99,7 @@
         "id": "-aqszly0XkQ",
         "status": "public",
         "published": "2026-12-02",
-        "views": 21,
+        "views": 22,
         "likes": 0,
         "comments": 0
       },
@@ -144,7 +144,7 @@
         "id": "XIneabrcDp4",
         "status": "public",
         "published": "2026-11-28",
-        "views": 43,
+        "views": 45,
         "likes": 1,
         "comments": 0
       },
@@ -763,12 +763,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-13",
-        "views": 38,
-        "minutes": 6,
-        "subs": 0
-      },
-      {
         "day": "2026-11-14",
         "views": 40,
         "minutes": 5,
@@ -922,16 +916,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 33,
+    "followers": 32,
     "posts": [
+      {
+        "title": "📱 Phone ghoomna nahi dekhta, sirf gravity mehsoos karta hai!",
+        "url": "https://www.instagram.com/reel/Dg0Ns0phQ-D/",
+        "published": "2026-12-11",
+        "likes": 2,
+        "comments": 0,
+        "reach": 132,
+        "views": 150,
+        "saved": 1,
+        "shares": 0
+      },
       {
         "title": "Is LED ko haath nahi, sirf awaaz chalati hai 🔊",
         "url": "https://www.instagram.com/reel/Dgw1gcOpKua/",
         "published": "2026-12-10",
         "likes": 1,
         "comments": 0,
-        "reach": 152,
-        "views": 177,
+        "reach": 154,
+        "views": 178,
         "saved": 0,
         "shares": 0
       },
@@ -941,8 +946,8 @@
         "published": "2026-12-09",
         "likes": 4,
         "comments": 0,
-        "reach": 300,
-        "views": 340,
+        "reach": 301,
+        "views": 343,
         "saved": 3,
         "shares": 1
       },
@@ -974,7 +979,7 @@
         "published": "2026-12-06",
         "likes": 8,
         "comments": 0,
-        "reach": 305,
+        "reach": 306,
         "views": 338,
         "saved": 2,
         "shares": 0
@@ -1187,17 +1192,6 @@
         "views": 1224,
         "saved": 10,
         "shares": 1
-      },
-      {
-        "title": "PIR sensor dekhta nahi, sirf garmi ka change pakadta hai 🔥",
-        "url": "https://www.instagram.com/reel/DftyCAAjBRx/",
-        "published": "2026-11-14",
-        "likes": 14,
-        "comments": 0,
-        "reach": 855,
-        "views": 974,
-        "saved": 2,
-        "shares": 0
       }
     ]
   }

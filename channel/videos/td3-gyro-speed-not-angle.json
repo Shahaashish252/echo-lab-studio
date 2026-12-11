@@ -1,0 +1,44 @@
+{
+  "file": "out/auto/gyro-speed-not-angle.mp4",
+  "title": "Gyro angle nahi naapta, sirf speed pakadta hai 🔄 #shorts",
+  "description": "Gyro kabhi angle nahi batata, sirf ghoomne ki speed (°/s) batata hai.\nAngle tab banta hai jab code us speed ko time par jodta hai, isliye drift aata hai.\n🔧 MPU6050 ka andar ka 3D teardown\n⚙️ Coriolis effect se rate kaise nikalta hai\n📐 raw ÷ 131 = °/s (±250 range)\n⚠️ Drift aur saturation kyun hote hain\nSubscribe karo Echo Lab 3D ko, har hafte ek sensor kholke dekhenge!\n#shorts #MPU6050 #gyroscope #arduino #sensors #electronics #echolab3d #hindi\n\nSources:\nhttps://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/\nhttps://randomnerdtutorials.com/arduino-mpu-6050-accelerometer-gyroscope/\nhttps://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/\nhttps://en.wikipedia.org/wiki/Vibrating_structure_gyroscope",
+  "sources": [
+    "https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/",
+    "https://randomnerdtutorials.com/arduino-mpu-6050-accelerometer-gyroscope/",
+    "https://lastminuteengineers.com/mpu6050-accel-gyro-arduino-tutorial/",
+    "https://en.wikipedia.org/wiki/Vibrating_structure_gyroscope",
+    "https://www.ultralibrarian.com/2025/12/16/mpu6050-datasheet-explained-ulc?amp=1"
+  ],
+  "tags": [
+    "MPU6050 kaise kaam karta hai",
+    "gyroscope kaise kaam karta hai",
+    "gyro sensor hindi",
+    "MPU6050 hindi",
+    "gyro drift kya hai",
+    "Coriolis effect gyro",
+    "gyro raw to degree per second",
+    "MPU6050 arduino",
+    "gyro vs accelerometer",
+    "MEMS gyroscope explained",
+    "phone gyroscope kaise kaam karta hai",
+    "self balancing robot gyro",
+    "MPU6050 131 LSB",
+    "Echo Lab 3D",
+    "arduino sensors hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Gyro rotation nahi, sirf ghoomne ki speed",
+  "format": "teardown3",
+  "captions": "out/auto/gyro-speed-not-angle.srt",
+  "social": {
+    "instagram": "Gyro angle nahi naapta 🔄\nWo sirf ghoomne ki speed (°/s) batata hai.\nAngle tab banta hai jab code us speed ko jodta hai, isliye drift aata hai.\nSave karo, aur us dost ko bhejo jo gyro ko angle sensor samajhta hai.\nComment mein batao: tumhara gyro angle kitna drift hua?\n#MPU6050 #gyroscope #arduino #electronics #echolab3d",
+    "tiktok": "Gyro angle nahi, sirf speed naapta hai 🔄 Kholke dekho! #MPU6050 #gyroscope #arduino #electronics #echolab3d"
+  }
+}

@@ -2,28 +2,8 @@
   "queue": [
     {
       "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
-      "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!"
-    },
-    {
-      "topic": "Fooling a PIR sensor with a blanket, tested on camera",
-      "hook": "Kambal ke neeche chhupo, PIR sensor ko pata hi nahi chalega"
-    },
-    {
-      "topic": "Why phone auto-brightness fails under a lamp",
-      "hook": "Phone ki brightness torch se kyun badh jaati hai?"
-    },
-    {
-      "topic": "Why a fire alarm rings from cooking smoke",
-      "hook": "Toast jalao, poori building ka alarm baj jayega, kyun?"
-    },
-    {
-      "topic": "Why a soil moisture sensor rusts and gives wrong readings",
-      "hook": "Soil sensor 2 hafte mein kharab kyun ho jaata hai?"
-    },
-    {
-      "topic": "Why balance robots fall without a gyro",
-      "hook": "Gyro hataya aur robot 1 second mein gir gaya!",
-      "module": ""
+      "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!",
+      "module": "mq3"
     },
     {
       "topic": "Why cloudy days still burn you, with a simple UV demo",
@@ -203,6 +183,7 @@
     "Thermistor temperature reading",
     "Sound-controlled LED with a mic module",
     "How a phone knows it is rotating its screen",
-    "Room humidity: why 30°C feels sticky but 30°C feels fine"
+    "Room humidity: why 30°C feels sticky but 30°C feels fine",
+    "Gyro in phones and robots"
   ]
 }
