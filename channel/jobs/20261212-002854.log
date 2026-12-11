@@ -69,3 +69,17 @@ events 62 dur 57.49 → page/events.json
   $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1797015697/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-gyro-spee
 
 == sound + master
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with numpy --with scipy --with soundfile --with soxr python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/mix.
+Downloading scipy (33.7MiB)
+ Downloaded scipy
+Installed 7 packages in 21ms
+mix 58.0 s
+  $ sh core/render/mux.sh /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-gyro-speed-not-angle.video.mp4 /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/mix.wav /home/runner/
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/gyro-speed-not-angle.mp4
+    I:         -14.1 LUFS
+    LRA:         1.9 LU
+    Peak:       -1.0 dBFS
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python core/render/srt.py /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/cues.json /home/runner/work/echo-lab-studio/echo-lab-studio/ou
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/gyro-speed-not-angle.srt 17 cues
+
+== youtube upload
