@@ -41,5 +41,6 @@
   "social": {
     "instagram": "📱 Phone ghoomna nahi dekhta, sirf gravity mehsoos karta hai!\nAndar ek chhota proof mass hai, jo gravity se hilta hai.\nZ axis par 256 counts matlab 1 g.\nFree fall mein reading 0 g ho jati hai.\nSave karo aur us dost ko bhejo jo sochta hai phone rotation dekhta hai!\nComment mein batao: gyro kab chahiye?\n#adxl345 #accelerometer #electronics #arduino #echolab3d",
     "tiktok": "Phone ghoomta nahi dekhta, sirf gravity mehsoos karta hai! 📱 #adxl345 #accelerometer #electronics #arduino #shorts"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/phone-screen-rotate-adxl345.cover.jpg"
 }

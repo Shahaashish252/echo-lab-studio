@@ -1074,10 +1074,16 @@
     "id": "QW-beD-mgIc",
     "meta": "channel/videos/td3-phone-screen-rotate-adxl345.json",
     "date": "2026-12-10",
-    "status": "approved",
+    "status": "published",
     "topic": "How a phone knows it is rotating its screen",
     "job": "20261210-054718",
-    "postAt": "2026-12-11T15:00"
+    "postAt": "2026-12-11T15:00",
+    "published": {
+      "youtube": "2026-12-11",
+      "instagram": "https://www.instagram.com/reel/Dg0Ns0phQ-D/",
+      "facebook": "https://www.facebook.com/reel/1669826847853790/"
+    },
+    "postedAt": "2026-12-11T22:31"
   },
   {
     "id": "72cc3nboM5U",
