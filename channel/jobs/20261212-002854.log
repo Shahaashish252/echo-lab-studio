@@ -53,3 +53,19 @@ Installed 12 packages in 21ms
 events 62 dur 57.49 → page/events.json
 
 == render (cloud, 10 parts)
+  dispatched 10 parts (job 1797015697)
+  0/10 parts (0 min)
+  0/10 parts (1 min)
+  6/10 parts (2 min)
+  6/10 parts (3 min)
+  6/10 parts (4 min)
+  6/10 parts (5 min)
+  7/10 parts (6 min)
+  8/10 parts (7 min)
+  9/10 parts (8 min)
+  9/10 parts (9 min)
+  9/10 parts (10 min)
+  10/10 parts (11 min)
+  $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1797015697/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-gyro-spee
+
+== sound + master
