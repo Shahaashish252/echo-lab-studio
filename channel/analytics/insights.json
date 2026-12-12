@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-12T00:28",
+  "updated": "2026-12-12T08:12",
   "videos": 54,
-  "summary": "Instagram is where the newer 'X doesn't do Y, it only does Z' videos get reach (about 700-1,200 views on the best ones), while YouTube gives those same videos almost nothing (under 50 views). YouTube's best results (400-700 views) came from October-early November videos like the PIR motion sensor, gyro robot and clap switch, but those were never posted to Instagram. Shares and saves are rare overall; the standout is the UV sensor and soil sensor videos, which got 33 and 24 shares despite modest views.",
-  "winningPattern": "Hindi, 'Myth-flip' title: '[Familiar sensor/device] doesn't do [the obvious thing], it only does [the real mechanism]' with one emoji, on Instagram Reels. Subjects that are relatable everyday-health or safety items (sunburn/UV, DHT11 heat, breathalyzer, joystick, compass) pulled the most views. On YouTube, the winners were curiosity-question or bold-claim titles about popular maker modules (PIR, clap switch, gyro, line follower), especially a series on one topic (clap switch had 3 videos in the top results).",
+  "summary": "Instagram is now the main source of reach: the newer 'X doesn't do Y, it only does Z' videos get 150 to 1,200 views each, while the same style on YouTube gets almost nothing (under 50 views). YouTube's best videos are older curiosity-style explainers on familiar devices (PIR motion sensor, gyro robot, clap switch) at 500 to 700 views, but those were not posted to Instagram. Shares and saves are rare, and only a few videos (UV sensor, soil sensor, DHT11) earned them.",
+  "winningPattern": "Short Hindi videos on a single sensor or everyday device, with a myth-busting title in the form 'X nahi karta, sirf Y karta hai' plus one emoji, posted on Instagram. Top performers (DHT11, breathalyzer, joystick, UV sensor) pair a surprising claim with a relatable daily-life angle (sunburn on cloudy days, alcohol, gaming). On YouTube, the best results come from familiar-device curiosity hooks like 'Motion Sensor Aapko Dekhta Nahi', 'Clap Switch Taali Nahi, Sirf Shor Sunta Hai' and 'Gyro Ke Bina Ye Robot Turant Gir Jaata'.",
   "doMore": [
-    "Post the myth-flip format to Instagram first, and keep topics tied to a real-life scenario (cloudy-day sunburn, alcohol, heat) since those drive shares",
-    "Re-upload the proven YouTube winners (PIR, gyro robot, clap switch, line follower) to Instagram as Reels, since they have 0 IG views today",
-    "Make short series on one popular module (PIR, clap switch, gyro) because repeat topics held YouTube views at 400-600",
-    "End with a share prompt like 'send this to a friend who thinks X' to lift shares, the best predictor of reach",
-    "Test the YouTube side separately with the question/bold-claim titles that worked in October, not the Instagram myth-flip titles"
+    "Keep the 'X nahi, sirf Y' myth-bust title on Instagram, and lead with a daily-life angle like sunburn, alcohol or gaming",
+    "Repost the YouTube winners (PIR, Gyro robot, Clap switch, Seeti) to Instagram, since they have never been tried there",
+    "Add a share trigger to every video, such as 'send this to the friend who thinks...' like the UV and soil videos that got shares",
+    "Make follow-up videos on proven hits: clap switch ('seeti' variant did well), PIR tricks and UV and cloud sunburn",
+    "Choose subjects people already touch daily (phone, tap, AC, fridge, charger) rather than niche modules like geophone, encoder or TDS"
   ],
   "stopDoing": [
-    "Stop posting the identical myth-flip titles to YouTube, where they average under 40 views",
-    "Stop niche, low-curiosity topics (weighing machine, tank float, encoder, lighter) that got near-zero saves and shares",
-    "Stop publishing the same topic under many near-duplicate question titles (automatic tap, washroom tap, IR sensor variants) with no new angle"
+    "Posting identical Instagram-style videos to YouTube Shorts, where they get under 50 views",
+    "Niche module topics (geophone, encoder, TDS, FC-51, float switch) and generic 'Kaise kaam karta hai? 🤔' titles that get under 30 views",
+    "Switching to English narration (the one English video did worse than the Hindi hits)"
   ],
   "nextTopics": [
-    "PIR sensor and myth-flip for Instagram",
-    "Gyro in phones and robots",
-    "Smoke detector with real-life safety angle",
-    "Fingerprint sensor",
-    "Pulse/heart-rate sensor with health angle"
+    "Phone fingerprint sensor",
+    "AC remote and room temperature sensor",
+    "Fridge door light switch",
+    "Phone proximity sensor during calls",
+    "Car reverse parking beeps"
   ],
   "bestTimes": {
     "times": [

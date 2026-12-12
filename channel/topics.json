@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Phone fingerprint sensor",
+      "hook": "Fingerprint sensor ungli nahi dekhta, sirf ek pattern padhta hai"
+    },
+    {
+      "topic": "AC remote and room temperature sensor",
+      "hook": "AC thanda nahi karta, sirf garmi bahar nikalta hai"
+    },
+    {
+      "topic": "Fridge door light switch",
+      "hook": "Fridge band karte hi light kaun bujhata hai?"
+    },
+    {
+      "topic": "Car reverse parking beeps",
+      "hook": "Gaadi deewar dekhti nahi, sirf echo ginti hai"
+    },
+    {
       "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
       "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!",
       "module": "mq3"

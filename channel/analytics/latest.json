@@ -1,15 +1,24 @@
 {
-  "updated": "12 Dec 2026, 00:44",
+  "updated": "12 Dec 2026, 08:12",
   "youtube": {
     "subs": 9,
     "views": 4799,
     "videos": [
       {
+        "title": "Gyro angle nahi naapta, sirf speed pakadta hai 🔄 #shorts",
+        "id": "14AiwryGO8k",
+        "status": "private",
+        "published": "2026-12-11",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
         "title": "Phone Ghoomta Nahi Dekhta, Sirf Gravity Pakadta Hai 📱 #shorts",
         "id": "QW-beD-mgIc",
         "status": "public",
         "published": "2026-12-11",
-        "views": 1,
+        "views": 26,
         "likes": 0,
         "comments": 0
       },
@@ -27,7 +36,7 @@
         "id": "RzDF_o-OS2k",
         "status": "public",
         "published": "2026-12-10",
-        "views": 2,
+        "views": 4,
         "likes": 0,
         "comments": 0
       },
@@ -54,7 +63,7 @@
         "id": "MSBbxLwsraM",
         "status": "public",
         "published": "2026-12-07",
-        "views": 33,
+        "views": 34,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +72,7 @@
         "id": "unddfr9R170",
         "status": "public",
         "published": "2026-12-06",
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 0
       },
@@ -911,6 +920,12 @@
         "views": 45,
         "minutes": 2,
         "subs": 0
+      },
+      {
+        "day": "2026-12-09",
+        "views": 27,
+        "minutes": 4,
+        "subs": 0
       }
     ]
   },
@@ -924,8 +939,8 @@
         "published": "2026-12-11",
         "likes": 2,
         "comments": 0,
-        "reach": 132,
-        "views": 150,
+        "reach": 202,
+        "views": 223,
         "saved": 1,
         "shares": 0
       },
