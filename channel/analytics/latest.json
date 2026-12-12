@@ -1,9 +1,18 @@
 {
-  "updated": "12 Dec 2026, 08:12",
+  "updated": "12 Dec 2026, 23:24",
   "youtube": {
     "subs": 9,
-    "views": 4799,
+    "views": 4828,
     "videos": [
+      {
+        "title": "Garmi Nahi, Nami Chipchipa Banati Hai! DHT11 🥵 #shorts",
+        "id": "72cc3nboM5U",
+        "status": "public",
+        "published": "2026-12-12",
+        "views": 71,
+        "likes": 1,
+        "comments": 0
+      },
       {
         "title": "Gyro angle nahi naapta, sirf speed pakadta hai 🔄 #shorts",
         "id": "14AiwryGO8k",
@@ -18,16 +27,7 @@
         "id": "QW-beD-mgIc",
         "status": "public",
         "published": "2026-12-11",
-        "views": 26,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Garmi Nahi, Nami Chipchipa Banati Hai! DHT11 🥵 #shorts",
-        "id": "72cc3nboM5U",
-        "status": "private",
-        "published": "2026-12-10",
-        "views": 0,
+        "views": 35,
         "likes": 0,
         "comments": 0
       },
@@ -54,7 +54,7 @@
         "id": "xPw1xQvxn2k",
         "status": "public",
         "published": "2026-12-08",
-        "views": 29,
+        "views": 30,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +63,7 @@
         "id": "MSBbxLwsraM",
         "status": "public",
         "published": "2026-12-07",
-        "views": 34,
+        "views": 36,
         "likes": 0,
         "comments": 0
       },
@@ -81,7 +81,7 @@
         "id": "Bcxm542upSM",
         "status": "public",
         "published": "2026-12-05",
-        "views": 8,
+        "views": 9,
         "likes": 0,
         "comments": 0
       },
@@ -162,7 +162,7 @@
         "id": "fMS-L8_dcRI",
         "status": "public",
         "published": "2026-11-24",
-        "views": 44,
+        "views": 45,
         "likes": 0,
         "comments": 0
       },
@@ -180,7 +180,7 @@
         "id": "nGG5O_RzQVY",
         "status": "public",
         "published": "2026-11-22",
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 0
       },
@@ -432,7 +432,7 @@
         "id": "mKcPrgXveU4",
         "status": "public",
         "published": "2026-11-02",
-        "views": 56,
+        "views": 57,
         "likes": 2,
         "comments": 2
       },
@@ -931,17 +931,28 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 32,
+    "followers": 33,
     "posts": [
+      {
+        "title": "Same 30 degree, par kabhi chipchipa kyun lagta hai? 🥵",
+        "url": "https://www.instagram.com/reel/Dg1_FdZhP4D/",
+        "published": "2026-12-12",
+        "likes": 1,
+        "comments": 0,
+        "reach": 122,
+        "views": 137,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "📱 Phone ghoomna nahi dekhta, sirf gravity mehsoos karta hai!",
         "url": "https://www.instagram.com/reel/Dg0Ns0phQ-D/",
         "published": "2026-12-11",
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
-        "reach": 202,
-        "views": 223,
-        "saved": 1,
+        "reach": 276,
+        "views": 300,
+        "saved": 2,
         "shares": 0
       },
       {
@@ -972,8 +983,8 @@
         "published": "2026-12-08",
         "likes": 1,
         "comments": 0,
-        "reach": 159,
-        "views": 179,
+        "reach": 160,
+        "views": 180,
         "saved": 0,
         "shares": 0
       },
@@ -1196,17 +1207,6 @@
         "views": 176,
         "saved": 1,
         "shares": 0
-      },
-      {
-        "title": "Ye sensor aag nahi dekhta, bas garmi pakadta hai 🔥",
-        "url": "https://www.instagram.com/reel/Dfwg517jrC5/",
-        "published": "2026-11-15",
-        "likes": 32,
-        "comments": 4,
-        "reach": 1103,
-        "views": 1224,
-        "saved": 10,
-        "shares": 1
       }
     ]
   }

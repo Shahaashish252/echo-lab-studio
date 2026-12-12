@@ -1,25 +1,9 @@
 {
   "queue": [
     {
-      "topic": "Phone fingerprint sensor",
-      "hook": "Fingerprint sensor ungli nahi dekhta, sirf ek pattern padhta hai"
-    },
-    {
-      "topic": "AC remote and room temperature sensor",
-      "hook": "AC thanda nahi karta, sirf garmi bahar nikalta hai"
-    },
-    {
-      "topic": "Fridge door light switch",
-      "hook": "Fridge band karte hi light kaun bujhata hai?"
-    },
-    {
-      "topic": "Car reverse parking beeps",
-      "hook": "Gaadi deewar dekhti nahi, sirf echo ginti hai"
-    },
-    {
-      "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
-      "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!",
-      "module": "mq3"
+      "topic": "Fitness band step counter",
+      "hook": "Step counter kadam nahi ginta, sirf hilna pakadta hai",
+      "module": "adxl345"
     },
     {
       "topic": "Why cloudy days still burn you, with a simple UV demo",
@@ -200,6 +184,7 @@
     "Sound-controlled LED with a mic module",
     "How a phone knows it is rotating its screen",
     "Room humidity: why 30°C feels sticky but 30°C feels fine",
-    "Gyro in phones and robots"
+    "Gyro in phones and robots",
+    "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor"
   ]
 }

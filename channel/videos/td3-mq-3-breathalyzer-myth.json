@@ -1,0 +1,45 @@
+{
+  "file": "out/auto/mq-3-breathalyzer-myth.mp4",
+  "title": "Breathalyzer sharab nahi, sirf gas pakadta hai! 🍺 #shorts",
+  "description": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata! MQ-3 sirf ek garam tin dioxide surface hai.\nJaano kaise ye kaam karta hai aur kyun iska number BAC nahi hota.\n🔥 Heater ~800 mW, 5 V par chalta hai\n⚗️ Alcohol se Rs girta hai, AO badhta hai\n🌫️ Benzine, CH4, hexane, LPG, CO par bhi react karta hai\n⏱️ Pehli baar 24-48 ghante warm-up\nSubscribe karo Echo Lab 3D for more Kholke Dekho videos!\n#shorts #MQ3 #Arduino #Breathalyzer #Electronics #Sensors #EchoLab3D #HindiTech\n\nSources:\nhttps://lastminuteengineers.com/mq3-alcohol-sensor-arduino-tutorial\nhttps://arduinogetstarted.com/tutorials/arduino-mq3-alcohol-sensor\nhttps://circuitdigest.com/microcontroller-projects/interfacing-mq3-alcohol-sensor-with-arduino\nhttps://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ3/",
+  "sources": [
+    "https://lastminuteengineers.com/mq3-alcohol-sensor-arduino-tutorial",
+    "https://arduinogetstarted.com/tutorials/arduino-mq3-alcohol-sensor",
+    "https://circuitdigest.com/microcontroller-projects/interfacing-mq3-alcohol-sensor-with-arduino",
+    "https://wiki.seeedstudio.com/Grove-Gas_Sensor-MQ3/",
+    "https://en.wikipedia.org/wiki/Gas_detector",
+    "https://en.wikipedia.org/wiki/Breathalyzer"
+  ],
+  "tags": [
+    "MQ-3 sensor",
+    "MQ3 alcohol sensor",
+    "breathalyzer kaise kaam karta hai",
+    "alcohol sensor Arduino",
+    "MQ-3 Hindi",
+    "gas sensor explained",
+    "tin dioxide sensor",
+    "breathalyzer myth",
+    "Arduino sensors Hindi",
+    "alcohol detector project",
+    "MQ3 warm up time",
+    "MQ3 analog digital output",
+    "electronics for students",
+    "Echo Lab 3D",
+    "sensor teardown"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Breathalyzer ko whisky-sanitizer ka farak nahi pata",
+  "format": "teardown3",
+  "captions": "out/auto/mq-3-breathalyzer-myth.srt",
+  "social": {
+    "instagram": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata! 🍺\nMQ-3 bas ek garam tin dioxide surface hai.\nAlcohol aaye to Rs girta hai, AO badhta hai.\nBenzine, CH4, LPG, CO par bhi react karta hai.\nSave karo apne next project ke liye!\nComment mein batao: kaunsa sensor agla kholein?\n#MQ3 #Breathalyzer #Arduino #Electronics #shorts",
+    "tiktok": "Breathalyzer whisky aur sanitizer mein farak nahi jaanta! 🍺 #MQ3 #Breathalyzer #Arduino #Electronics #shorts"
+  }
+}

@@ -4,7 +4,7 @@
   "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!",
   "lang": "hi",
   "started": "2026-12-12T23:05:26",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor (open with this hook: \"Breathalyzer ko whisky aur sanitizer mein farak nahi pata!\")\" (mq3, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "mq3"
+  "module": "mq3",
+  "finished": "2026-12-12T23:24:56",
+  "uploadId": "7fSkamIkeME"
 }

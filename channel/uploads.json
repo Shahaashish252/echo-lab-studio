@@ -1107,6 +1107,15 @@
     "status": "approved",
     "topic": "Gyro in phones and robots",
     "job": "20261212-002854",
-    "postAt": "2026-12-13T15:00"
+    "postAt": "2026-12-13T17:00"
+  },
+  {
+    "id": "7fSkamIkeME",
+    "meta": "channel/videos/td3-mq-3-breathalyzer-myth.json",
+    "date": "2026-12-12",
+    "status": "approved",
+    "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
+    "job": "20261212-230526",
+    "postAt": "2026-12-14T17:00"
   }
 ]
