@@ -1089,10 +1089,16 @@
     "id": "72cc3nboM5U",
     "meta": "channel/videos/td3-dht11-humidity-sticky-heat.json",
     "date": "2026-12-10",
-    "status": "approved",
+    "status": "published",
     "topic": "Room humidity: why 30°C feels sticky but 30°C feels fine",
     "job": "20261210-230302",
-    "postAt": "2026-12-12T15:00"
+    "postAt": "2026-12-12T15:00",
+    "published": {
+      "youtube": "2026-12-12",
+      "instagram": "https://www.instagram.com/reel/Dg1_FdZhP4D/",
+      "facebook": "https://www.facebook.com/reel/1661104005320215/"
+    },
+    "postedAt": "2026-12-12T15:03"
   },
   {
     "id": "14AiwryGO8k",
