@@ -1,0 +1,16 @@
+{
+  "id": "20261212-230526",
+  "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
+  "hook": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata!",
+  "lang": "hi",
+  "started": "2026-12-12T23:05:26",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor (open with this hook: \"Breathalyzer ko whisky aur sanitizer mein farak nahi pata!\")\" (mq3, Claude)",
+      "at": "2026-12-12T23:05:26"
+    }
+  ],
+  "format": "teardown3",
+  "module": "mq3"
+}
