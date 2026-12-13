@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-13T06:54",
-  "videos": 55,
-  "summary": "Instagram is where the newest videos are getting real attention: most get 150 to 1,200 views, and a few get shares and saves. YouTube gave the early October-November videos 400 to 700 views each (PIR, gyro, clap switch), but the newer ones get almost nothing there. The best-performing videos on Instagram use a 'X doesn't do the obvious thing, it only does Y' title and a visual everyone knows, like a joystick, breathalyzer or UV sensor.",
-  "winningPattern": "Short 'myth-flip' title: '[Familiar device] doesn't do [obvious thing], only does [surprising simple thing]' in Hinglish with one emoji. Subject is a relatable everyday gadget or a cheap Arduino sensor (joystick, breathalyzer, UV, compass). On Instagram, the strongest are curiosity or misconception hooks that people share (UV in clouds got 33 shares, soil sensor 24). On YouTube, the older winners were short question or surprise titles on popular topics (PIR motion, clap switch, robot balance) with a clear 'it can't see/hear what you think' angle.",
+  "updated": "2026-12-13T22:24",
+  "videos": 56,
+  "summary": "Instagram is where the channel is growing: the newer 'X doesn't do Y, it only does Z' videos regularly reach 150 to 1,200 viewers, and a few get real shares (UV sensor 33, soil sensor 24). YouTube gave the older videos 200 to 680 views each, mainly the PIR, gyro and clap-switch ones, but the newer videos get almost none there (under 100). Most videos get very little engagement, and the ones that got shares or saves have a surprising 'myth-busting' hook about a common thing.",
+  "winningPattern": "A familiar sensor or everyday device, a myth-busting hook in the form 'X doesn't do [obvious thing], it only does [real thing]' (Hindi/Hinglish, under 10 words, one emoji), posted on Instagram Reels. Best performers: Breathalyzer, Joystick, Compass (about 900 to 1,200 views each), and the UV sensor 'sunburn in clouds' video, which got 33 shares because it answers a question people actually wonder about. On YouTube, the earlier winners were short curiosity hooks about popular sensors (PIR, Gyro, Clap Switch) at 400 to 680 views.",
   "doMore": [
-    "Keep the 'X doesn't do A, only does B' title format, using devices people use daily (sunburn, breathalyzer, joystick style).",
-    "Make shareable myth-busting videos: the top shares came from 'you were told wrong' topics, so end with a line people will send to a friend.",
-    "Post on Instagram first and track shares and saves, since that is where the newest videos are growing.",
-    "Revisit YouTube winners (PIR, clap switch, gyro robot) with new angles, like 'why it fails' or 'how to fool it', and test them on Instagram too.",
-    "Make videos about one clear sensor and one surprising fact, and put the surprise in the first 2 seconds."
+    "Keep the 'X doesn't do Y, only Z' title and opening line, and put the surprising claim in the first 2 seconds",
+    "Pick topics tied to a real-life puzzle (sunburn in clouds, water meter, phone behavior) since these got shares, not just views",
+    "End with a share trigger such as 'send this to a friend who thinks X' to lift shares and saves",
+    "Repeat proven subjects (PIR, gyro, clap switch, UV, compass) with a new angle, as they did best on both platforms",
+    "Post the same myth-busting videos on YouTube Shorts too, with a YouTube-friendly title, and test the 'Kaise kaam karta hai?' style there, since that is what worked on YouTube"
   ],
   "stopDoing": [
-    "Stop making near-duplicate videos on the same sensor (UV, clap switch, PIR, IR, DHT11 each have 2 to 4 versions that split the audience).",
-    "Stop plain 'How does X work? 🤔' titles with no surprise, since they got under 35 views each.",
-    "Stop expecting YouTube and Instagram to behave the same: the newer batch is posted on both but YouTube is nearly dead for them, so check what is different about the YouTube upload."
+    "Generic 'Kaise Kaam Karta Hai? 🤔' titles on niche parts (smoke alarm, TV remote, ultrasonic), which got under 35 views",
+    "Making several near-duplicate videos on the same sensor (clap switch, IR sensor, DHT11) without a clearly different hook",
+    "Posting English or low-curiosity technical topics like a pure Arduino Uno overview"
   ],
   "nextTopics": [
     "Fingerprint scanner",
-    "Smart bulb / LDR light sensor",
-    "Accelerometer step counter",
-    "Relay module click sound",
-    "Rain sensor"
+    "Smartwatch heart rate",
+    "Wireless charging",
+    "Magnetic door sensor",
+    "Phone proximity sensor"
   ],
   "bestTimes": {
     "times": [
       "17:00",
       "22:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (54 posts)"
+    "reason": "from our own posts: these hours averaged the most views (55 posts)"
   }
 }

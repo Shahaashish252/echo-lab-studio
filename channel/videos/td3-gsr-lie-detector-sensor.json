@@ -1,0 +1,45 @@
+{
+  "file": "out/auto/gsr-lie-detector-sensor.mp4",
+  "title": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts",
+  "description": "Jhooth bolne par haath kyun paseej jaate hain? Lie detector asal mein jhooth nahi, sirf pasine se aayi arousal pakadta hai.\nGSR sensor kaise kaam karta hai, Echo Lab 3D mein dekho.\n🖐️ Pasina badhe to skin resistance girta hai\n🔌 Do ungliyon par electrode, sirf 12.5 µA current\n📈 Analog voltage 0–1023 par padha jaata hai\n⚠️ Garmi aur nami reading bigaad deti hain\nSubscribe karo Echo Lab 3D aur har sensor ko kholke dekho!\n#shorts #GSR #Arduino #LieDetector #Sensors #ElectronicsHindi #EchoLab3D #Makers\n\nSources:\nhttps://en.wikipedia.org/wiki/Electrodermal_activity\nhttps://en.wikipedia.org/wiki/Polygraph\nhttps://wiki.seeedstudio.com/Grove-GSR_Sensor/\nhttps://forum.seeedstudio.com/t/grove-gsr-sensor-exact-skin-resistance-calculation/274126",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Electrodermal_activity",
+    "https://en.wikipedia.org/wiki/Polygraph",
+    "https://wiki.seeedstudio.com/Grove-GSR_Sensor/",
+    "https://forum.seeedstudio.com/t/grove-gsr-sensor-exact-skin-resistance-calculation/274126",
+    "https://www.rfwireless-world.com/terminology/understanding-gsr-sensors",
+    "https://www.siliconchip.com.au/Issue/PE/2020/March/Galvanic+Skin+Response"
+  ],
+  "tags": [
+    "GSR sensor",
+    "lie detector kaise kaam karta hai",
+    "galvanic skin response",
+    "Grove GSR sensor",
+    "polygraph explained hindi",
+    "GSR sensor Arduino",
+    "electrodermal activity",
+    "skin resistance sensor",
+    "lie detector sensor",
+    "haath paseena stress",
+    "Arduino sensors hindi",
+    "electronics for students",
+    "Echo Lab 3D",
+    "sensor kaise kaam karta hai",
+    "stress sensor project"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Jhooth bolne par haath kyun paseej jaate?",
+  "format": "teardown3",
+  "captions": "out/auto/gsr-lie-detector-sensor.srt",
+  "social": {
+    "instagram": "Lie detector jhooth nahi pakadta 🤔\nWo sirf pasine se aayi arousal pakadta hai.\nPasina badhe, skin resistance girta hai.\nGSR sensor yehi change voltage mein badal deta hai.\nSave karo aur us dost ko bhejo jo lie detector par bharosa karta hai.\nAapko kaun sa sensor next chahiye? Comment mein batao.\n#GSR #LieDetector #Arduino #Sensors #EchoLab3D",
+    "tiktok": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #GSR #LieDetector #Arduino #Sensors #EchoLab3D"
+  }
+}

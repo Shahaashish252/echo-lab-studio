@@ -1,9 +1,18 @@
 {
-  "updated": "13 Dec 2026, 06:54",
+  "updated": "13 Dec 2026, 22:51",
   "youtube": {
     "subs": 9,
-    "views": 4841,
+    "views": 4933,
     "videos": [
+      {
+        "title": "Gyro angle nahi naapta, sirf speed pakadta hai 🔄 #shorts",
+        "id": "14AiwryGO8k",
+        "status": "public",
+        "published": "2026-12-13",
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Breathalyzer sharab nahi, sirf gas pakadta hai! 🍺 #shorts",
         "id": "7fSkamIkeME",
@@ -18,17 +27,8 @@
         "id": "72cc3nboM5U",
         "status": "public",
         "published": "2026-12-12",
-        "views": 79,
+        "views": 88,
         "likes": 1,
-        "comments": 0
-      },
-      {
-        "title": "Gyro angle nahi naapta, sirf speed pakadta hai 🔄 #shorts",
-        "id": "14AiwryGO8k",
-        "status": "private",
-        "published": "2026-12-11",
-        "views": 0,
-        "likes": 0,
         "comments": 0
       },
       {
@@ -940,16 +940,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 33,
+    "followers": 32,
     "posts": [
+      {
+        "title": "Gyro angle nahi naapta 🔄",
+        "url": "https://www.instagram.com/reel/Dg5B_Y5KNXj/",
+        "published": "2026-12-13",
+        "likes": 2,
+        "comments": 0,
+        "reach": 141,
+        "views": 166,
+        "saved": 2,
+        "shares": 0
+      },
       {
         "title": "Same 30 degree, par kabhi chipchipa kyun lagta hai? 🥵",
         "url": "https://www.instagram.com/reel/Dg1_FdZhP4D/",
         "published": "2026-12-12",
         "likes": 1,
         "comments": 0,
-        "reach": 125,
-        "views": 140,
+        "reach": 131,
+        "views": 146,
         "saved": 0,
         "shares": 0
       },
@@ -959,7 +970,7 @@
         "published": "2026-12-11",
         "likes": 3,
         "comments": 0,
-        "reach": 277,
+        "reach": 278,
         "views": 300,
         "saved": 2,
         "shares": 0
@@ -1204,17 +1215,6 @@
         "reach": 325,
         "views": 367,
         "saved": 0,
-        "shares": 0
-      },
-      {
-        "title": "Ye module awaaz nahi, sirf shor pehchanta hai 🎤",
-        "url": "https://www.instagram.com/reel/Dfy7i_YlK93/",
-        "published": "2026-11-16",
-        "likes": 3,
-        "comments": 0,
-        "reach": 150,
-        "views": 176,
-        "saved": 1,
         "shares": 0
       }
     ]
