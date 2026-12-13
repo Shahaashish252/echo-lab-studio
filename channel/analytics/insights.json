@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-12T23:05",
+  "updated": "2026-12-13T06:54",
   "videos": 55,
-  "summary": "Instagram is where the newest videos get real reach: most of the 'X nahi, sirf Y' videos get 150 to 1,200 views there, but almost nothing on YouTube. YouTube's best results (about 400 to 700 views) came from the older October videos on PIR, Gyro, Clap Switch and Line Follower, which were never posted to Instagram. Shares and saves are rare, and the few that exist came from very relatable topics like UV and sunburn, and soil moisture.",
-  "winningPattern": "Everyday, relatable sensor myths (UV/sunburn, breathalyzer, joystick, compass) with a 'X doesn't do the obvious thing, it only does Y' title in Hindi-English, using one emoji and #shorts, posted on Instagram. On YouTube, short curiosity or surprise hooks about familiar devices (motion sensor, clap switch, robot without gyro) do best. Best Instagram performers: Joystick (1,208 views), Breathalyzer (1,172), Compass (931), UV sensor (698, with 33 shares).",
+  "summary": "Instagram is where the newest videos are getting real attention: most get 150 to 1,200 views, and a few get shares and saves. YouTube gave the early October-November videos 400 to 700 views each (PIR, gyro, clap switch), but the newer ones get almost nothing there. The best-performing videos on Instagram use a 'X doesn't do the obvious thing, it only does Y' title and a visual everyone knows, like a joystick, breathalyzer or UV sensor.",
+  "winningPattern": "Short 'myth-flip' title: '[Familiar device] doesn't do [obvious thing], only does [surprising simple thing]' in Hinglish with one emoji. Subject is a relatable everyday gadget or a cheap Arduino sensor (joystick, breathalyzer, UV, compass). On Instagram, the strongest are curiosity or misconception hooks that people share (UV in clouds got 33 shares, soil sensor 24). On YouTube, the older winners were short question or surprise titles on popular topics (PIR motion, clap switch, robot balance) with a clear 'it can't see/hear what you think' angle.",
   "doMore": [
-    "Post every video on both platforms; YouTube-strong titles (PIR, Clap Switch, Gyro) were never cross-posted to Instagram, and Instagram-strong ones barely reach YouTube",
-    "Pick topics people have personally experienced (sunburn on cloudy days, alcohol tests, phone sensors, plants) so people share them",
-    "Keep the 'X nahi, sirf Y' myth-busting title, and make the first on-screen line a surprising claim",
-    "Remake the proven topics with new angles: PIR fooled by a blanket, clap switch triggered by a whistle, UV in clouds",
-    "End with a prompt to share or save, such as 'Send this to a friend who thinks...' or 'Save for your next project'"
+    "Keep the 'X doesn't do A, only does B' title format, using devices people use daily (sunburn, breathalyzer, joystick style).",
+    "Make shareable myth-busting videos: the top shares came from 'you were told wrong' topics, so end with a line people will send to a friend.",
+    "Post on Instagram first and track shares and saves, since that is where the newest videos are growing.",
+    "Revisit YouTube winners (PIR, clap switch, gyro robot) with new angles, like 'why it fails' or 'how to fool it', and test them on Instagram too.",
+    "Make videos about one clear sensor and one surprising fact, and put the surprise in the first 2 seconds."
   ],
   "stopDoing": [
-    "Stop making obscure, niche-module videos (geophone, encoder, KY-038, FC-51, TDS meter) that get under 50 YouTube views and few saves or shares",
-    "Stop posting generic 'Kaise kaam karta hai? 🤔' titles for the same sensors (IR, automatic tap, smoke alarm), which stay under 35 views",
-    "Stop publishing near-duplicate topics in a row (UV sensor, clap switch, DHT11 and sound sensor each appear 2 to 3 times), since they split the audience"
+    "Stop making near-duplicate videos on the same sensor (UV, clap switch, PIR, IR, DHT11 each have 2 to 4 versions that split the audience).",
+    "Stop plain 'How does X work? 🤔' titles with no surprise, since they got under 35 views each.",
+    "Stop expecting YouTube and Instagram to behave the same: the newer batch is posted on both but YouTube is nearly dead for them, so check what is different about the YouTube upload."
   ],
   "nextTopics": [
-    "Phone fingerprint scanner",
-    "Car reversing parking sensor beep",
-    "Smartwatch heart rate green light",
-    "Fitness band step counter",
-    "Remote control AC temperature"
+    "Fingerprint scanner",
+    "Smart bulb / LDR light sensor",
+    "Accelerometer step counter",
+    "Relay module click sound",
+    "Rain sensor"
   ],
   "bestTimes": {
     "times": [

@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Fingerprint scanner",
+      "hook": "Fingerprint sensor tumhari ungli ki photo nahi leta!"
+    },
+    {
+      "topic": "Smart bulb / LDR light sensor",
+      "hook": "Light sensor andhera nahi dekhta, sirf resistance badalta hai"
+    },
+    {
+      "topic": "Accelerometer step counter",
+      "hook": "Pedometer kadam nahi ginta, sirf jhatke ginta hai"
+    },
+    {
+      "topic": "Relay module click sound",
+      "hook": "Relay bijli nahi rokta, sirf ek chhota switch dabata hai"
+    },
+    {
       "topic": "Fitness band step counter",
       "hook": "Step counter kadam nahi ginta, sirf hilna pakadta hai",
       "module": "adxl345"
