@@ -40,5 +40,6 @@
   "social": {
     "instagram": "Gyro angle nahi naapta 🔄\nWo sirf ghoomne ki speed (°/s) batata hai.\nAngle tab banta hai jab code us speed ko jodta hai, isliye drift aata hai.\nSave karo, aur us dost ko bhejo jo gyro ko angle sensor samajhta hai.\nComment mein batao: tumhara gyro angle kitna drift hua?\n#MPU6050 #gyroscope #arduino #electronics #echolab3d",
     "tiktok": "Gyro angle nahi, sirf speed naapta hai 🔄 Kholke dekho! #MPU6050 #gyroscope #arduino #electronics #echolab3d"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/gyro-speed-not-angle.cover.jpg"
 }

@@ -1104,10 +1104,17 @@
     "id": "14AiwryGO8k",
     "meta": "channel/videos/td3-gyro-speed-not-angle.json",
     "date": "2026-12-12",
-    "status": "approved",
+    "status": "published",
     "topic": "Gyro in phones and robots",
     "job": "20261212-002854",
-    "postAt": "2026-12-13T17:00"
+    "postAt": "2026-12-13T17:00",
+    "published": {
+      "youtube": "2026-12-13",
+      "instagram": "https://www.instagram.com/reel/Dg5B_Y5KNXj/",
+      "instagram_story": "18130853242810092",
+      "facebook": "https://www.facebook.com/reel/1875357813507062/"
+    },
+    "postedAt": "2026-12-13T19:25"
   },
   {
     "id": "7fSkamIkeME",
