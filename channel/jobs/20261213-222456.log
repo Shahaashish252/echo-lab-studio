@@ -14,3 +14,38 @@
   Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+Downloading soundfile (1.3MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded piper-tts
+ Downloaded onnxruntime
+Installed 12 packages in 12ms
+[0;93m2026-12-13 22:29:10.739752029 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.44s  झूठ बोलने पर हाथ क्यों पसीज जाते हैं?
+  a2    2.79s  पाँच वोल्ट पर चलने वाला जी एस आर मॉड्यूल
+  a3    3.20s  दो उँगलियों के इलेक्ट्रोड त्वचा में छोटा करंट भेजते हैं
+  a4    4.04s  करंट बारह पॉइंट पाँच माइक्रो एम्पियर, महसूस नहीं होता
+  a5    2.69s  पोट कैलिब्रेशन के लिए सेंसर को ट्रिम करता है
+  a6    3.04s  पीछे की चिप रेज़िस्टेंस को एनालॉग वोल्टेज बनाती है
+  b1    3.35s  पसीना बढ़ता है, तो त्वचा का रेज़िस्टेंस गिरता है
+  b2    2.61s  मॉड्यूल इसे एनालॉग वोल्टेज में बदलता है
+  b3    2.65s  ए डी सी पढ़ता है शून्य से एक हज़ार तेईस
+  b4    2.89s  तनाव से पसीना, पसीने से रेज़िस्टेंस कम
+  b5    3.45s  बेसलाइन से पाँच प्रतिशत ज़्यादा बदलाव यानी मूड बदला
+  b6    2.79s  उछाल एक से तीन सेकंड देर से दिखता है
+  c1    2.94s  आम वैल्यू पाँच माइक्रो सीमेंस से कम रहती हैं
+  c2    4.17s  पॉलीग्राफ़, नींद की निगरानी और स्ट्रेस एक्सपेरिमेंट में इस्तेमाल
+  c3    4.61s  गर्मी और नमी रीडिंग बिगाड़ती हैं, झूठ का रिएक्शन अलग नहीं
+  c4    3.68s  दो उँगलियों पर लगाओ, पहले शांत बेसलाइन रिकॉर्ड करो
+  c5    3.08s  सेव करो, कमेंट में बताओ, कौन सा सेंसर अगला?
+  voice (Piper pratham, local) 54.4s at length 1.05
+
+== 3D model + drawings (render tools)
