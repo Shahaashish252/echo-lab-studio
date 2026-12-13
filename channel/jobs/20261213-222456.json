@@ -1,0 +1,16 @@
+{
+  "id": "20261213-222456",
+  "topic": "Lie detector sweat sensor: how skin changes under stress",
+  "hook": "Jhooth bolne par haath kyun paseej jaate hain? 🤔",
+  "lang": "hi",
+  "started": "2026-12-13T22:24:56",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Lie detector sweat sensor: how skin changes under stress (open with this hook: \"Jhooth bolne par haath kyun paseej jaate hain? 🤔\")\" (gsr, Claude)",
+      "at": "2026-12-13T22:24:56"
+    }
+  ],
+  "format": "teardown3",
+  "module": "gsr"
+}
