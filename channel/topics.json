@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Fingerprint scanner",
+      "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
+    },
+    {
+      "topic": "Smartwatch heart rate",
+      "hook": "Smartwatch dil nahi sunta, sirf hari roshni dekhta hai"
+    },
+    {
+      "topic": "Remote control car / IR remote",
+      "hook": "TV remote ki roshni dikhti nahi, phone camera pakad leta hai"
+    },
+    {
+      "topic": "Alcohol/MQ-3 gas sensor",
+      "hook": "Sensor gas nahi sunghta, sirf resistance badalta hai"
+    },
+    {
+      "topic": "Wireless charging",
+      "hook": "Wireless charger mein koi wireless nahi, sirf magnet ka jaadu"
+    },
+    {
       "topic": "Fitness band step counter",
       "hook": "Step counter kadam nahi ginta, sirf hilna pakadta hai",
       "module": "adxl345"

@@ -1,9 +1,18 @@
 {
-  "updated": "13 Dec 2026, 22:51",
+  "updated": "14 Dec 2026, 06:43",
   "youtube": {
     "subs": 9,
     "views": 4933,
     "videos": [
+      {
+        "title": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts",
+        "id": "Bmk4vHBhVJs",
+        "status": "private",
+        "published": "2026-12-13",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Gyro angle nahi naapta, sirf speed pakadta hai 🔄 #shorts",
         "id": "14AiwryGO8k",
@@ -27,8 +36,8 @@
         "id": "72cc3nboM5U",
         "status": "public",
         "published": "2026-12-12",
-        "views": 88,
-        "likes": 1,
+        "views": 91,
+        "likes": 2,
         "comments": 0
       },
       {
@@ -36,7 +45,7 @@
         "id": "QW-beD-mgIc",
         "status": "public",
         "published": "2026-12-11",
-        "views": 37,
+        "views": 38,
         "likes": 0,
         "comments": 0
       },
@@ -99,7 +108,7 @@
         "id": "WKbcapHhB7Y",
         "status": "public",
         "published": "2026-12-04",
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "comments": 0
       },
@@ -446,13 +455,13 @@
         "comments": 2
       },
       {
-        "title": "Thermometer Gun Aapki Roshni Padhti Hai 👀 #shorts",
-        "id": "mgYNJJc0QeA",
-        "status": "private",
-        "published": "2026-11-01",
-        "views": 0,
-        "likes": 0,
-        "comments": 0
+        "title": "Yeh Chhota Mic Speaker Ka Ulta Kaam Karta Hai 🎤 #shorts",
+        "id": "mKcPrgXveU4",
+        "status": "public",
+        "published": "2026-11-02",
+        "views": 57,
+        "likes": 2,
+        "comments": 2
       },
       {
         "title": "Kaan Lagate Hi Screen Band: Raaz IR Light Ka #shorts",
@@ -675,7 +684,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 590,
+        "views": 592,
         "likes": 9,
         "comments": 2
       },
@@ -780,12 +789,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-15",
-        "views": 48,
-        "minutes": 5,
-        "subs": 0
-      },
       {
         "day": "2026-11-16",
         "views": 20,
@@ -935,22 +938,28 @@
         "views": 15,
         "minutes": 2,
         "subs": 0
+      },
+      {
+        "day": "2026-12-11",
+        "views": 40,
+        "minutes": 4,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 32,
+    "followers": 33,
     "posts": [
       {
         "title": "Gyro angle nahi naapta 🔄",
         "url": "https://www.instagram.com/reel/Dg5B_Y5KNXj/",
         "published": "2026-12-13",
-        "likes": 2,
+        "likes": 5,
         "comments": 0,
-        "reach": 141,
-        "views": 166,
-        "saved": 2,
+        "reach": 317,
+        "views": 345,
+        "saved": 3,
         "shares": 0
       },
       {
