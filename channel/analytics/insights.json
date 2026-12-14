@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-14T06:43",
+  "updated": "2026-12-14T23:46",
   "videos": 56,
-  "summary": "Instagram is where the newest videos get real attention: the best ones reach 1,000+ people and earn shares and saves, while the same style on YouTube gets almost nothing. YouTube's best results (500-700 views) came from older Oct-Nov videos on relatable gadgets like clap switch, PIR motion sensor and a balancing robot. Weak spots: generic 'Kaise kaam karta hai?' titles, repeat topics (clap switch, IR, DHT11, UV) and videos that sit unseen on one platform.",
-  "winningPattern": "Short myth-busting 'X doesn't do Y, it only does Z' titles about a familiar device or sensor (UV sensor, breathalyzer, joystick, soil sensor, compass), in Hinglish with one emoji, posted on Instagram. The hook flips what people assume, and the surprising or relatable ones (sunburn in clouds, alcohol, joystick with just 2 resistors) earn the most views, shares and saves. On YouTube, curiosity-gap titles with a personality angle ('Motion Sensor Aapko Dekhta Nahi', 'Gyro ke bina robot gir jaata') did best.",
+  "summary": "Instagram is where the newer videos get reach: the best ones reach 1,000+ people, and the soil sensor video got 24 shares from only 150 views. YouTube Shorts mostly stay under 100 views, with a few early October-November videos reaching 400-700 (PIR, Gyro robot, Clap switch). Most videos get almost no likes, saves or shares, so people watch but don't react.",
+  "winningPattern": "A single sensor or module that people think does one thing but actually does another, in the title format '[Sensor] X nahi, sirf Y karta hai' (for example, Breathalyzer, Gyro, Joystick, UV sensor). Short Hindi title with one emoji, posted on Instagram Reels. On YouTube, the older hits used curiosity or surprise titles such as 'Motion Sensor Aapko Dekhta Nahi!', 'Gyro Ke Bina Ye Robot Turant Gir Jaata' and the Clap Switch/seeti angle, which tie a sensor to a familiar everyday situation.",
   "doMore": [
-    "Keep the 'sensor doesn't do X, only does Y' myth-bust hook, but pick everyday things people already use or fear (sunburn, alcohol, phone, geyser)",
-    "Open with a surprising claim in the first second and show the 'real' answer as a simple 3D animation",
-    "Add a share trigger: end with 'send this to a friend who thinks X' since shares are the strongest signal (UV sunburn got 33)",
-    "Cross-post winners to both platforms: put the top Instagram videos (UV, breathalyzer, joystick, compass) on YouTube, and the top YouTube ones (PIR, gyro robot, clap switch) on Instagram",
-    "Make a saveable ending, like a one-line pin or formula recap, for students and makers"
+    "Keep the 'X nahi, sirf Y' myth-busting title, since it drives the top Instagram views and shares",
+    "Post every video on both Instagram and YouTube, as the newest videos have not been posted on YouTube with the same title style and the old ones never reached Instagram",
+    "Pair each sensor with an everyday scene (clap, whistle, robot falling, sunburn under clouds) because those drew the most YouTube views",
+    "Add a clear share or save prompt at the end, such as 'send this to a friend who builds Arduino projects', since shares and saves are the weakest numbers",
+    "Remake the YouTube hits (PIR, Gyro robot, Clap switch) in the myth-busting style and repost them to Instagram"
   ],
   "stopDoing": [
-    "Generic 'Kaise Kaam Karta Hai? 🤔' titles, which almost always got under 30 views",
-    "Reposting the same topic in several variations (clap switch, UV, IR, DHT11, gyro) instead of a fresh subject each time",
-    "Publishing English or one-platform-only videos; keep Hindi and always post on both"
+    "Generic 'Kaise kaam karta hai? 🤔' question titles, which got 4-35 views each",
+    "Near-duplicate videos on the same sensor (several Clap switch, PIR, IR sensor and DHT11 videos) that split attention",
+    "English-language videos, as the only one got fewer views than the Hindi hits"
   ],
   "nextTopics": [
-    "Fingerprint scanner",
+    "Ultrasonic sensor",
+    "Smoke detector",
     "Smartwatch heart rate",
-    "Remote control car / IR remote",
-    "Alcohol/MQ-3 gas sensor",
-    "Wireless charging"
+    "Automatic tap",
+    "Touchscreen"
   ],
   "bestTimes": {
     "times": [
-      "17:00",
-      "22:00"
+      "19:00",
+      "12:00"
     ],
     "reason": "from our own posts: these hours averaged the most views (55 posts)"
   }

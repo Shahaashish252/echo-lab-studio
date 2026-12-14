@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Ultrasonic sensor",
+      "hook": "Ultrasonic sensor dekhta nahi, sirf echo ka time naapta hai"
+    },
+    {
+      "topic": "Smoke detector",
+      "hook": "Smoke detector dhuan nahi sunghta, sirf roshni ka rasta dekhta hai"
+    },
+    {
+      "topic": "Automatic tap",
+      "hook": "Auto tap haath nahi pehchanta, sirf roshni ki wapsi dekhta hai"
+    },
+    {
+      "topic": "Touchscreen",
+      "hook": "Touchscreen ungli nahi mehsoos karta, sirf charge badalta hai"
+    },
+    {
       "topic": "Fingerprint scanner",
       "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
     },
