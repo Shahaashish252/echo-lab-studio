@@ -1,9 +1,18 @@
 {
-  "updated": "15 Dec 2026, 12:24",
+  "updated": "16 Dec 2026, 04:11",
   "youtube": {
     "subs": 9,
-    "views": 4954,
+    "views": 4956,
     "videos": [
+      {
+        "title": "Breathalyzer sharab nahi, sirf gas pakadta hai! 🍺 #shorts",
+        "id": "7fSkamIkeME",
+        "status": "public",
+        "published": "2026-12-15",
+        "views": 4,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts",
         "id": "Bmk4vHBhVJs",
@@ -18,16 +27,7 @@
         "id": "14AiwryGO8k",
         "status": "public",
         "published": "2026-12-13",
-        "views": 1,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Breathalyzer sharab nahi, sirf gas pakadta hai! 🍺 #shorts",
-        "id": "7fSkamIkeME",
-        "status": "private",
-        "published": "2026-12-12",
-        "views": 0,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
@@ -55,7 +55,7 @@
         "status": "public",
         "published": "2026-12-10",
         "views": 5,
-        "likes": 1,
+        "likes": 0,
         "comments": 0
       },
       {
@@ -72,7 +72,7 @@
         "id": "xPw1xQvxn2k",
         "status": "public",
         "published": "2026-12-08",
-        "views": 30,
+        "views": 31,
         "likes": 0,
         "comments": 0
       },
@@ -790,12 +790,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-17",
-        "views": 28,
-        "minutes": 2,
-        "subs": 0
-      },
-      {
         "day": "2026-11-18",
         "views": 25,
         "minutes": 5,
@@ -944,21 +938,38 @@
         "views": 94,
         "minutes": 10,
         "subs": 0
+      },
+      {
+        "day": "2026-12-13",
+        "views": 15,
+        "minutes": 1,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 33,
+    "followers": 32,
     "posts": [
+      {
+        "title": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata! 🍺",
+        "url": "https://www.instagram.com/reel/Dg-Yr6ZxTHc/",
+        "published": "2026-12-15",
+        "likes": 0,
+        "comments": 0,
+        "reach": 120,
+        "views": 132,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "Gyro angle nahi naapta 🔄",
         "url": "https://www.instagram.com/reel/Dg5B_Y5KNXj/",
         "published": "2026-12-13",
         "likes": 23,
         "comments": 0,
-        "reach": 1056,
-        "views": 1187,
+        "reach": 1058,
+        "views": 1194,
         "saved": 5,
         "shares": 2
       },
@@ -1214,17 +1225,6 @@
         "views": 150,
         "saved": 0,
         "shares": 24
-      },
-      {
-        "title": "Chimney dhuan dekhti nahi, bas garam resistor hai 🔥",
-        "url": "https://www.instagram.com/reel/Df1sl2eFGsO/",
-        "published": "2026-11-17",
-        "likes": 9,
-        "comments": 0,
-        "reach": 325,
-        "views": 367,
-        "saved": 0,
-        "shares": 0
       }
     ]
   }

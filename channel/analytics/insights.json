@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-15T12:24",
-  "videos": 56,
-  "summary": "Instagram is where the newer videos get reach: most get 150 to 1,200 views, and the best ones also get likes, shares and saves. YouTube Shorts mostly stay in the tens of views, except the October and early November videos, which reached 400 to 700 views (PIR, Gyro robot, Clap Switch). Many titles are similar, and videos that explain a sensor with a surprising 'it doesn't do X, it only does Y' angle plus a clear everyday example work best, while generic 'Kaise kaam karta hai?' questions barely get seen.",
-  "winningPattern": "Single sensor or module explained through a myth-busting contrast ('X nahi, sirf Y'), with a short Hindi title that names the sensor and states the surprising truth, plus an emoji. The top Instagram videos (Gyro, Joystick, Breathalyzer, Compass, UV sensor) all use this format and relate to things people know (sunburn, alcohol test, joystick). The UV sensor video drove the most shares (33), and the soil sensor video got 24 shares on only 150 views, so surprising practical facts get shared. On YouTube, the best performers were curiosity or consequence hooks tied to a familiar object or scenario ('Motion Sensor Aapko Dekhta Nahi', 'Gyro Ke Bina Ye Robot Turant Gir Jaata', 'Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun?').",
+  "updated": "2026-12-16T03:58",
+  "videos": 57,
+  "summary": "Instagram is where the newer videos get reach: most pull 150-1,200 views, and a few get real shares or saves. YouTube gave the best raw views early (around 400-700) on the Oct 17-Nov 5 videos, but newer YouTube uploads get almost nothing (0-93). The strongest videos pair a surprising 'X doesn't do Y, it only does Z' idea with a familiar sensor, but many are near-duplicates (UV, breathalyzer, clap switch, IR) and split the audience.",
+  "winningPattern": "Short Hindi 'myth-flip' titles in the form '[Device] [common belief] nahi, sirf [real mechanism]' about a familiar sensor, posted on Instagram. Best IG results: Joystick (1,208 views), Gyro (1,194), Breathalyzer (1,172), plus UV sensor with 33 shares and Soil sensor with 24 shares on low views. On YouTube, curiosity-question titles about a relatable object or danger (PIR motion, robot falling without gyro, clap switch, whistle triggering it) got 500-680 views.",
   "doMore": [
-    "Keep the 'X nahi, sirf Y' myth-busting hook, but tie it to something viewers feel in daily life, like sunburn under clouds or a breath test.",
-    "Post on both Instagram and YouTube every time; recent videos skipped YouTube-style hooks and YouTube views collapsed.",
-    "Make YouTube titles consequence or curiosity based (like the Gyro robot falling and the Clap Switch whistle), since those got 500+ views while the recent 'X nahi, sirf Y' titles got under 50.",
-    "Revisit the winners with a follow-up: the UV and cloud sunburn topic, the Gyro, Clap Switch and PIR videos each have angles not yet covered.",
-    "End with a share-worthy fact or question, because shares (UV 33, soil 24) are the strongest signal of a video that spreads."
+    "Keep the myth-flip title formula and post it to Instagram first, since it is the platform that gives reach now",
+    "Open with a relatable everyday object or surprising claim (sunburn on cloudy days, robot falling over) instead of a bare sensor name",
+    "End with a clear share or save prompt, because the UV and soil videos got shares far above their views",
+    "Reuse the YouTube winners (PIR, gyro-less robot, clap switch) as new angles, such as a PIR trick or a clap switch failing in noise",
+    "Cross-post each video to both platforms; most older videos were YouTube-only and most newer ones IG-only"
   ],
   "stopDoing": [
-    "Stop publishing near-duplicate topics (4 Clap Switch, 3 IR, 2 UV, 2 DHT11 videos) that compete with each other.",
-    "Stop generic 'Kaise Kaam Karta Hai? 🤔' titles with no surprising claim; they got under 30 views.",
-    "Stop leaving Instagram out of the posting plan, as the early YouTube-only videos got no Instagram reach at all."
+    "Making several near-identical videos on one sensor (breathalyzer, UV, clap switch, IR) within weeks",
+    "Generic 'Kaise kaam karta hai? 🤔' titles with no twist, which got under 40 views",
+    "Publishing English or YouTube-only videos with no cross-posting"
   ],
   "nextTopics": [
-    "Fingerprint scanner doesn't see your finger",
-    "Hall sensor and magnets in phone flip cover",
-    "Alcohol vs gas sensor MQ-3 smell myth",
-    "Accelerometer in phone step counter",
-    "LDR in street lights and darkness"
+    "Fingerprint sensor doesn't see your finger",
+    "Smartwatch heart rate with green light",
+    "Radar sensor in automatic doors",
+    "Hall sensor in a phone flip cover",
+    "Rain sensor on a car windshield"
   ],
   "bestTimes": {
     "times": [
       "19:00",
       "12:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (55 posts)"
+    "reason": "from our own posts: these hours averaged the most views (56 posts)"
   }
 }

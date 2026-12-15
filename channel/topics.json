@@ -1,60 +1,14 @@
 {
   "queue": [
     {
-      "topic": "Fingerprint scanner doesn't see your finger",
-      "hook": "Fingerprint scanner aapki ungli nahi dekhta, sirf ye pakadta hai"
+      "topic": "Hall sensor in a phone flip cover",
+      "hook": "Flip cover phone ko nahi chhoota, sirf magnet dikhata hai",
+      "module": "hall"
     },
     {
-      "topic": "Hall sensor and magnets in phone flip cover",
-      "hook": "Flip cover band hote hi screen off kyun? Jaadu nahi, magnet!"
-    },
-    {
-      "topic": "Alcohol vs gas sensor MQ-3 smell myth",
-      "hook": "Gas sensor sungta nahi, bas ek garam tar hai"
-    },
-    {
-      "topic": "Accelerometer in phone step counter",
-      "hook": "Step counter kadam nahi ginta, sirf jhatke ginta hai"
-    },
-    {
-      "topic": "LDR in street lights and darkness",
-      "hook": "LDR andhera nahi dekhta, sirf resistance badalta hai"
-    },
-    {
-      "topic": "Ultrasonic sensor",
-      "hook": "Ultrasonic sensor dekhta nahi, sirf echo ka time naapta hai"
-    },
-    {
-      "topic": "Smoke detector",
-      "hook": "Smoke detector dhuan nahi sunghta, sirf roshni ka rasta dekhta hai"
-    },
-    {
-      "topic": "Automatic tap",
-      "hook": "Auto tap haath nahi pehchanta, sirf roshni ki wapsi dekhta hai"
-    },
-    {
-      "topic": "Touchscreen",
-      "hook": "Touchscreen ungli nahi mehsoos karta, sirf charge badalta hai"
-    },
-    {
-      "topic": "Fingerprint scanner",
-      "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
-    },
-    {
-      "topic": "Smartwatch heart rate",
-      "hook": "Smartwatch dil nahi sunta, sirf hari roshni dekhta hai"
-    },
-    {
-      "topic": "Remote control car / IR remote",
-      "hook": "TV remote ki roshni dikhti nahi, phone camera pakad leta hai"
-    },
-    {
-      "topic": "Alcohol/MQ-3 gas sensor",
-      "hook": "Sensor gas nahi sunghta, sirf resistance badalta hai"
-    },
-    {
-      "topic": "Wireless charging",
-      "hook": "Wireless charger mein koi wireless nahi, sirf magnet ka jaadu"
+      "topic": "Rain sensor on a car windshield",
+      "hook": "Wiper baarish nahi dekhta, sirf roshni ka bounce naapta hai",
+      "module": ""
     },
     {
       "topic": "Fitness band step counter",
@@ -127,11 +81,6 @@
       "module": ""
     },
     {
-      "topic": "Hall effect sensor",
-      "hook": "How your laptop knows the lid is shut.",
-      "module": ""
-    },
-    {
       "topic": "GPS",
       "hook": "Your phone listens to 4 satellites at once.",
       "module": ""
@@ -139,11 +88,6 @@
     {
       "topic": "RFID and NFC",
       "hook": "How a card with no battery pays for your metro ride.",
-      "module": ""
-    },
-    {
-      "topic": "Rain sensor",
-      "hook": "How car wipers know it's raining.",
       "module": ""
     },
     {
