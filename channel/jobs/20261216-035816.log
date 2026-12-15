@@ -12,3 +12,38 @@
   Flip cover phone ko nahi chhoota, sirf magnet dikhata hai 🧲 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+Downloading piper-tts (33.2MiB)
+ Downloaded piper-tts
+Installed 12 packages in 15ms
+[0;93m2026-12-16 04:00:58.976586787 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.60s  फ्लिप कवर फोन को नहीं छूता, सिर्फ़ मैग्नेट दिखाता है
+  a2    2.99s  ए थ्री वन फोर फोर हॉल स्विच, तीन पिन
+  a3    3.06s  अंदर पतली सेमीकंडक्टर प्लेट में करंट बहता है
+  a4    2.83s  मैग्नेट का फ्लक्स चार्ज को साइड में धकेलता है
+  a5    3.05s  एम्पलीफायर और श्मिट ट्रिगर थ्रेशोल्ड से तौलते हैं
+  a6    3.27s  आउटपुट ओपन कलेक्टर है, इसलिए पुल अप चाहिए
+  b1    2.97s  मैग्नेट नहीं, तो पुल अप पिन हाई रखता है
+  b2    3.29s  मैग्नेट पास आया, तो ट्रांजिस्टर ऑन, पिन लो
+  b3    3.27s  मैग्नेट हटा, तो पिन फिर हाई। मेमोरी नहीं
+  b4    2.76s  चार्ज मुड़ते हैं, तो हॉल वोल्टेज बनता है
+  b5    2.48s  फील्ड थ्रेशोल्ड से ऊपर, तो आउटपुट लो
+  b6    3.18s  दस के पुल अप से, मैग्नेट पर रीडिंग एक-दो
+  c1    4.03s  सप्लाई साढ़े चार से अट्ठाईस वोल्ट, सिंक पच्चीस मिली एम्प
+  c2    3.76s  फोन कवर, फैन आरपीएम, और कार की स्पीड में
+  c3    3.80s  पुल अप बिना रीडिंग तैरती है; आवारा मैग्नेट भटकाते हैं
+  c4    3.35s  लोड पच्चीस मिली एम्प से कम, बड़े के लिए रिले
+  c5    3.06s  सेव करो, और कमेंट में बताओ: दोनों पोल चलते हैं?
+  voice (Piper pratham, local) 54.8s at length 1.05
+
+== 3D model + drawings (render tools)
