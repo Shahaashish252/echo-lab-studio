@@ -1120,10 +1120,17 @@
     "id": "7fSkamIkeME",
     "meta": "channel/videos/td3-mq-3-breathalyzer-myth.json",
     "date": "2026-12-12",
-    "status": "approved",
+    "status": "published",
     "topic": "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
     "job": "20261212-230526",
-    "postAt": "2026-12-15T19:00"
+    "postAt": "2026-12-15T19:00",
+    "published": {
+      "youtube": "2026-12-15",
+      "instagram": "https://www.instagram.com/reel/Dg-Yr6ZxTHc/",
+      "instagram_story": "18120564614043708",
+      "facebook": "https://www.facebook.com/reel/1525312072800748/"
+    },
+    "postedAt": "2026-12-15T21:20"
   },
   {
     "id": "Bmk4vHBhVJs",
