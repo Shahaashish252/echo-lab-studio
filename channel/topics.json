@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Fingerprint scanner doesn't see your finger",
+      "hook": "Fingerprint scanner aapki ungli nahi dekhta, sirf ye pakadta hai"
+    },
+    {
+      "topic": "Hall sensor and magnets in phone flip cover",
+      "hook": "Flip cover band hote hi screen off kyun? Jaadu nahi, magnet!"
+    },
+    {
+      "topic": "Alcohol vs gas sensor MQ-3 smell myth",
+      "hook": "Gas sensor sungta nahi, bas ek garam tar hai"
+    },
+    {
+      "topic": "Accelerometer in phone step counter",
+      "hook": "Step counter kadam nahi ginta, sirf jhatke ginta hai"
+    },
+    {
+      "topic": "LDR in street lights and darkness",
+      "hook": "LDR andhera nahi dekhta, sirf resistance badalta hai"
+    },
+    {
       "topic": "Ultrasonic sensor",
       "hook": "Ultrasonic sensor dekhta nahi, sirf echo ka time naapta hai"
     },

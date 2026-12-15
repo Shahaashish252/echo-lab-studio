@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-14T23:46",
+  "updated": "2026-12-15T12:24",
   "videos": 56,
-  "summary": "Instagram is where the newer videos get reach: the best ones reach 1,000+ people, and the soil sensor video got 24 shares from only 150 views. YouTube Shorts mostly stay under 100 views, with a few early October-November videos reaching 400-700 (PIR, Gyro robot, Clap switch). Most videos get almost no likes, saves or shares, so people watch but don't react.",
-  "winningPattern": "A single sensor or module that people think does one thing but actually does another, in the title format '[Sensor] X nahi, sirf Y karta hai' (for example, Breathalyzer, Gyro, Joystick, UV sensor). Short Hindi title with one emoji, posted on Instagram Reels. On YouTube, the older hits used curiosity or surprise titles such as 'Motion Sensor Aapko Dekhta Nahi!', 'Gyro Ke Bina Ye Robot Turant Gir Jaata' and the Clap Switch/seeti angle, which tie a sensor to a familiar everyday situation.",
+  "summary": "Instagram is where the newer videos get reach: most get 150 to 1,200 views, and the best ones also get likes, shares and saves. YouTube Shorts mostly stay in the tens of views, except the October and early November videos, which reached 400 to 700 views (PIR, Gyro robot, Clap Switch). Many titles are similar, and videos that explain a sensor with a surprising 'it doesn't do X, it only does Y' angle plus a clear everyday example work best, while generic 'Kaise kaam karta hai?' questions barely get seen.",
+  "winningPattern": "Single sensor or module explained through a myth-busting contrast ('X nahi, sirf Y'), with a short Hindi title that names the sensor and states the surprising truth, plus an emoji. The top Instagram videos (Gyro, Joystick, Breathalyzer, Compass, UV sensor) all use this format and relate to things people know (sunburn, alcohol test, joystick). The UV sensor video drove the most shares (33), and the soil sensor video got 24 shares on only 150 views, so surprising practical facts get shared. On YouTube, the best performers were curiosity or consequence hooks tied to a familiar object or scenario ('Motion Sensor Aapko Dekhta Nahi', 'Gyro Ke Bina Ye Robot Turant Gir Jaata', 'Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun?').",
   "doMore": [
-    "Keep the 'X nahi, sirf Y' myth-busting title, since it drives the top Instagram views and shares",
-    "Post every video on both Instagram and YouTube, as the newest videos have not been posted on YouTube with the same title style and the old ones never reached Instagram",
-    "Pair each sensor with an everyday scene (clap, whistle, robot falling, sunburn under clouds) because those drew the most YouTube views",
-    "Add a clear share or save prompt at the end, such as 'send this to a friend who builds Arduino projects', since shares and saves are the weakest numbers",
-    "Remake the YouTube hits (PIR, Gyro robot, Clap switch) in the myth-busting style and repost them to Instagram"
+    "Keep the 'X nahi, sirf Y' myth-busting hook, but tie it to something viewers feel in daily life, like sunburn under clouds or a breath test.",
+    "Post on both Instagram and YouTube every time; recent videos skipped YouTube-style hooks and YouTube views collapsed.",
+    "Make YouTube titles consequence or curiosity based (like the Gyro robot falling and the Clap Switch whistle), since those got 500+ views while the recent 'X nahi, sirf Y' titles got under 50.",
+    "Revisit the winners with a follow-up: the UV and cloud sunburn topic, the Gyro, Clap Switch and PIR videos each have angles not yet covered.",
+    "End with a share-worthy fact or question, because shares (UV 33, soil 24) are the strongest signal of a video that spreads."
   ],
   "stopDoing": [
-    "Generic 'Kaise kaam karta hai? 🤔' question titles, which got 4-35 views each",
-    "Near-duplicate videos on the same sensor (several Clap switch, PIR, IR sensor and DHT11 videos) that split attention",
-    "English-language videos, as the only one got fewer views than the Hindi hits"
+    "Stop publishing near-duplicate topics (4 Clap Switch, 3 IR, 2 UV, 2 DHT11 videos) that compete with each other.",
+    "Stop generic 'Kaise Kaam Karta Hai? 🤔' titles with no surprising claim; they got under 30 views.",
+    "Stop leaving Instagram out of the posting plan, as the early YouTube-only videos got no Instagram reach at all."
   ],
   "nextTopics": [
-    "Ultrasonic sensor",
-    "Smoke detector",
-    "Smartwatch heart rate",
-    "Automatic tap",
-    "Touchscreen"
+    "Fingerprint scanner doesn't see your finger",
+    "Hall sensor and magnets in phone flip cover",
+    "Alcohol vs gas sensor MQ-3 smell myth",
+    "Accelerometer in phone step counter",
+    "LDR in street lights and darkness"
   ],
   "bestTimes": {
     "times": [
