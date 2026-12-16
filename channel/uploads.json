@@ -1136,10 +1136,16 @@
     "id": "Bmk4vHBhVJs",
     "meta": "channel/videos/td3-gsr-lie-detector-sensor.json",
     "date": "2026-12-13",
-    "status": "approved",
+    "status": "published",
     "topic": "Lie detector sweat sensor: how skin changes under stress",
     "job": "20261213-222456",
-    "postAt": "2026-12-16T19:00"
+    "postAt": "2026-12-16T19:00",
+    "published": {
+      "youtube": "2026-12-16",
+      "instagram": "https://www.instagram.com/reel/DhBPGpYNSy9/",
+      "facebook": "https://www.facebook.com/reel/2476698596197873/"
+    },
+    "postedAt": "2026-12-16T23:53"
   },
   {
     "id": "3Jp56zLopvE",
