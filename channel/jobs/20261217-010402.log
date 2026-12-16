@@ -13,3 +13,60 @@
   Parking sensor dekhta nahi, sirf sunta hai! 🚗 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 15ms
+[0;93m2026-12-17 01:07:36.354427074 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.69s  गाड़ी को दीवार दिखती नहीं, फिर बीप कैसे?
+  a2    2.95s  यह सेंसर चालीस किलोहर्ट्ज़ की आवाज़ भेजता है।
+  a3    3.81s  यह ट्रांसमीटर है, आठ साइकिल का बर्स्ट भेजता है।
+  a4    3.98s  यह आवाज़ बीस किलोहर्ट्ज़ से ऊपर है, हमें सुनाई नहीं देती।
+  a5    3.35s  दूसरा हिस्सा रिसीवर है, जो लौटी गूंज सुनता है।
+  a6    3.71s  चिप सिग्नल देती है, बीप की रफ्तार कंट्रोलर तय करता है।
+  b1    2.87s  ट्रिग पिन को दस माइक्रोसेकंड के लिए हाई करो।
+  b2    2.82s  बर्स्ट निकलते ही इको पिन हाई हो जाता है।
+  b3    2.51s  गूंज लौटते ही इको लो हो जाता है।
+  b4    3.22s  पल्स की चौड़ाई आना-जाना का समय है, दूरी नहीं।
+  b5    4.13s  इको माइक्रोसेकंड को अट्ठावन से भाग दो, सेंटीमीटर मिलेगा।
+  b6    3.47s  अट्ठावन माइक्रोसेकंड की इको मतलब एक सेंटीमीटर।
+  c1    4.00s  रेंज दो से चार सौ सेंटीमीटर, सटीकता तीन मिलीमीटर।
+  c2    3.36s  पार्किंग सेंसर, रोबोट और ऑटोमैटिक दरवाज़े।
+  c3    3.85s  कपड़ा आवाज़ सोखता है, तिरछी सतह गूंज भगा देती है।
+  c4    2.87s  पाई पर इको पाँच वोल्ट है, डिवाइडर लगाओ।
+  c5    3.50s  सेव करो, कमेंट में बताओ, अगला सेंसर कौन सा?
+  voice (Piper pratham, local) 57.1s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-17 01:07:40.720611781 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    2.59s  गाड़ी को दीवार दिखती नहीं, फिर बीप कैसे?
+  a2    2.94s  यह सेंसर चालीस किलोहर्ट्ज़ की आवाज़ भेजता है।
+  a3    3.72s  यह ट्रांसमीटर है, आठ साइकिल का बर्स्ट भेजता है।
+  a4    3.75s  यह आवाज़ बीस किलोहर्ट्ज़ से ऊपर है, हमें सुनाई नहीं देती।
+  a5    3.26s  दूसरा हिस्सा रिसीवर है, जो लौटी गूंज सुनता है।
+  a6    3.56s  चिप सिग्नल देती है, बीप की रफ्तार कंट्रोलर तय करता है।
+  b1    2.88s  ट्रिग पिन को दस माइक्रोसेकंड के लिए हाई करो।
+  b2    2.69s  बर्स्ट निकलते ही इको पिन हाई हो जाता है।
+  b3    2.38s  गूंज लौटते ही इको लो हो जाता है।
+  b4    3.30s  पल्स की चौड़ाई आना-जाना का समय है, दूरी नहीं।
+  b5    3.94s  इको माइक्रोसेकंड को अट्ठावन से भाग दो, सेंटीमीटर मिलेगा।
+  b6    3.49s  अट्ठावन माइक्रोसेकंड की इको मतलब एक सेंटीमीटर।
+  c1    3.86s  रेंज दो से चार सौ सेंटीमीटर, सटीकता तीन मिलीमीटर।
+  c2    3.06s  पार्किंग सेंसर, रोबोट और ऑटोमैटिक दरवाज़े।
+  c3    3.73s  कपड़ा आवाज़ सोखता है, तिरछी सतह गूंज भगा देती है।
+  c4    2.71s  पाई पर इको पाँच वोल्ट है, डिवाइडर लगाओ।
+  c5    3.27s  सेव करो, कमेंट में बताओ, अगला सेंसर कौन सा?
+  voice (Piper pratham, local) 55.1s at length 1.0
+
+== 3D model + drawings (render tools)
