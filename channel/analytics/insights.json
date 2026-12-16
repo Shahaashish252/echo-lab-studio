@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T03:58",
+  "updated": "2026-12-16T09:58",
   "videos": 57,
-  "summary": "Instagram is where the newer videos get reach: most pull 150-1,200 views, and a few get real shares or saves. YouTube gave the best raw views early (around 400-700) on the Oct 17-Nov 5 videos, but newer YouTube uploads get almost nothing (0-93). The strongest videos pair a surprising 'X doesn't do Y, it only does Z' idea with a familiar sensor, but many are near-duplicates (UV, breathalyzer, clap switch, IR) and split the audience.",
-  "winningPattern": "Short Hindi 'myth-flip' titles in the form '[Device] [common belief] nahi, sirf [real mechanism]' about a familiar sensor, posted on Instagram. Best IG results: Joystick (1,208 views), Gyro (1,194), Breathalyzer (1,172), plus UV sensor with 33 shares and Soil sensor with 24 shares on low views. On YouTube, curiosity-question titles about a relatable object or danger (PIR motion, robot falling without gyro, clap switch, whistle triggering it) got 500-680 views.",
+  "summary": "Instagram is where most recent videos get seen, with several reaching 1,000+ views, but people there rarely like, save or share. YouTube had a few hits (500-700 views) in October-early November on relatable, curiosity-style titles, but newer Hindi 'X nahi, sirf Y' videos get almost no YouTube views. The channel posts a lot but only a handful of videos break out, so quality of hook and topic matters more than volume.",
+  "winningPattern": "Everyday-tech or maker-favourite sensors (breathalyzer, gyro, joystick, UV, PIR, clap switch, robot) explained with a myth-busting Hindi hook in the form 'X doesn't do [obvious thing], it only does [surprising thing]'. On Instagram this format drives views and the strongest shares come from 'relatable surprise' topics (UV in cloudy weather, soil sensor). On YouTube the best performers were curiosity or consequence titles ('Motion Sensor Aapko Dekhta Nahi', 'Gyro Ke Bina Ye Robot Turant Gir Jaata', 'Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun?') with a human or robot angle.",
   "doMore": [
-    "Keep the myth-flip title formula and post it to Instagram first, since it is the platform that gives reach now",
-    "Open with a relatable everyday object or surprising claim (sunburn on cloudy days, robot falling over) instead of a bare sensor name",
-    "End with a clear share or save prompt, because the UV and soil videos got shares far above their views",
-    "Reuse the YouTube winners (PIR, gyro-less robot, clap switch) as new angles, such as a PIR trick or a clap switch failing in noise",
-    "Cross-post each video to both platforms; most older videos were YouTube-only and most newer ones IG-only"
+    "Lead with a relatable real-life situation (sunburn on a cloudy day, whistle triggering a clap switch) before naming the sensor",
+    "Post each Short on both YouTube and Instagram; the best YouTube titles never reached Instagram and vice versa",
+    "Use a robot or 'what breaks without it' consequence hook on YouTube, like the gyro robot falling",
+    "End every video with a share-worthy line or a question so people save or send it to a friend",
+    "Make follow-ups on proven winners: breathalyzer, gyro, joystick, UV and clap switch with a new angle each"
   ],
   "stopDoing": [
-    "Making several near-identical videos on one sensor (breathalyzer, UV, clap switch, IR) within weeks",
-    "Generic 'Kaise kaam karta hai? 🤔' titles with no twist, which got under 40 views",
-    "Publishing English or YouTube-only videos with no cross-posting"
+    "Repeating near-identical topics (two breathalyzer, two UV, two clap switch, two gyro videos) within weeks",
+    "Using the pure 'X nahi, sirf Y' title on YouTube, where it has barely been watched",
+    "Posting generic 'Kaise kaam karta hai? 🤔' titles with no surprise"
   ],
   "nextTopics": [
-    "Fingerprint sensor doesn't see your finger",
-    "Smartwatch heart rate with green light",
-    "Radar sensor in automatic doors",
-    "Hall sensor in a phone flip cover",
-    "Rain sensor on a car windshield"
+    "Why a whistle or a cough can trigger a clap switch",
+    "Why a robot without a gyro falls over",
+    "Why a phone's fingerprint or touchscreen works with wet hands badly",
+    "How a smart tap or hand dryer fools itself in sunlight",
+    "How a phone counts steps without a step sensor"
   ],
   "bestTimes": {
     "times": [

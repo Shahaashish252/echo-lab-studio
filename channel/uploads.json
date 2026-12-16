@@ -1140,5 +1140,14 @@
     "topic": "Lie detector sweat sensor: how skin changes under stress",
     "job": "20261213-222456",
     "postAt": "2026-12-16T19:00"
+  },
+  {
+    "id": "3Jp56zLopvE",
+    "meta": "channel/videos/td3-phone-flip-cover-hall-sensor.json",
+    "date": "2026-12-16",
+    "status": "approved",
+    "topic": "Hall sensor in a phone flip cover",
+    "job": "20261216-095909",
+    "postAt": "2026-12-17T19:00"
   }
 ]

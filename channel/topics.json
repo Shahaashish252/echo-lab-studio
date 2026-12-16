@@ -1,9 +1,9 @@
 {
   "queue": [
     {
-      "topic": "Hall sensor in a phone flip cover",
-      "hook": "Flip cover phone ko nahi chhoota, sirf magnet dikhata hai",
-      "module": "hall"
+      "topic": "How a phone counts steps without a step sensor",
+      "hook": "Phone ko aapke kadam kaise pata chalte hain?",
+      "module": "adxl345"
     },
     {
       "topic": "Rain sensor on a car windshield",
@@ -181,6 +181,7 @@
     "Room humidity: why 30°C feels sticky but 30°C feels fine",
     "Gyro in phones and robots",
     "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
-    "Lie detector sweat sensor: how skin changes under stress"
+    "Lie detector sweat sensor: how skin changes under stress",
+    "Hall sensor in a phone flip cover"
   ]
 }

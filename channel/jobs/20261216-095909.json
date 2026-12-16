@@ -4,7 +4,7 @@
   "hook": "Flip cover phone ko nahi chhoota, sirf magnet dikhata hai",
   "lang": "hi",
   "started": "2026-12-16T09:59:09",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Hall sensor in a phone flip cover (open with this hook: \"Flip cover phone ko nahi chhoota, sirf magnet dikhata hai\")\" (hall, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "hall"
+  "module": "hall",
+  "finished": "2026-12-16T10:17:01",
+  "uploadId": "3Jp56zLopvE"
 }

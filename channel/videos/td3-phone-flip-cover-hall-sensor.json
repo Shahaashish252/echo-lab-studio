@@ -1,0 +1,45 @@
+{
+  "file": "out/auto/phone-flip-cover-hall-sensor.mp4",
+  "title": "Magnet Ke Bina Flip Cover Screen Band Nahi Karta, Kyun? 🧲 #shorts",
+  "description": "Flip cover phone ko nahi chhoota, sirf magnet dikhata hai!\nA3144 Hall sensor ka magic 3D teardown mein dekho.\n🧲 Hall voltage Lorentz force se banta hai\n⚡ Output magnet paas aate hi LOW hota hai\n🔌 10 kΩ pull-up zaroori hai\n🌡️ -40 se 85 °C tak kaam karta hai\nEcho Lab 3D ko subscribe karo, roz ek sensor ka raaz!\n#shorts #hallsensor #A3144 #electronics #arduino #sensors #diyelectronics #echolab3d\n\nSources:\nhttps://components101.com/sensors/a3144-hall-effect-sensor\nhttps://makersportal.com/blog/2018/10/3/arduino-tachometer-using-a-hall-effect-sensor-to-measure-rotations-from-a-fan\nhttps://forum.arduino.cc/t/how-does-a-3144-hall-effect-sensor-work/1137154.md\nhttps://en.wikipedia.org/wiki/Hall_effect",
+  "sources": [
+    "https://components101.com/sensors/a3144-hall-effect-sensor",
+    "https://makersportal.com/blog/2018/10/3/arduino-tachometer-using-a-hall-effect-sensor-to-measure-rotations-from-a-fan",
+    "https://forum.arduino.cc/t/how-does-a-3144-hall-effect-sensor-work/1137154.md",
+    "https://en.wikipedia.org/wiki/Hall_effect",
+    "https://www.ztedevices.com/en/support/faqs/troubleshooting/device/hall-sensor.html",
+    "https://consumer.huawei.com/en/support/content/en-us00410252/",
+    "https://dtsheet.com/model/660977"
+  ],
+  "tags": [
+    "hall sensor kaise kaam karta hai",
+    "A3144 hall sensor",
+    "flip cover screen off kaise hota hai",
+    "hall effect sensor hindi",
+    "phone flip cover magnet sensor",
+    "hall sensor arduino",
+    "A3144 pull-up resistor",
+    "hall effect switch explained",
+    "unipolar hall sensor",
+    "magnet sensor hindi",
+    "electronics for students hindi",
+    "Echo Lab 3D",
+    "lorentz force hall voltage",
+    "sensor explained in hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Flip cover phone ko nahi chhoota, sirf magnet",
+  "format": "teardown3",
+  "captions": "out/auto/phone-flip-cover-hall-sensor.srt",
+  "social": {
+    "instagram": "Flip cover ne screen band kaise ki? 🧲\nCover phone ko nahi chhoota, sirf magnet ka field dikhata hai.\nA3144 Hall sensor: magnet paas to LOW, door to HIGH.\nPull-up resistor ke bina reading random aati hai.\nSave karo ise aur dost ko bhejo!\nComment mein batao: kaun sa sensor next dekhna hai?\n#hallsensor #A3144 #electronics #arduino #echolab3d",
+    "tiktok": "Flip cover phone ko nahi chhoota, sirf magnet dikhata hai 🧲 #hallsensor #A3144 #electronics #arduino #echolab3d"
+  }
+}
