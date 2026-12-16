@@ -1,0 +1,16 @@
+{
+  "id": "20261216-095909",
+  "topic": "Hall sensor in a phone flip cover",
+  "hook": "Flip cover phone ko nahi chhoota, sirf magnet dikhata hai",
+  "lang": "hi",
+  "started": "2026-12-16T09:59:09",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Hall sensor in a phone flip cover (open with this hook: \"Flip cover phone ko nahi chhoota, sirf magnet dikhata hai\")\" (hall, Claude)",
+      "at": "2026-12-16T09:59:09"
+    }
+  ],
+  "format": "teardown3",
+  "module": "hall"
+}
