@@ -1,24 +1,9 @@
 {
   "queue": [
     {
-      "topic": "Fingerprint sensor doesn't see your finger",
-      "hook": "Fingerprint sensor tumhari ungli ki photo nahi leta!"
-    },
-    {
-      "topic": "Ultrasonic sensor and glass or soft cloth",
-      "hook": "Ek kapde ne ultrasonic sensor ko andha bana diya!"
-    },
-    {
-      "topic": "Smoke detector and steam from a shower",
-      "hook": "Smoke alarm dhuan nahi, sirf ye pakadta hai"
-    },
-    {
-      "topic": "Accelerometer doesn't measure speed",
-      "hook": "Accelerometer speed nahi naapta, sirf dhakka mehsoos karta hai"
-    },
-    {
       "topic": "Hall sensor and magnets in everyday gadgets",
-      "hook": "Is sensor ko chhoone ki zarurat nahi, bas magnet chahiye!"
+      "hook": "Is sensor ko chhoone ki zarurat nahi, bas magnet chahiye!",
+      "module": "hall"
     },
     {
       "topic": "How a phone counts steps without a step sensor",
@@ -202,6 +187,7 @@
     "Gyro in phones and robots",
     "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
     "Lie detector sweat sensor: how skin changes under stress",
-    "Hall sensor in a phone flip cover"
+    "Hall sensor in a phone flip cover",
+    "How a car reverse parking sensor beeps faster as you get closer"
   ]
 }

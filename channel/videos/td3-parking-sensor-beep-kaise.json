@@ -1,0 +1,46 @@
+{
+  "file": "out/auto/parking-sensor-beep-kaise.mp4",
+  "title": "Parking sensor dekhta nahi, sirf sunta hai! 🚗 #shorts",
+  "description": "Gaadi ko deewar dikhti nahi, phir beep kaise? Sensor sirf ek khamosh 40 kHz ki goonj ka time naapta hai.\nController us time se doori nikalta hai aur beep ki speed tay karta hai.\n🔊 40 kHz ka burst, jo humein sunai nahi deta\n⏱️ Trig 10 µs, phir Echo pulse = aana-jaana time\n📐 Echo µs ÷ 58 = cm\n⚠️ Kapda aur tirchhi sateh goonj kamzor kar deti hain\n🔔 Echo Lab 3D ko subscribe karo, har sensor kholke dekhenge!\n#shorts #HCSR04 #ultrasonic #parkingsensor #arduino #electronics #hindi #EchoLab3D\n\nSources:\nhttps://lastminuteengineers.com/arduino-sr04-ultrasonic-sensor-tutorial/\nhttps://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/\nhttps://docs.sunfounder.com/projects/pico-2w-kit/en/latest/component/component_ultrasonic.html\nhttps://learn.adafruit.com/ultrasonic-sonar-distance-sensors.md?view=all",
+  "sources": [
+    "https://lastminuteengineers.com/arduino-sr04-ultrasonic-sensor-tutorial/",
+    "https://randomnerdtutorials.com/complete-guide-for-ultrasonic-sensor-hc-sr04/",
+    "https://docs.sunfounder.com/projects/pico-2w-kit/en/latest/component/component_ultrasonic.html",
+    "https://learn.adafruit.com/ultrasonic-sonar-distance-sensors.md?view=all",
+    "https://en.wikipedia.org/wiki/Speed_of_sound",
+    "https://en.wikipedia.org/wiki/Ultrasonic_transducer",
+    "https://en.wikipedia.org/wiki/Parking_sensor",
+    "https://www-users.york.ac.uk/~mjf5/radar/src/HC-SR04.html"
+  ],
+  "tags": [
+    "HC-SR04 kaise kaam karta hai",
+    "parking sensor kaise kaam karta hai",
+    "ultrasonic sensor hindi",
+    "car reverse sensor beep",
+    "HC-SR04 arduino hindi",
+    "ultrasonic distance formula",
+    "echo pin trig pin",
+    "40 kHz ultrasound",
+    "sensor explained hindi",
+    "arduino projects hindi",
+    "electronics for students",
+    "obstacle avoiding robot sensor",
+    "Echo Lab 3D",
+    "HC-SR04 voltage divider raspberry pi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Gaadi ko deewar dikhti nahi, phir beep kaise",
+  "format": "teardown3",
+  "captions": "out/auto/parking-sensor-beep-kaise.srt",
+  "social": {
+    "instagram": "Gaadi ko deewar dikhti nahi, phir beep kaise? 🚗\nSensor sirf 40 kHz ki khamosh awaaz bhejta hai.\nEcho pulse ka time naapo, Echo µs ÷ 58 = cm.\nBeep ki speed controller tay karta hai.\nSave karo apne next project ke liye!\nComment mein batao: agla kaun sa sensor kholein?\n#HCSR04 #ultrasonic #arduino #parkingsensor #electronics",
+    "tiktok": "Parking sensor dekhta nahi, sirf sunta hai! 🚗 #HCSR04 #ultrasonic #arduino #electronics #hindi"
+  }
+}

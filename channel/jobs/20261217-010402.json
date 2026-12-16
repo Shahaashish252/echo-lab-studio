@@ -4,7 +4,7 @@
   "hook": "Gaadi ko deewar dikhti nahi, phir beep kaise?",
   "lang": "hi",
   "started": "2026-12-17T01:04:02",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"How a car reverse parking sensor beeps faster as you get closer (open with this hook: \"Gaadi ko deewar dikhti nahi, phir beep kaise?\")\" (ultrasonic, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "ultrasonic"
+  "module": "ultrasonic",
+  "finished": "2026-12-17T01:25:21",
+  "uploadId": "tUX0SS6B8dY"
 }

@@ -1,9 +1,18 @@
 {
-  "updated": "16 Dec 2026, 19:22",
+  "updated": "17 Dec 2026, 01:25",
   "youtube": {
     "subs": 9,
-    "views": 4961,
+    "views": 4971,
     "videos": [
+      {
+        "title": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts",
+        "id": "Bmk4vHBhVJs",
+        "status": "public",
+        "published": "2026-12-16",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Magnet Ke Bina Flip Cover Screen Band Nahi Karta, Kyun? 🧲 #shorts",
         "id": "3Jp56zLopvE",
@@ -19,15 +28,6 @@
         "status": "public",
         "published": "2026-12-15",
         "views": 11,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts",
-        "id": "Bmk4vHBhVJs",
-        "status": "private",
-        "published": "2026-12-13",
-        "views": 0,
         "likes": 0,
         "comments": 0
       },
@@ -117,7 +117,7 @@
         "id": "WKbcapHhB7Y",
         "status": "public",
         "published": "2026-12-04",
-        "views": 13,
+        "views": 14,
         "likes": 0,
         "comments": 0
       },
@@ -799,12 +799,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-18",
-        "views": 25,
-        "minutes": 5,
-        "subs": 0
-      },
-      {
         "day": "2026-11-19",
         "views": 11,
         "minutes": 0,
@@ -958,16 +952,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 31,
+    "followers": 32,
     "posts": [
+      {
+        "title": "Lie detector jhooth nahi pakadta 🤔",
+        "url": "https://www.instagram.com/reel/DhBPGpYNSy9/",
+        "published": "2026-12-16",
+        "likes": 0,
+        "comments": 0,
+        "reach": 143,
+        "views": 165,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "Breathalyzer ko whisky aur sanitizer mein farak nahi pata! 🍺",
         "url": "https://www.instagram.com/reel/Dg-Yr6ZxTHc/",
         "published": "2026-12-15",
         "likes": 1,
         "comments": 0,
-        "reach": 142,
-        "views": 156,
+        "reach": 145,
+        "views": 157,
         "saved": 0,
         "shares": 0
       },
@@ -977,7 +982,7 @@
         "published": "2026-12-13",
         "likes": 23,
         "comments": 0,
-        "reach": 1058,
+        "reach": 1059,
         "views": 1195,
         "saved": 5,
         "shares": 2
@@ -1019,10 +1024,10 @@
         "title": "Thermistor garmi nahi naapta! 🌡️",
         "url": "https://www.instagram.com/reel/DgvRSq4BGch/",
         "published": "2026-12-09",
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
-        "reach": 301,
-        "views": 343,
+        "reach": 302,
+        "views": 345,
         "saved": 3,
         "shares": 1
       },
@@ -1223,17 +1228,6 @@
         "views": 148,
         "saved": 0,
         "shares": 0
-      },
-      {
-        "title": "Tumhara plant bol nahi sakta, phir paani kaise maangta hai? 🌱",
-        "url": "https://www.instagram.com/reel/Df4MCJmjehQ/",
-        "published": "2026-11-18",
-        "likes": 3,
-        "comments": 0,
-        "reach": 126,
-        "views": 150,
-        "saved": 0,
-        "shares": 24
       }
     ]
   }
