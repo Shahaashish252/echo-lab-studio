@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-16T09:58",
+  "updated": "2026-12-16T19:22",
   "videos": 57,
-  "summary": "Instagram is where most recent videos get seen, with several reaching 1,000+ views, but people there rarely like, save or share. YouTube had a few hits (500-700 views) in October-early November on relatable, curiosity-style titles, but newer Hindi 'X nahi, sirf Y' videos get almost no YouTube views. The channel posts a lot but only a handful of videos break out, so quality of hook and topic matters more than volume.",
-  "winningPattern": "Everyday-tech or maker-favourite sensors (breathalyzer, gyro, joystick, UV, PIR, clap switch, robot) explained with a myth-busting Hindi hook in the form 'X doesn't do [obvious thing], it only does [surprising thing]'. On Instagram this format drives views and the strongest shares come from 'relatable surprise' topics (UV in cloudy weather, soil sensor). On YouTube the best performers were curiosity or consequence titles ('Motion Sensor Aapko Dekhta Nahi', 'Gyro Ke Bina Ye Robot Turant Gir Jaata', 'Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun?') with a human or robot angle.",
+  "summary": "Instagram is where the newer videos get seen: most of the Dec/Nov uploads got 150 to 1,200 views there, but almost nobody watches the same videos on YouTube. YouTube's best results came earlier (Oct/Nov), with 3 videos near 600 views, mostly on everyday-device topics like clap switches, PIR motion sensors and gyro robots. The strongest Instagram videos are the ones people share and save, such as the UV sensor, breathalyzer, joystick and gyro videos, while generic 'how does X work?' titles and the English video did poorly.",
+  "winningPattern": "Short myth-busting hooks in the form 'X doesn't do [obvious thing], it only does [surprising simple thing]' about a single familiar sensor (UV, breathalyzer, gyro, joystick, compass, touch). They are posted on Instagram, with a concrete everyday comparison and an emoji. On YouTube, the best performers were curiosity titles on relatable gadgets (PIR motion sensor, clap switch whistle, robot falling without gyro) with a direct, slightly shocking claim.",
   "doMore": [
-    "Lead with a relatable real-life situation (sunburn on a cloudy day, whistle triggering a clap switch) before naming the sensor",
-    "Post each Short on both YouTube and Instagram; the best YouTube titles never reached Instagram and vice versa",
-    "Use a robot or 'what breaks without it' consequence hook on YouTube, like the gyro robot falling",
-    "End every video with a share-worthy line or a question so people save or send it to a friend",
-    "Make follow-ups on proven winners: breathalyzer, gyro, joystick, UV and clap switch with a new angle each"
+    "Use the 'doesn't X, only Y' myth-busting title on familiar sensors, as the Instagram top videos do",
+    "Pick topics where the viewer has a wrong belief (sunburn in clouds, breathalyzer smelling alcohol) and flip it in the first second",
+    "Add a share trigger: end with 'send this to a friend who thinks...' since shares drove the UV and soil results",
+    "Post the best Instagram winners to YouTube Shorts too, and the best YouTube winners (PIR, clap switch, gyro robot) to Instagram, since each is currently on one platform only",
+    "Make follow-ups on proven topics (gyro, PIR, clap switch, UV) with a new angle instead of repeating the same title"
   ],
   "stopDoing": [
-    "Repeating near-identical topics (two breathalyzer, two UV, two clap switch, two gyro videos) within weeks",
-    "Using the pure 'X nahi, sirf Y' title on YouTube, where it has barely been watched",
-    "Posting generic 'Kaise kaam karta hai? 🤔' titles with no surprise"
+    "Generic 'Kaise kaam karta hai? 🤔' titles with no surprising claim",
+    "Posting near-duplicate titles on the same topic (two breathalyzer, two UV, two clap switch videos) that split views",
+    "English-language uploads, since the only one underperformed the Hindi videos"
   ],
   "nextTopics": [
-    "Why a whistle or a cough can trigger a clap switch",
-    "Why a robot without a gyro falls over",
-    "Why a phone's fingerprint or touchscreen works with wet hands badly",
-    "How a smart tap or hand dryer fools itself in sunlight",
-    "How a phone counts steps without a step sensor"
+    "Fingerprint sensor doesn't see your finger",
+    "Ultrasonic sensor and glass or soft cloth",
+    "Smoke detector and steam from a shower",
+    "Accelerometer doesn't measure speed",
+    "Hall sensor and magnets in everyday gadgets"
   ],
   "bestTimes": {
     "times": [
