@@ -1,0 +1,16 @@
+{
+  "id": "20261217-010402",
+  "topic": "How a car reverse parking sensor beeps faster as you get closer",
+  "hook": "Gaadi ko deewar dikhti nahi, phir beep kaise?",
+  "lang": "hi",
+  "started": "2026-12-17T01:04:02",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"How a car reverse parking sensor beeps faster as you get closer (open with this hook: \"Gaadi ko deewar dikhti nahi, phir beep kaise?\")\" (ultrasonic, Claude)",
+      "at": "2026-12-17T01:04:02"
+    }
+  ],
+  "format": "teardown3",
+  "module": "ultrasonic"
+}
