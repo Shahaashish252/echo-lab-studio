@@ -1,2 +1,11 @@
 
 == research & storyboard: "How a car reverse parking sensor beeps faster as you get closer (open with this hook: "Gaadi ko deewar dikhti nahi, phir beep kaise?")" (ultrasonic, Claude)
+  18 facts from 8 sources
+    https://docs.sunfounder.com/projects/pico-2w-kit/en/latest/component/component_ultrasonic.html
+    https://en.wikipedia.org/wiki/Parking_sensor
+    https://en.wikipedia.org/wiki/Speed_of_sound
+    https://en.wikipedia.org/wiki/Ultrasonic_transducer
+    https://lastminuteengineers.com/arduino-sr04-ultrasonic-sensor-tutorial/
+    https://learn.adafruit.com/ultrasonic-sonar-distance-sensors.md?view=all
+
+== storyboard (script from the research)
