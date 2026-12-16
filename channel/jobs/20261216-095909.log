@@ -12,3 +12,60 @@
   Magnet Ke Bina Flip Cover Screen Band Nahi Karta, Kyun? 🧲 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.0MiB)
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 20ms
+[0;93m2026-12-16 10:01:51.752005586 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.72s  फ्लिप कवर फोन को नहीं छूता, सिर्फ़ मैग्नेट दिखाता है।
+  a2    3.14s  ये हॉल स्विच है, अट्ठाईस वोल्ट तक चलता है।
+  a3    3.87s  अंदर छोटी सी सेमीकंडक्टर चिप है, यही हॉल सेंसर है।
+  a4    3.68s  चिप में लगातार करंट बहता है, सेंसर कभी छूता नहीं।
+  a5    3.19s  चिप का सर्किट वोल्टेज बढ़ाकर थ्रेशहोल्ड से मिलाता है।
+  a6    3.37s  पीछे तीन पिन: वी सी सी, ग्राउंड, और आउटपुट।
+  b1    2.80s  मैग्नेट नहीं, तो पुल-अप से आउटपुट हाई।
+  b2    2.29s  मैग्नेट पास आया, तो आउटपुट लो।
+  b3    3.18s  मैग्नेट हटते ही फिर हाई, दो माइक्रोसेकंड में।
+  b4    4.09s  फील्ड, चार्ज को लोरेंज फोर्स से धकेलकर हॉल वोल्टेज बनाता है।
+  b5    2.60s  फील्ड बी ओ पी से ऊपर, तो आउटपुट लो।
+  b6    4.04s  पाँच वोल्ट सप्लाई, दस किलो-ओम पुल-अप: मैग्नेट पास, तो लो।
+  c1    2.64s  तापमान माइनस चालीस से पचासी डिग्री तक।
+  c2    3.88s  फोन फ्लिप कवर, दरवाज़े का अलार्म, और गाड़ी की स्पीड।
+  c3    3.42s  कमज़ोर मैग्नेट या गलत पोल हो, तो ट्रिगर नहीं होगा।
+  c4    3.87s  दस किलो-ओम पुल-अप ज़रूर लगाओ, वरना रीडिंग रैंडम आएगी।
+  c5    3.17s  सेव करो, कमेंट में बताओ, कौन सा पोल चलता है?
+  voice (Piper pratham, local) 57.0s at length 1.05
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+[0;93m2026-12-16 10:01:54.738503183 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  a1    3.54s  फ्लिप कवर फोन को नहीं छूता, सिर्फ़ मैग्नेट दिखाता है।
+  a2    2.99s  ये हॉल स्विच है, अट्ठाईस वोल्ट तक चलता है।
+  a3    3.74s  अंदर छोटी सी सेमीकंडक्टर चिप है, यही हॉल सेंसर है।
+  a4    3.47s  चिप में लगातार करंट बहता है, सेंसर कभी छूता नहीं।
+  a5    3.03s  चिप का सर्किट वोल्टेज बढ़ाकर थ्रेशहोल्ड से मिलाता है।
+  a6    3.39s  पीछे तीन पिन: वी सी सी, ग्राउंड, और आउटपुट।
+  b1    2.69s  मैग्नेट नहीं, तो पुल-अप से आउटपुट हाई।
+  b2    2.32s  मैग्नेट पास आया, तो आउटपुट लो।
+  b3    3.23s  मैग्नेट हटते ही फिर हाई, दो माइक्रोसेकंड में।
+  b4    3.97s  फील्ड, चार्ज को लोरेंज फोर्स से धकेलकर हॉल वोल्टेज बनाता है।
+  b5    2.52s  फील्ड बी ओ पी से ऊपर, तो आउटपुट लो।
+  b6    3.85s  पाँच वोल्ट सप्लाई, दस किलो-ओम पुल-अप: मैग्नेट पास, तो लो।
+  c1    2.59s  तापमान माइनस चालीस से पचासी डिग्री तक।
+  c2    3.52s  फोन फ्लिप कवर, दरवाज़े का अलार्म, और गाड़ी की स्पीड।
+  c3    3.39s  कमज़ोर मैग्नेट या गलत पोल हो, तो ट्रिगर नहीं होगा।
+  c4    3.79s  दस किलो-ओम पुल-अप ज़रूर लगाओ, वरना रीडिंग रैंडम आएगी।
+  c5    2.97s  सेव करो, कमेंट में बताओ, कौन सा पोल चलता है?
+  voice (Piper pratham, local) 55.0s at length 1.0
+
+== 3D model + drawings (render tools)
