@@ -1,15 +1,24 @@
 {
-  "updated": "17 Dec 2026, 01:25",
+  "updated": "17 Dec 2026, 14:37",
   "youtube": {
     "subs": 9,
-    "views": 4971,
+    "views": 4981,
     "videos": [
+      {
+        "title": "Parking sensor dekhta nahi, sirf sunta hai! 🚗 #shorts",
+        "id": "tUX0SS6B8dY",
+        "status": "private",
+        "published": "2026-12-16",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Lie detector jhooth nahi, sirf pasina pakadta hai 🤔 #shorts",
         "id": "Bmk4vHBhVJs",
         "status": "public",
         "published": "2026-12-16",
-        "views": 0,
+        "views": 6,
         "likes": 0,
         "comments": 0
       },
@@ -27,7 +36,7 @@
         "id": "7fSkamIkeME",
         "status": "public",
         "published": "2026-12-15",
-        "views": 11,
+        "views": 12,
         "likes": 0,
         "comments": 0
       },
@@ -460,7 +469,7 @@
         "status": "public",
         "published": "2026-11-02",
         "views": 57,
-        "likes": 2,
+        "likes": 1,
         "comments": 2
       },
       {
@@ -947,21 +956,27 @@
         "views": 15,
         "minutes": 1,
         "subs": 0
+      },
+      {
+        "day": "2026-12-14",
+        "views": 8,
+        "minutes": 1,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 32,
+    "followers": 33,
     "posts": [
       {
         "title": "Lie detector jhooth nahi pakadta 🤔",
         "url": "https://www.instagram.com/reel/DhBPGpYNSy9/",
         "published": "2026-12-16",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "reach": 143,
-        "views": 165,
+        "reach": 159,
+        "views": 181,
         "saved": 0,
         "shares": 0
       },
@@ -983,7 +998,7 @@
         "likes": 23,
         "comments": 0,
         "reach": 1059,
-        "views": 1195,
+        "views": 1196,
         "saved": 5,
         "shares": 2
       },

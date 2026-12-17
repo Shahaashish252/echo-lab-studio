@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Why a phone camera sees TV remote IR light",
+      "hook": "Aapki aankh nahi dekh sakti, phone camera dekh leta hai!"
+    },
+    {
+      "topic": "Fingerprint scanner does not take a photo",
+      "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
+    },
+    {
+      "topic": "Smartwatch heart rate with green light",
+      "hook": "Smartwatch dil nahi sunta, sirf hari roshni dekhta hai!"
+    },
+    {
+      "topic": "Car reverse parking beep",
+      "hook": "Gaadi ka beep deewar nahi dekhta, sirf echo ginta hai!"
+    },
+    {
       "topic": "Hall sensor and magnets in everyday gadgets",
       "hook": "Is sensor ko chhoone ki zarurat nahi, bas magnet chahiye!",
       "module": "hall"
