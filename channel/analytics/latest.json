@@ -1,9 +1,18 @@
 {
-  "updated": "17 Dec 2026, 14:37",
+  "updated": "17 Dec 2026, 21:58",
   "youtube": {
     "subs": 9,
-    "views": 4981,
+    "views": 4987,
     "videos": [
+      {
+        "title": "Magnet Ke Bina Flip Cover Screen Band Nahi Karta, Kyun? 🧲 #shorts",
+        "id": "3Jp56zLopvE",
+        "status": "public",
+        "published": "2026-12-17",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Parking sensor dekhta nahi, sirf sunta hai! 🚗 #shorts",
         "id": "tUX0SS6B8dY",
@@ -18,16 +27,7 @@
         "id": "Bmk4vHBhVJs",
         "status": "public",
         "published": "2026-12-16",
-        "views": 6,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Magnet Ke Bina Flip Cover Screen Band Nahi Karta, Kyun? 🧲 #shorts",
-        "id": "3Jp56zLopvE",
-        "status": "private",
-        "published": "2026-12-16",
-        "views": 0,
+        "views": 9,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +36,7 @@
         "id": "7fSkamIkeME",
         "status": "public",
         "published": "2026-12-15",
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "comments": 0
       },
@@ -81,7 +81,7 @@
         "id": "Ah0cr2qo3wo",
         "status": "public",
         "published": "2026-12-09",
-        "views": 10,
+        "views": 11,
         "likes": 0,
         "comments": 0
       },
@@ -702,7 +702,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 592,
+        "views": 593,
         "likes": 9,
         "comments": 2
       },
@@ -967,16 +967,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 33,
+    "followers": 32,
     "posts": [
+      {
+        "title": "Flip cover ne screen band kaise ki? 🧲",
+        "url": "https://www.instagram.com/reel/DhDTkR0yVIs/",
+        "published": "2026-12-17",
+        "likes": 6,
+        "comments": 0,
+        "reach": 166,
+        "views": 196,
+        "saved": 1,
+        "shares": 2
+      },
       {
         "title": "Lie detector jhooth nahi pakadta 🤔",
         "url": "https://www.instagram.com/reel/DhBPGpYNSy9/",
         "published": "2026-12-16",
         "likes": 1,
         "comments": 0,
-        "reach": 159,
-        "views": 181,
+        "reach": 161,
+        "views": 182,
         "saved": 0,
         "shares": 0
       },
@@ -986,8 +997,8 @@
         "published": "2026-12-15",
         "likes": 1,
         "comments": 0,
-        "reach": 145,
-        "views": 157,
+        "reach": 147,
+        "views": 160,
         "saved": 0,
         "shares": 0
       },
@@ -1230,17 +1241,6 @@
         "comments": 0,
         "reach": 307,
         "views": 345,
-        "saved": 0,
-        "shares": 0
-      },
-      {
-        "title": "Geyser ki gas lau bujhte hi band kyun ho jati hai? 🔥",
-        "url": "https://www.instagram.com/reel/Df6wzcEko4d/",
-        "published": "2026-11-19",
-        "likes": 1,
-        "comments": 0,
-        "reach": 128,
-        "views": 148,
         "saved": 0,
         "shares": 0
       }

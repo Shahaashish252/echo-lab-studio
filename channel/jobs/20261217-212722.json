@@ -4,7 +4,7 @@
   "hook": "Smartwatch dil nahi sunti, sirf hari roshni ka khel hai",
   "lang": "hi",
   "started": "2026-12-17T21:27:22",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Why a cheap smartwatch still reads heartbeat on dark skin (open with this hook: \"Smartwatch dil nahi sunti, sirf hari roshni ka khel hai\")\" (pulse, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "pulse"
+  "module": "pulse",
+  "finished": "2026-12-17T21:58:16",
+  "uploadId": "vZEvdza9nvM"
 }

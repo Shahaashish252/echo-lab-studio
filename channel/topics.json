@@ -1,20 +1,9 @@
 {
   "queue": [
     {
-      "topic": "Why a phone camera sees TV remote IR light",
-      "hook": "Aapki aankh nahi dekh sakti, phone camera dekh leta hai!"
-    },
-    {
-      "topic": "Fingerprint scanner does not take a photo",
-      "hook": "Fingerprint scanner aapki ungli ki photo nahi leta!"
-    },
-    {
-      "topic": "Smartwatch heart rate with green light",
-      "hook": "Smartwatch dil nahi sunta, sirf hari roshni dekhta hai!"
-    },
-    {
-      "topic": "Car reverse parking beep",
-      "hook": "Gaadi ka beep deewar nahi dekhta, sirf echo ginta hai!"
+      "topic": "Power bank cuts charging by itself",
+      "hook": "Power bank ko pata kaise chalta hai ki phone full hai?",
+      "module": ""
     },
     {
       "topic": "Hall sensor and magnets in everyday gadgets",
@@ -44,11 +33,6 @@
     {
       "topic": "Wireless charging with no wire",
       "hook": "Wireless charger mein hawa nahi, sirf magnetic field chalta hai!",
-      "module": ""
-    },
-    {
-      "topic": "Power bank charge indicator",
-      "hook": "Power bank ke LED battery nahi gintey, sirf voltage padhte hain 🔋",
       "module": ""
     },
     {
@@ -204,6 +188,7 @@
     "Why Instagram videos of alcohol testers fool people: MQ-3 gas sensor",
     "Lie detector sweat sensor: how skin changes under stress",
     "Hall sensor in a phone flip cover",
-    "How a car reverse parking sensor beeps faster as you get closer"
+    "How a car reverse parking sensor beeps faster as you get closer",
+    "Why a cheap smartwatch still reads heartbeat on dark skin"
   ]
 }

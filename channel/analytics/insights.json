@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-17T14:36",
-  "videos": 58,
-  "summary": "Instagram is where the newest videos get real attention: many reach 300 to 1,200 views, and the best ones earn shares, saves and likes. YouTube Shorts are mostly small (under 50 views), except the October-early November videos, which got 400 to 680 views, such as the PIR motion sensor, the robot-falling gyro, and the clap switch. The weakest videos are generic 'How does X work?' questions, and the English Arduino video, which got little engagement.",
-  "winningPattern": "A single everyday sensor, framed as a myth-busting 'X doesn't do [obvious thing], it only does [surprising simple thing]' title, in Hinglish with one emoji, posted on Instagram. The strongest ones (UV sensor in cloudy weather, breathalyzer, joystick with 2 resistors, gyro, compass) pair a relatable real-life scenario (sunburn on a cloudy day, alcohol test, game controller) with a surprising twist. Shares came mainly from the UV/sunburn video, which tied the sensor to a personal-life moment. On YouTube, the top performers used a short curiosity hook with a concrete object (motion sensor, robot falling, clap switch) rather than a generic question.",
+  "updated": "2026-12-17T21:27",
+  "videos": 59,
+  "summary": "Instagram is where most of the recent videos got seen, with the best ones reaching 1,000+ people, while YouTube Shorts mostly gets under 50 views. The earlier YouTube-only videos (October) did best on YouTube, with a few reaching 500-700 views, mostly on relatable everyday-tech questions like clap switch, PIR motion sensor and gyro robot. Likes, saves and shares are very low everywhere, and the best share count came from the UV sensor 'sunburn in clouds' video, so surprising myth-busting facts are what people pass on.",
+  "winningPattern": "A 'X doesn't do the obvious thing, it only does Y' myth-bust about one sensor, with a surprising everyday fact (sunburn on cloudy days, breathalyzer, joystick with just 2 resistors, gyro measures speed not angle). Short Hinglish title with a single emoji and #shorts, posted on Instagram Reels first (700-1,200 views, 20+ likes) and on YouTube only when the topic is a relatable everyday device (clap switch, motion sensor, robot falling without gyro).",
   "doMore": [
-    "Keep the 'X nahi karta, sirf Y karta hai' myth-bust title, and open with a real-life situation (cloudy sunburn, phone rotation) before naming the sensor.",
-    "Favor daily-life topics people already experience (sunburn, drunk-driving checks, game controllers, phone sensors) because they got the most shares and saves.",
-    "Post the strongest ideas on Instagram first, and reuse the YouTube formats that worked (motion sensor, robot falls without gyro, clap switch) with fresh angles.",
-    "End with a question or a save prompt such as 'save this for your next project' to lift saves and shares, which are weighted in the score.",
-    "Make follow-up versions of winners (for example a second UV video or a breathalyzer follow-up) instead of re-posting the same fact under a new title, because the repeated breathalyzer and UV videos split attention."
+    "Keep the 'sensor doesn't do A, only does B' title format, but pair it with a daily-life scenario (sunburn, alcohol test, joystick) in the first line.",
+    "Post every Short to both Instagram and YouTube, since YouTube has had no Instagram-style reach for the recent batch.",
+    "Revisit topics that worked on one platform with a fresh hook: clap switch, PIR sensor and gyro robot for YouTube, UV, breathalyzer and joystick for Instagram.",
+    "End each video with a question or a 'send this to a friend who...' line to lift shares and saves, which are nearly zero.",
+    "Show a quick visible demo or 'what would break' moment in the first 2 seconds, like the robot falling or the sunburn under clouds."
   ],
   "stopDoing": [
-    "Stop generic 'Kaise kaam karta hai? 🤔' titles (taps, doors, smoke alarms, TV remote), which earned almost no views or likes.",
-    "Stop publishing near-duplicate topics (breathalyzer, UV, clap switch, DHT11) with slightly different titles; make a series with a new twist each time.",
-    "Stop posting English narration to this Hindi audience unless it is a deliberate test."
+    "Stop posting near-duplicate topics within weeks (three breathalyzer, UV, gyro and clap switch versions split the audience and the later copies did worse).",
+    "Stop plain 'X kaise kaam karta hai? 🤔' titles with no surprise, since those got under 35 views.",
+    "Stop making niche component videos (CO2, TDS, geophone, weighing machine) unless the hook is a strong everyday surprise."
   ],
   "nextTopics": [
-    "Why a phone camera sees TV remote IR light",
-    "Fingerprint scanner does not take a photo",
-    "Smartwatch heart rate with green light",
-    "Car reverse parking beep",
-    "Fitness band step counter"
+    "Why a cheap smartwatch still reads heartbeat on dark skin",
+    "Fingerprint scanner doesn't see your finger",
+    "Remote control with phone camera trick",
+    "Power bank cuts charging by itself",
+    "Car reverse parking beeper"
   ],
   "bestTimes": {
     "times": [
-      "19:00",
-      "12:00"
+      "17:00",
+      "22:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (57 posts)"
+    "reason": "from our own posts: these hours averaged the most views (58 posts)"
   }
 }

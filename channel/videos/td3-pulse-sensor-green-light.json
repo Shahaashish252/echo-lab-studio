@@ -1,0 +1,45 @@
+{
+  "file": "out/auto/pulse-sensor-green-light.mp4",
+  "title": "Smartwatch dil nahi sunti, sirf hari roshni dekhti hai 💚 #shorts",
+  "description": "Smartwatch dil nahi sunti, sirf hari roshni ka khel hai!\nGehri skin mein bhi pulse kaise milti hai? Pulse sensor kholke dekha.\n💚 Green LED ungli mein roshni daalti hai\n🩸 Har dhadkan par lauti roshni badalti hai\n📈 S pin par analog wave, threshold se beat gina jaata hai\n🧮 Dus beat ka average leke BPM nikalta hai\nSubscribe karo Echo Lab 3D ke liye!\n#shorts #pulsesensor #arduino #smartwatch #electronics #hindi #echolab3d #sensors\n\nSources:\nhttps://lastminuteengineers.com/pulse-sensor-arduino-tutorial/\nhttps://protosupplies.com/product/pulsesensor-heart-rate-sensor-module/\nhttps://sparkfun.com/products/11574\nhttps://github.com/WorldFamousElectronics/PulseSensor_Amped_Arduino",
+  "sources": [
+    "https://lastminuteengineers.com/pulse-sensor-arduino-tutorial/",
+    "https://protosupplies.com/product/pulsesensor-heart-rate-sensor-module/",
+    "https://sparkfun.com/products/11574",
+    "https://github.com/WorldFamousElectronics/PulseSensor_Amped_Arduino",
+    "https://www.keele.ac.uk/about/news/2019/august/heart-rate-monitors/reading-reliability-skin-tone.php",
+    "https://en.wikipedia.org/wiki/Photoplethysmogram",
+    "https://en.wikipedia.org/wiki/Pulse_oximetry"
+  ],
+  "tags": [
+    "pulse sensor kaise kaam karta hai",
+    "smartwatch heart rate kaise napti hai",
+    "PPG sensor hindi",
+    "pulse sensor arduino",
+    "green light heart rate",
+    "APDS-9008",
+    "dark skin heart rate sensor",
+    "heart rate sensor explained",
+    "arduino sensors hindi",
+    "electronics for students",
+    "smartwatch sensor explained",
+    "BPM kaise nikalte hain",
+    "Echo Lab 3D",
+    "pulse sensor threshold"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Dil nahi sunti, sirf hari roshni ka khel hai",
+  "format": "teardown3",
+  "captions": "out/auto/pulse-sensor-green-light.srt",
+  "social": {
+    "instagram": "💚 Smartwatch dil nahi sunti, sirf hari roshni dekhti hai!\nHar dhadkan par khoon se lauti roshni badalti hai.\nGehri skin mein signal kam hota hai, par zero nahi.\nSave karo aur us dost ko bhejo jo smartwatch pehente hain.\nAgla kaunsa sensor kholke dekhein? Comment mein batao!\n#pulsesensor #arduino #smartwatch #electronics #echolab3d",
+    "tiktok": "Smartwatch dil nahi sunti, sirf hari roshni ka khel hai 💚 #pulsesensor #arduino #smartwatch #electronics #shorts"
+  }
+}

@@ -1169,6 +1169,15 @@
     "status": "approved",
     "topic": "How a car reverse parking sensor beeps faster as you get closer",
     "job": "20261217-010402",
-    "postAt": "2026-12-18T19:00"
+    "postAt": "2026-12-18T17:00"
+  },
+  {
+    "id": "vZEvdza9nvM",
+    "meta": "channel/videos/td3-pulse-sensor-green-light.json",
+    "date": "2026-12-17",
+    "status": "approved",
+    "topic": "Why a cheap smartwatch still reads heartbeat on dark skin",
+    "job": "20261217-212722",
+    "postAt": "2026-12-19T17:00"
   }
 ]
