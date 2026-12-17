@@ -13,3 +13,38 @@
   Smartwatch dil nahi sunti, sirf hari roshni dekhti hai 💚 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading piper-tts (33.2MiB)
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded piper-tts
+ Downloaded onnxruntime
+Installed 12 packages in 18ms
+[0;93m2026-12-17 21:30:46.492301529 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.91s  स्मार्टवॉच दिल नहीं सुनती, सिर्फ़ हरी रोशनी का खेल है
+  a2    3.14s  यह पल्स सेंसर है, करंट चार मिलीएम्प से कम
+  a3    3.29s  पीछे हरी एल ई डी, पाँच सौ पैंसठ नैनोमीटर
+  a4    3.92s  मेलैनिन हरी रोशनी सोखता है, आधे से कम गुज़रती है
+  a5    4.29s  नीचे ए पी डी एस नौ शून्य शून्य आठ, लाइट सेंसर
+  a6    3.18s  पीछे सर्किट छोटे सिग्नल को बड़ा, साफ़ करता है
+  b1    2.60s  एल ई डी की हरी रोशनी उँगली में जाती है
+  b2    2.76s  हर धड़कन पर लौटती रोशनी कम-ज़्यादा होती है
+  b3    2.52s  एस पिन पर वोल्टेज ऊपर-नीचे लहराता है
+  b4    3.64s  ख़ून हरी रोशनी सोखता है, बाकी वापस लौटती है
+  b5    3.15s  वेव थ्रेशोल्ड पार करे तो बीट; थ्रेशोल्ड ट्यून करो
+  b6    2.23s  साठ हज़ार भाग दस बीट का औसत
+  c1    3.18s  गहरी त्वचा में सिग्नल कमज़ोर, पर शून्य नहीं
+  c2    3.70s  स्मार्टवॉच, ऑक्सीमीटर और अरड्वीनो हार्ट रेट प्रोजेक्ट में
+  c3    2.94s  दौड़ने की हलचल और पसीना रीडिंग बिगाड़ते हैं
+  c4    3.48s  सेंसर पर हल्का दबाव रखो, ज़्यादा दबाया तो शून्य
+  c5    3.15s  सेव करो, और बताओ कौन-सा सेंसर अगला खोलें?
+  voice (Piper pratham, local) 55.1s at length 1.05
+
+== 3D model + drawings (render tools)
