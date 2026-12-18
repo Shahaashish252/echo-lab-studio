@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-17T21:27",
+  "updated": "2026-12-18T14:31",
   "videos": 59,
-  "summary": "Instagram is where most of the recent videos got seen, with the best ones reaching 1,000+ people, while YouTube Shorts mostly gets under 50 views. The earlier YouTube-only videos (October) did best on YouTube, with a few reaching 500-700 views, mostly on relatable everyday-tech questions like clap switch, PIR motion sensor and gyro robot. Likes, saves and shares are very low everywhere, and the best share count came from the UV sensor 'sunburn in clouds' video, so surprising myth-busting facts are what people pass on.",
-  "winningPattern": "A 'X doesn't do the obvious thing, it only does Y' myth-bust about one sensor, with a surprising everyday fact (sunburn on cloudy days, breathalyzer, joystick with just 2 resistors, gyro measures speed not angle). Short Hinglish title with a single emoji and #shorts, posted on Instagram Reels first (700-1,200 views, 20+ likes) and on YouTube only when the topic is a relatable everyday device (clap switch, motion sensor, robot falling without gyro).",
+  "summary": "Instagram is where most recent videos get views (300 to 1,200 each), but almost nobody likes, shares or saves them, so the reach is shallow. YouTube had a few real hits in October and November (PIR sensor 594, Gyro robot 682, Clap switch 598 and 519 views), and these were curiosity or everyday-scenario hooks. The newest 'X doesn't do Y, only does Z' titles get almost no YouTube views, and many topics repeat (UV, breathalyzer, clap switch, IR, DHT11).",
+  "winningPattern": "Best YouTube videos: a familiar sensor or everyday gadget (PIR, gyro robot, clap switch) with a surprising myth-busting or consequence hook in conversational Hindi ('Aapko Dekhta Nahi!', 'Robot Turant Gir Jaata', 'Seeti Bhi Chala Deti Hai, Kyun?'), often with a question or 'why' angle. Best Instagram videos: the 'X nahi, sirf Y' contrast hook on relatable topics (UV in clouds, breathalyzer, gyro, joystick), where UV got the most shares (33) and breathalyzer and joystick got the most likes. Instagram rewards the contrast format, YouTube rewards the curiosity or what-if format.",
   "doMore": [
-    "Keep the 'sensor doesn't do A, only does B' title format, but pair it with a daily-life scenario (sunburn, alcohol test, joystick) in the first line.",
-    "Post every Short to both Instagram and YouTube, since YouTube has had no Instagram-style reach for the recent batch.",
-    "Revisit topics that worked on one platform with a fresh hook: clap switch, PIR sensor and gyro robot for YouTube, UV, breathalyzer and joystick for Instagram.",
-    "End each video with a question or a 'send this to a friend who...' line to lift shares and saves, which are nearly zero.",
-    "Show a quick visible demo or 'what would break' moment in the first 2 seconds, like the robot falling or the sunburn under clouds."
+    "Post each topic on both platforms with a platform-fit title: 'X nahi, sirf Y' for Instagram, a 'why/what-if' question or consequence for YouTube",
+    "Use the UV, cloud and sunburn style: a relatable daily-life surprise that makes people share, and end with a line like 'Send this to a friend who thinks...'",
+    "Build hooks around a failure or a surprising trigger (robot falls, clap switch fooled by a whistle, sensor tricked by a blanket)",
+    "Make a short follow-up series on the winners (PIR tricks, gyro robot, clap switch) since the audience clearly likes them",
+    "Add a clear save or share prompt in the last second, since saves and shares are the weakest numbers"
   ],
   "stopDoing": [
-    "Stop posting near-duplicate topics within weeks (three breathalyzer, UV, gyro and clap switch versions split the audience and the later copies did worse).",
-    "Stop plain 'X kaise kaam karta hai? 🤔' titles with no surprise, since those got under 35 views.",
-    "Stop making niche component videos (CO2, TDS, geophone, weighing machine) unless the hook is a strong everyday surprise."
+    "Re-making the same topic (breathalyzer, UV, DHT11, IR, clap switch) in several near-identical videos",
+    "Using the same 'X nahi, sirf Y' title on YouTube, where it gets almost no views",
+    "Publishing dry explainer titles like 'Kaise kaam karta hai?' with no surprising hook or stake"
   ],
   "nextTopics": [
-    "Why a cheap smartwatch still reads heartbeat on dark skin",
-    "Fingerprint scanner doesn't see your finger",
-    "Remote control with phone camera trick",
-    "Power bank cuts charging by itself",
-    "Car reverse parking beeper"
+    "Why a robot without an IR sensor crashes",
+    "Fooling a PIR sensor with glass",
+    "Why a smoke alarm goes off from a steamy shower",
+    "Fingerprint scanner fooled by dirty or wet fingers",
+    "Why your phone screen turns off in a pocket"
   ],
   "bestTimes": {
     "times": [
-      "17:00",
-      "22:00"
+      "19:00",
+      "12:00"
     ],
     "reason": "from our own posts: these hours averaged the most views (58 posts)"
   }

@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Why a robot without an IR sensor crashes",
+      "hook": "Is robot ko deewar dikhi hi nahi, aur ye gira!"
+    },
+    {
+      "topic": "Fooling a PIR sensor with glass",
+      "hook": "Sheeshe ke peeche chhupo, motion sensor ko pata nahi chalega!"
+    },
+    {
+      "topic": "Why a smoke alarm goes off from a steamy shower",
+      "hook": "Nahane se smoke alarm kyun baj jaata hai?"
+    },
+    {
+      "topic": "Fingerprint scanner fooled by dirty or wet fingers",
+      "hook": "Geele haath se fingerprint lock kyun nahi khulta?"
+    },
+    {
+      "topic": "Why your phone screen turns off in a pocket",
+      "hook": "Jeb mein phone ki screen khud band kyun hoti hai?"
+    },
+    {
       "topic": "Power bank cuts charging by itself",
       "hook": "Power bank ko pata kaise chalta hai ki phone full hai?",
       "module": ""
