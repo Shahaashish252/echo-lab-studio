@@ -1166,10 +1166,16 @@
     "id": "tUX0SS6B8dY",
     "meta": "channel/videos/td3-parking-sensor-beep-kaise.json",
     "date": "2026-12-17",
-    "status": "approved",
+    "status": "published",
     "topic": "How a car reverse parking sensor beeps faster as you get closer",
     "job": "20261217-010402",
-    "postAt": "2026-12-18T19:00"
+    "postAt": "2026-12-18T19:00",
+    "published": {
+      "youtube": "2026-12-18",
+      "instagram": "https://www.instagram.com/reel/DhF6n4PzwCX/",
+      "facebook": "https://www.facebook.com/reel/28511424105200367/"
+    },
+    "postedAt": "2026-12-18T19:31"
   },
   {
     "id": "vZEvdza9nvM",
