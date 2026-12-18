@@ -1184,6 +1184,15 @@
     "status": "approved",
     "topic": "Why a cheap smartwatch still reads heartbeat on dark skin",
     "job": "20261217-212722",
-    "postAt": "2026-12-19T19:00"
+    "postAt": "2026-12-19T17:00"
+  },
+  {
+    "id": "VDfkZfPzCS8",
+    "meta": "channel/videos/td3-ttp223-touch-sensor-body-c.json",
+    "date": "2026-12-18",
+    "status": "approved",
+    "topic": "Touch sensor TTP223 and body capacitance",
+    "job": "20261218-212445",
+    "postAt": "2026-12-20T17:00"
   }
 ]

@@ -1,0 +1,46 @@
+{
+  "file": "out/auto/ttp223-touch-sensor-body-c.mp4",
+  "title": "Touch sensor press nahi, body ki capacitance pakadta hai ⚡ #shorts",
+  "description": "Touch sensor ungli nahi, aapki body ki bijli pakadta hai!\nTTP223 ke andar kya hota hai, aaj dekhenge.\n⚡ Body capacitance 100–200 pF\n🔧 Copper pad + 1 channel IC\n📏 Supply 2.0–5.5 V\n💧 Paani aur mota cover problem karte hain\nSubscribe karo Echo Lab 3D ke liye!\n#shorts #TTP223 #touchsensor #arduino #electronics #diy #makers #echolab3d\n\nSources:\nhttps://components101.com/ics/ttp223-single-channel-touch-detector-ic\nhttps://robocraze.com/blogs/post/ttp223-touch-sensor-arduino-guide\nhttps://www.elektormagazine.com/articles/how-do-capacitive-touch-sensors-work\nhttps://onlinedocs.microchip.com/oxy/GUID-A8A0085D-58D1-4E41-A07D-B93BFDE11AFE-en-US-4/GUID-057D7429-BF1E-4084-A4BA-296ABD29CE00.html",
+  "sources": [
+    "https://components101.com/ics/ttp223-single-channel-touch-detector-ic",
+    "https://robocraze.com/blogs/post/ttp223-touch-sensor-arduino-guide",
+    "https://www.elektormagazine.com/articles/how-do-capacitive-touch-sensors-work",
+    "https://onlinedocs.microchip.com/oxy/GUID-A8A0085D-58D1-4E41-A07D-B93BFDE11AFE-en-US-4/GUID-057D7429-BF1E-4084-A4BA-296ABD29CE00.html",
+    "https://www.allaboutcircuits.com/technical-articles/introduction-to-capacitive-touch-sensing/",
+    "https://www.datasheetcafe.com/ttp223-pdf-22483/",
+    "https://hackaday.io/project/207094-all-about-ttp223-capacitive-touch-sensor",
+    "https://en.wikipedia.org/wiki/Capacitive_sensing"
+  ],
+  "tags": [
+    "TTP223 kaise kaam karta hai",
+    "touch sensor kaise kaam karta hai",
+    "capacitive touch sensor",
+    "body capacitance",
+    "TTP223 arduino",
+    "touch sensor hindi",
+    "TTP223 toggle mode",
+    "capacitive sensing explained",
+    "electronics for students",
+    "arduino sensors hindi",
+    "touch sensor through glass",
+    "TTP223 sensitivity",
+    "DIY touch switch",
+    "echo lab 3d"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Sensor ungli nahi, body ki bijli pakadta ⚡",
+  "format": "teardown3",
+  "captions": "out/auto/ttp223-touch-sensor-body-c.srt",
+  "social": {
+    "instagram": "Touch sensor press nahi, aapki body ki bijli pakadta hai ⚡\nPad sirf copper trace hai, koi button nahi.\nUngli se capacitance judti hai, aur output flip ho jata hai.\nProject ke liye Save karo 📌\nComment mein batao agla sensor kaunsa dikhayein?\n#TTP223 #touchsensor #arduino #electronics #echolab3d",
+    "tiktok": "Touch sensor ungli nahi, body ki bijli pakadta hai ⚡ #TTP223 #touchsensor #arduino #electronics #echolab3d"
+  }
+}
