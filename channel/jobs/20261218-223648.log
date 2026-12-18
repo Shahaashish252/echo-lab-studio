@@ -11,3 +11,38 @@
   Rain sensor paani peeta hai kya? 🌧️ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.0MiB)
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded onnxruntime
+ Downloaded numpy
+ Downloaded piper-tts
+Installed 12 packages in 20ms
+[0;93m2026-12-18 22:38:50.881662381 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.63s  रेन सेंसर पानी नहीं, सिर्फ एक शॉर्ट सर्किट पकड़ता है!
+  a2    3.26s  ये रेन ड्रॉप सेंसर है, पाँच वोल्ट पर चलता है।
+  a3    3.37s  ये तांबे की खुली पटरियाँ हैं, कोई चलता पुर्जा नहीं।
+  a4    2.86s  सूखे में पटरियों के बीच खुला सर्किट रहता है।
+  a5    4.09s  यहाँ एल एम तीन नौ तीन कंपैरेटर और पोटेंशियोमीटर है।
+  a6    2.97s  पीछे कंट्रोल बोर्ड रेजिस्टेंस को वोल्टेज बनाता है।
+  b1    2.70s  बूंद गिरी, तो पास की पटरियाँ जुड़ गईं।
+  b2    3.31s  पानी बढ़ा, रेजिस्टेंस घटा, ए ओ वोल्टेज गिरा।
+  b3    2.59s  सूखे में डी ओ हाई, गीले में लो।
+  b4    3.79s  पानी करंट ले जाता है, इसलिए पैड रेजिस्टर बन जाता है।
+  b5    3.07s  थ्रेशोल्ड पार होते ही डी ओ लो, एल ई डी जले।
+  b6    3.26s  एक हज़ार सत्रह सूखा, दो सौ पच्चीस गीला।
+  c1    2.43s  तीन पॉइंट तीन से पाँच वोल्ट पर चलाओ।
+  c2    3.37s  कार वाइपर, खेती और होम ऑटोमेशन में काम आता है।
+  c3    2.83s  तांबा गलता है, और मॉड्यूल भीगे तो खराब।
+  c4    2.78s  पावर हमेशा मत दो, पढ़ते वक्त ही दो।
+  c5    4.01s  Us dost ko bhejo jo Arduino banata hai, aur save karo!
+  voice (Piper pratham, local) 54.3s at length 1.05
+
+== 3D model + drawings (render tools)
