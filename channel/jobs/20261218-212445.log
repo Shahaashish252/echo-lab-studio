@@ -13,3 +13,37 @@
   Touch sensor press nahi, body ki capacitance pakadta hai ⚡ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 43ms
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.13s  टच सेंसर उंगली नहीं, बॉडी की बिजली पकड़ता है
+  a2    4.09s  यह टी टी पी दो सौ तेईस है, एक चैनल का टच आई सी
+  a3    1.66s  पैड बस तांबे की ट्रेस है
+  a4    3.25s  आपकी बॉडी की कैपेसिटेंस सौ से दो सौ पिको फैरड
+  a5    3.40s  दूसरा हिस्सा आई सी, लगातार कैपेसिटेंस नापता है
+  a6    2.25s  पीछे ए बी पैड मोड सेट करते हैं
+  b1    3.01s  उंगली पैड के पास आए, पतले काँच के पार भी
+  b2    3.57s  उंगली की कैपेसिटेंस जुड़ती है, कुल कैपेसिटेंस बढ़ती है
+  b3    3.40s  आउटपुट हाई, लो पावर में दो सौ बीस मिलीसेकंड
+  b4    3.37s  बॉडी ग्राउंड से जुड़कर सेंसर की कैपेसिटेंस बढ़ाती है
+  b5    3.64s  पैरेलल कैपेसिटर जुड़ते हैं: कुल बराबर सेंसर प्लस उंगली
+  b6    3.02s  मान लो सौ पिको फैरड, तो सेंसर प्लस सौ
+  c1    2.52s  सप्लाई दो से पाँच पॉइंट पाँच वोल्ट
+  c2    3.62s  अप्लायंस, कार कंट्रोल, और मैकेनिकल बटन की जगह
+  c3    3.14s  मोटा कवर या पानी, दोनों इसे गड़बड़ करते हैं
+  c4    4.05s  सेंसिटिविटी घटानी हो, तो शून्य से पचास पिको फैरड जोड़ो
+  c5    3.35s  सेव करो, और कमेंट में बताओ अगला कौन सा सेंसर
+  voice (Piper pratham, local) 54.5s at length 1.05
+
+== 3D model + drawings (render tools)
