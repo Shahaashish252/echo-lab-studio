@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Potentiometer / volume knob",
+      "hook": "Volume knob awaaz nahi badalta, sirf resistance ghumata hai"
+    },
+    {
+      "topic": "Light sensor LDR",
+      "hook": "LDR roshni nahi dekhta, sirf resistance badalta hai"
+    },
+    {
+      "topic": "Fingerprint scanner",
+      "hook": "Fingerprint scanner ungli nahi dekhta, sirf ridges ka photo leta hai"
+    },
+    {
+      "topic": "Accelerometer in step counter",
+      "hook": "Pedometer kadam nahi ginta, sirf jhatke pakadta hai"
+    },
+    {
+      "topic": "Wireless charger",
+      "hook": "Wireless charger hawa se nahi, sirf magnetic field se charge karta hai"
+    },
+    {
       "topic": "Power bank cuts charging by itself",
       "hook": "Power bank ko pata kaise chalta hai ki phone full hai?",
       "module": ""

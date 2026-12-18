@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T21:24",
+  "updated": "2026-12-18T22:21",
   "videos": 60,
-  "summary": "Instagram is now the stronger platform: the newer videos get roughly 150 to 1,200 views each there, while the same style on YouTube Shorts gets almost nothing (under 50 views). The older YouTube-only videos from October and early November (PIR sensor, robot gyro, clap switch) got 500 to 700 views, but YouTube has since dried up. The best Instagram videos are short 'X doesn't do what you think, it only does Y' myth-busters about familiar sensors, and the ones that people share and save are the strongest.",
-  "winningPattern": "A familiar sensor or everyday gadget (UV sensor, breathalyzer, gyro, joystick, compass) with a myth-busting title in the form '[Thing] doesn't do [obvious thing], it only does [surprising simple thing]'. Titles are short Hinglish with one emoji, and the reveal is a simple physical cause (2 resistors, a magnetic field, speed not angle). Posted on Instagram, where these get 900 to 1,200 views. The UV 'cloudy day sunburn' video is the best because it ties to a real-life experience and got 33 shares, so a relatable 'why does this happen to me' angle drives sharing.",
+  "summary": "Instagram is now the main source of reach: the newer videos get roughly 150-1,200 views each there, while YouTube gives most videos under 50 views. The earlier October clips did best on YouTube (up to ~680 views), but YouTube has faded since. The best Instagram clips use a 'X doesn't do the obvious thing, it only does Y' hook on a familiar everyday sensor, and they get likes and shares. Videos with weak, generic or very specific-module titles get almost nothing.",
+  "winningPattern": "Hindi explainer on a familiar sensor or gadget (UV, breathalyzer, gyro, joystick, compass), posted on Instagram. The title is a myth-bust: 'X doesn't do [obvious thing], it only does [surprising simple thing]', often with 'nahi... sirf...' and a single emoji. Top clips (UV sunburn in clouds, joystick with 2 resistors, gyro speed vs angle) run 1,000+ views with the most shares and saves. On YouTube, curiosity titles about a relatable device that fails or misleads (Clap switch, PIR, robot falling without gyro) reached 500-700 views.",
   "doMore": [
-    "Post the myth-buster 'X doesn't do A, it only does B' format on Instagram first, since that is where the views are",
-    "Pick everyday situations people have lived through (sunburn on a cloudy day, phone screen turning off) because those get shared",
-    "Make a follow-up to the winners: UV sensor, breathalyzer, gyro, joystick and compass each did well, so cover related sensors in the same style",
-    "Reuse the old YouTube hits (PIR, clap switch, robot gyro) as Reels, since they were never posted on Instagram",
-    "End with a line that makes people want to send the video to a friend or save it for a project"
+    "Lead with a myth-bust title: 'X nahi karta, sirf Y karta hai' on a sensor people already know",
+    "Post on Instagram first, since it gives 10-30x the views of YouTube for this format",
+    "Open with a surprising visual or claim in the first second, such as the cloudy-day sunburn or a joystick with just 2 resistors",
+    "End with a share or save reason, like a 'send this to a friend who builds Arduino' prompt, since shares and saves drive the best results",
+    "Make follow-ups on winners: the same topic with a fresh angle (UV, gyro, breathalyzer, clap switch) and test them on YouTube too"
   ],
   "stopDoing": [
-    "Question-only titles like 'Kaise Kaam Karta Hai? 🤔', which got very few views",
-    "Repeating the same topic many times in a row (several breathalyzer, UV, clap switch and IR videos), which splits the audience",
-    "Expecting YouTube Shorts to carry the new videos without changing the hook or format"
+    "Stop re-posting near-duplicate topics (breathalyzer x2, UV x2, clap switch x3) without a new angle",
+    "Stop generic 'Kaise kaam karta hai? 🤔' titles and niche module-code titles (KY-038, FC-51), which got almost no reach",
+    "Stop posting only to one platform per video: the October clips never reached Instagram and the December clips barely reached YouTube"
   ],
   "nextTopics": [
-    "PIR motion sensor reposted as a Reel",
-    "Why a phone screen turns off at your ear (proximity sensor)",
-    "Smoke detector",
-    "Accelerometer in a step counter",
-    "Ultrasonic sensor"
+    "Potentiometer / volume knob",
+    "Light sensor LDR",
+    "Fingerprint scanner",
+    "Accelerometer in step counter",
+    "Wireless charger"
   ],
   "bestTimes": {
     "times": [
