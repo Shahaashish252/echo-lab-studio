@@ -177,6 +177,43 @@ def too_similar(topic: str, others: list) -> bool:
     return any(a and len(a & _words(o)) / max(1, min(len(a), len(_words(o)))) >= 0.5 for o in others)
 
 
+def recent_ideas(days: int = 60) -> list:
+    """What we posted in the last `days` days: topics from uploads plus the Instagram titles (the same idea in other words)."""
+    cut = (datetime.now() - timedelta(days=days)).strftime("%Y-%m-%d")
+    out = [u.get("topic", "") for u in uploads() if (u.get("date") or "") >= cut and u.get("status") in ("published", "approved")]
+    ig = (read(HERE / "analytics" / "latest.json", {}) or {}).get("instagram", {}) or {}
+    out += [p.get("title", "")[:80] for p in ig.get("posts", []) if str(p.get("published", ""))[:10] >= cut]
+    return [o for o in out if o]
+
+
+def drop_repeats(cands: list) -> list:
+    """Keep only candidates that are not the same device or the same idea/angle as something from the last 60 days.
+    (2026-12-18 analysis: parking x3, UV x2, breathalyzer x2, clap switch x3 all fell to ~120-340 views.)"""
+    todo = [q for q in cands if "fresh60" not in q]
+    if todo:
+        past = recent_ideas(60)
+        try:
+            verdict = ai_json(
+                "We post short sensor explainers. Videos from the last 60 days:\n" + json.dumps(past, ensure_ascii=False) +
+                "\n\nCandidates:\n" + json.dumps([q["topic"] for q in todo], ensure_ascii=False) +
+                "\n\nA candidate is a REPEAT if it shows the same everyday device or product (e.g. car parking sensor, sunburn/UV, "
+                "breathalyzer, clap switch) or the same surprising fact as any past video, even in other words. "
+                'Reply with ONLY a JSON array of booleans, one per candidate, true = repeat.')
+            for q, rep_ in zip(todo, verdict):
+                q["fresh60"] = not bool(rep_)
+        except Exception as e:  # noqa: BLE001
+            print(f"  repeat check unavailable ({e}); using the word check only")
+            for q in todo:
+                q["fresh60"] = not too_similar(q["topic"], past)
+    return [q for q in cands if q.get("fresh60")]
+
+
+OWNED = r"phone|mobile|smartwatch|watch|earphone|earbud|headphone|controller|joystick|game|remote|tv|laptop|mouse|keyboard|charger|power ?bank|" \
+        r"fridge|microwave|kitchen|mixer|induction|geyser|fan|ac\b|cooler|bike|scooter|car\b|helmet|toy|drone|robot|camera|speaker|torch|lock|door ?bell|" \
+        r"fitness|step|heart|thermometer|scale|weighing|bulb|light|switch|calculator|card|pen|knob|volume"
+ABSTRACT = r"humidity|thermistor|encoder|lighter|tank|parking|industrial|factory|soil|pressure transducer|ky-|fc-|mq-|module code"
+
+
 def next_topic() -> dict:
     t = read(TOPICS, {"queue": [], "done": []})
     # drop queued topics that repeat something already made or queued before them
@@ -194,13 +231,15 @@ def next_topic() -> dict:
         """studio: a topic with a module, a different sensor from the last two videos when possible"""
         classify_topics(t["queue"])
         write(TOPICS, t)
-        fits = [q for q in t["queue"] if studio_module(q)]
+        fits = drop_repeats([q for q in t["queue"] if studio_module(q)])
+        t["queue"] = [q for q in t["queue"] if q.get("fresh60", True)]   # repeats leave the queue for good
         recent = recent_modules(14 if schedule().get("format") == "teardown3" else 2)   # teardown3: no sensor twice in 2 weeks
         fresh = [q for q in fits if q["module"] not in recent]
         # the analysis (2026-11-04): robot / Arduino-project topics win, public-place gadgets (lift, mall, tap) lose
-        def appeal(q):
+        def appeal(q):   # 2026-12-18: objects people own (joystick 1,208 views, gyro 1,197, compass 933) win; abstract parts lose
             x = q["topic"].lower()
-            return (-1 if re.search(r"robot|arduino|project|build|banao|diy", x) else 0) + (1 if re.search(r"lift|elevator|mall|tap|street|public", x) else 0)
+            return (-2 if re.search(OWNED, x) else 0) + (-1 if re.search(r"robot|arduino|project|build|banao|diy", x) else 0) \
+                + (2 if re.search(ABSTRACT, x) else 0) + (1 if re.search(r"lift|elevator|mall|tap|street|public", x) else 0)
         fresh.sort(key=appeal)
         fits.sort(key=appeal)
         return (fresh or fits or [None])[0], len(fresh)
@@ -213,7 +252,12 @@ def next_topic() -> dict:
         # top up the queue with fresh ideas that fit the channel and haven't been done,
         # steered by what has actually performed (saved by the dashboard)
         perf = read(HERE / "analytics" / "videos.json", [])
+        igp = ((read(HERE / "analytics" / "latest.json", {}) or {}).get("instagram", {}) or {}).get("posts", [])
         perf_txt = ""
+        if igp:   # Instagram is where the audience is (10-30x YouTube): steer by it
+            perf_txt += ("Our Instagram Reels, best first (title / views / saves / shares): "
+                         + json.dumps([[p.get("title", "")[:60], p.get("views", 0), p.get("saved", 0), p.get("shares", 0)]
+                                       for p in sorted(igp, key=lambda p: -(p.get("views") or 0))[:25]], ensure_ascii=False) + "\n")
         if perf:
             ranked = sorted(perf, key=lambda v: v.get("views", 0), reverse=True)
             perf_txt = ("Our videos so far, best first (title / views / likes / comments): "
@@ -235,7 +279,13 @@ def next_topic() -> dict:
                   ", and the topics must be SPREAD EVENLY over all of them (at least 2 per module")
                + (f"; do NOT use these recently used modules: {recent}" if recent else "") + ("" if many else ")") + ":\n"
                + "\n".join(f"- {k}: {v}" for k, v in mods.items()) + "\n" if studio else "") +
+            "THE OBJECT RULE (most important): every topic is about an EVERYDAY OBJECT the viewer owns or touches daily - phone, "
+            "smartwatch, earphones, game controller, TV remote, laptop, charger, kitchen appliance, fan, geyser, bike, car, helmet, toy, "
+            "door lock, bulb - with the sensor/module hidden inside it. Title it by the object, not the part code (no 'KY-038', 'FC-51', "
+            "'encoder', 'thermistor'). The hook is a myth-flip about the object with a visible surprise you could film in one second "
+            "(e.g. 'Joystick mein camera nahi, sirf 2 resistor!', 'Magnet paas laao, compass pagal!').\n"
             f"Already done or queued (don't repeat): {json.dumps(t['done'] + [q['topic'] for q in t['queue']])}\n"
+            f"Posted in the last 60 days (do not repeat the same device OR the same surprising fact): {json.dumps(recent_ideas(60), ensure_ascii=False)}\n"
             'Every topic must be clearly DIFFERENT from all of those (not the same device in other words). Prefer everyday '
             '"why does this happen?" mysteries people search for (our best: PIR motion sensor 534 views, street light 355).\n'
             'Reply with ONLY a JSON array of {"topic": "short topic", "hook": "the first line on screen, max 12 words, '

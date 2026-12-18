@@ -123,19 +123,22 @@ Write a ~55 second vertical explainer (YouTube Short / Instagram Reel) about: "{
 The sensor module shown in 3D is: {module} (kind "{kind}"). Channel: Echo Lab 3D, Hindi narration for Indian students and makers.
 
 The film has three acts in fixed visual styles; you write the words and pick from fixed options.
-Act A (3D teardown of the module, lines a1-a6): a1 = the hook, a MYTH-FLIP about the module/gadget ("X doesn't see, it only hears!"),
+Act A (3D teardown of the module, lines a1-a6): a1 = the hook, a MYTH-FLIP about the EVERYDAY OBJECT the viewer owns (not the part
+code): "<object> mein <obvious thing> nahi, sirf <surprising simple thing>!" - it must land in the first second, so make it short and visual,
 a2 = what the module is + one headline spec, a3 = the main sensing part (camera dives into it), a4 = one surprising fact about that part,
 a5 = the second part (second sensor element, or the comparator chip/pot), a6 = what is on the back / what the chip does.
 Act B (blueprint drawing, lines b1-b6): b1-b3 = the signal, step by step (one row of a signal diagram per line),
 b4 = the physics in one sentence (drawn as a cause -> effect sketch), b5 = the rule/formula/threshold, b6 = a worked example with a number.
 Act C (isometric infographic, lines c1-c5): c1 = range / limits in numbers, c2 = three real uses, c3 = two things that break it,
-c4 = one practical tip with a number, c5 = call to action ("Save karo..., comment mein batao ...").
+c4 = one practical tip with a number, c5 = a SHARE prompt that names who to send it to, plus save ("Us dost ko bhejo jo
+Arduino banata hai, aur save karo!" / "Ghar wale ko dikhao jo ye roz use karte hain!") - shares are what grow the channel.
 
 Reply with ONLY a JSON object:
 {{
  "title": "short English file title, max 28 chars",
  "moduleName": "module name as printed, e.g. HC-SR04",
  "lines": [17 objects in order a1..a6, b1..b6, c1..c5: {{"id": "a1", "say": "{say_rule}", "sub": "{sub_rule}"}}],
+ "hook": "2-5 word on-screen hook for the first second, Roman Hinglish, the surprising word in *stars* (e.g. 'Camera *nahi*, sirf resistor!')",
  "A": {{"note": "short caps note for the top of the screen, e.g. HC-SR04 · 3D MODEL", "stop1": {{"name": "label for a3 (max 18 chars)", "spec": "one number or fact, max 18 chars"}},
         "stop1b": {{"name": "label for a4 (max 18 chars)", "spec": ""}}, "stop2": {{"name": "label for a5 (max 18 chars)", "spec": "max 18 chars"}}}},
  "B": {{"fig1": "{module}, upar se", "fig2": "TIMING or SIGNAL or OUTPUT (2 words max)", "fig3": "1-2 word title for the physics sketch",
@@ -149,8 +152,8 @@ Reply with ONLY a JSON object:
         "limits": [2 objects {{"prop": "one of: {props}", "label": "max 14 chars", "sub": "max 18 chars"}}],
         "iso": {{"count": 3-6, "prop": "sensor or a prop name", "label": "the tip in max 14 chars, e.g. 60 ms", "sub": "max 20 chars", "gap": true or false}},
         "card": {{"tagline": "Kholke Dekho", "lines": [3 summary lines of key numbers, max 26 chars each, e.g. "5 V · 15 mA · 40 kHz"]}}}},
- "youtube": {{"title": "Hinglish Shorts title, max 70 chars, a myth-flip, one emoji, ends with #shorts", "description": "2 lines hook + 4 lines with emojis + subscribe line + 6-8 hashtags incl. #shorts", "tags": ["10-15 search phrases"]}},
- "social": {{"instagram": "Reel caption: scroll-stopping first line with one emoji, 3-4 short lines, a save prompt, a comment question, then exactly 5 hashtags", "tiktok": "short caption with 5 hashtags"}}
+ "youtube": {{"title": "YouTube-only title: a SHORT curiosity QUESTION about the everyday object, max 50 chars before #shorts, worded differently from the Instagram caption (e.g. 'Joystick ke andar camera hai kya? 🕹️ #shorts'); this style reached 500-700 views on our YouTube", "description": "2 lines hook + 4 lines with emojis + subscribe line + 6-8 hashtags incl. #shorts", "tags": ["10-15 search phrases"]}},
+ "social": {{"instagram": "Reel caption: first line = the myth-flip about the object with one emoji, 3-4 short lines, then a SHARE line naming who to send it to (e.g. 'Ye us dost ko bhejo jo robot banata hai 🤖'), a save prompt, a comment question, then exactly 5 hashtags", "tiktok": "short caption with 5 hashtags"}}
 }}
 
 Rules:
@@ -342,6 +345,7 @@ def main():
         step("storyboard (script from the research)")
         spec = write_spec(topic, kind, lang, res)
     spec["kind"] = kind if kind in KINDS else "generic"
+    spec.setdefault("hook", "")
     print(f"  {spec.get('youtube', {}).get('title') or spec.get('title')}")
 
     step("voice (local Hindi: Piper pratham)")

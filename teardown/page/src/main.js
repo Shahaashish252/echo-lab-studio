@@ -78,14 +78,17 @@ const stop2 = T2 ? { x: T2.x, y: T2.layers[T2.key].cy, z: T2.z, r: T2.r, layer: 
 const NL = Math.max(...MOD.towers.map((t) => t.layers.length));
 const upAt = (i, n) => T.open + (n - 1 - i) * .15, downAt = (i) => T.close + i * .15;
 const pop = (x) => 1 - Math.pow(1 - ss(x), 3);
-const layerE = (i, n, t) => pop(seg(t, upAt(i, n), upAt(i, n) + 1.5)) * (1 - eio(seg(t, downAt(i), downAt(i) + .55)));
+// first-second hook (2026-12-18): the parts already start to lift while the camera swoops in
+const tease = (i, n, t) => .35 * (i + 1) / n * pop(seg(t, .1, .9)) * (t < T.open + 1.6 ? 1 : 0);
+const layerE = (i, n, t) => Math.max(tease(i, n, t), pop(seg(t, upAt(i, n), upAt(i, n) + 1.5))) * (1 - eio(seg(t, downAt(i), downAt(i) + .55)));
 const floatAmt = (t) => (1 - seg(t, T.dive - .6, T.dive)) * seg(t, T.open + 1.6, T.open + 2.0) + seg(t, T.under - .2, T.under + .4) * (1 - seg(t, T.close - .4, T.close));
 function layerY(tw, i, t) { const e = layerE(i, tw.layers.length, t); return tw.spacing[i] * e + e * e * 1.1 * Math.sin(t * 2.2 + i * .7) * clamp(floatAmt(t)); }
 
 // ---------- camera keys (orbit form), from the module's size and the voice timings ----------
 const kc = (tw) => [tw.x, tw.layers[tw.key].cy + tw.spacing[tw.key], tw.z];
 const CAM = [
-  [0, 0, 82, S * 3.4, [0, 6, 0], 30, 0, 0],
+  [0, -60, 38, S * 3.9, [0, 6, 0], 30, 0, 0],
+  [Math.min(.9, T.open - .5), -12, 70, S * 3.2, [0, 6, 0], 30, 0, 0],
   [T.open - .2, 0, 80, S * 3.0, [0, 6, 0], 30, 0, 0],
   [T.open + 2.2, 30, 20, Math.max(HT * 3.6, S * 5.4), [0, HT / 2, 0], 30, 150, 40],
   [T.dive - .3, 4, 18, Math.max(HT * 3.5, S * 5.3), [0, HT / 2, 0], 30, 150, 40],

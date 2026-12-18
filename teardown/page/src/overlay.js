@@ -66,6 +66,18 @@ export function drawOverlay(t, cam, ctx) {
   g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); g.globalAlpha = 1;
   const { MOD, layerWorld, BP, ISO } = ctx, { T, LBL } = TL, A = SPEC.A || {};
   if (t < T.bpOnly) {
+    // the first-second hook: big pop-in text, the *starred* word in yellow
+    if (SPEC.hook && t < Math.max(1.8, TL.L.a1.t + TL.L.a1.d)) {
+      const a = Math.min(fade(t, 0, .12), 1 - fade(t, Math.max(1.8, TL.L.a1.t + TL.L.a1.d) - .25, .25)), sc = .7 + .3 * eo(seg(t, 0, .25));
+      const parts = SPEC.hook.split(/(\*[^*]+\*)/).filter(Boolean);
+      g.save(); g.globalAlpha = a; g.translate(W / 2, 420); g.scale(sc, sc);
+      let size = 112; g.font = `900 ${size}px ${SANS}`;
+      const plain = SPEC.hook.replace(/\*/g, ''); if (g.measureText(plain).width > W - 100) { size = Math.floor(size * (W - 100) / g.measureText(plain).width); g.font = `900 ${size}px ${SANS}`; }
+      let x = -g.measureText(plain).width / 2; g.textAlign = 'left'; g.lineJoin = 'round';
+      for (const p of parts) { const key = p.startsWith('*'), s = p.replace(/\*/g, ''); g.lineWidth = 14; g.strokeStyle = 'rgba(0,0,0,.85)'; g.strokeText(s, x, 0); g.fillStyle = key ? '#FFD23F' : '#ffffff'; g.fillText(s, x, 0); x += g.measureText(s).width; }
+      g.restore();
+      if (a > .99) texts.push({ id: 'hook', text: plain, x0: 40, y0: 300, x1: W - 40, y1: 450, pass: true });
+    }
     const note = A.note || `${MOD.cfg.name} · 3D MODEL`;
     { const a = Math.min(fade(t, LBL.note[0], .4), 1 - fade(t, LBL.note[1] - .4, .4));
       if (a > 0) { g.globalAlpha = a; g.font = `500 22px ${MONO}`; g.fillStyle = DIM; g.textAlign = 'center'; g.fillText(note.toUpperCase(), W / 2, 150); g.textAlign = 'left';
