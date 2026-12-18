@@ -1194,5 +1194,14 @@
     "topic": "Touch sensor TTP223 and body capacitance",
     "job": "20261218-212445",
     "postAt": "2026-12-20T17:00"
+  },
+  {
+    "id": "WbFCDQJSDcM",
+    "meta": "channel/videos/td3-rain-sensor-short-circuit.json",
+    "date": "2026-12-18",
+    "status": "approved",
+    "topic": "Why a rain sensor measures water without drinking it",
+    "job": "20261218-223648",
+    "postAt": "2026-12-21T17:00"
   }
 ]

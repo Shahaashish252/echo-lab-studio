@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-18T22:21",
+  "updated": "2026-12-18T22:36",
   "videos": 60,
-  "summary": "Instagram is now the main source of reach: the newer videos get roughly 150-1,200 views each there, while YouTube gives most videos under 50 views. The earlier October clips did best on YouTube (up to ~680 views), but YouTube has faded since. The best Instagram clips use a 'X doesn't do the obvious thing, it only does Y' hook on a familiar everyday sensor, and they get likes and shares. Videos with weak, generic or very specific-module titles get almost nothing.",
-  "winningPattern": "Hindi explainer on a familiar sensor or gadget (UV, breathalyzer, gyro, joystick, compass), posted on Instagram. The title is a myth-bust: 'X doesn't do [obvious thing], it only does [surprising simple thing]', often with 'nahi... sirf...' and a single emoji. Top clips (UV sunburn in clouds, joystick with 2 resistors, gyro speed vs angle) run 1,000+ views with the most shares and saves. On YouTube, curiosity titles about a relatable device that fails or misleads (Clap switch, PIR, robot falling without gyro) reached 500-700 views.",
+  "summary": "Instagram is where the newest videos get the most attention: roughly 1,000+ views on the best ones, while the same style on YouTube gets almost nothing (under 50 views). The best YouTube results came from older October videos (about 500-680 views) like PIR sensor, Gyro robot and Clap switch, and that traffic has not repeated since. Shares and saves are rare, so viewers watch but seldom pass videos on, except the UV sensor video, which got 33 shares.",
+  "winningPattern": "Myth-busting 'sensor doesn't do X, it only does Y' on a single familiar sensor (UV, breathalyzer, gyro, joystick, compass), posted on Instagram. The title is a short Hinglish contradiction with one emoji, and the topic ties to everyday life or surprise (sunburn in clouds, alcohol, a joystick with just 2 resistors). On YouTube, the best performers were curiosity or consequence hooks: 'Robot falls without a gyro', 'Clap switch responds to whistle too', 'Sensor can't see you, only feels heat'.",
   "doMore": [
-    "Lead with a myth-bust title: 'X nahi karta, sirf Y karta hai' on a sensor people already know",
-    "Post on Instagram first, since it gives 10-30x the views of YouTube for this format",
-    "Open with a surprising visual or claim in the first second, such as the cloudy-day sunburn or a joystick with just 2 resistors",
-    "End with a share or save reason, like a 'send this to a friend who builds Arduino' prompt, since shares and saves drive the best results",
-    "Make follow-ups on winners: the same topic with a fresh angle (UV, gyro, breathalyzer, clap switch) and test them on YouTube too"
+    "Lead with the everyday-life angle (sunburn, alcohol, phone, tank) and a bold 'X nahi, sirf Y' claim in the first line.",
+    "Make follow-ups to the winners: UV sensor part 2, breathalyzer, joystick, gyro and compass with a fresh angle each time.",
+    "End with a share trigger like 'Bhej do us dost ko jo sochta hai...' since shares signal the strongest interest (UV got 33).",
+    "Post to YouTube using the October style (consequence or 'what if it fails' hooks like the gyro robot and clap switch), and test them separately from the Instagram titles.",
+    "Retry strong topics under different titles (clap switch and PIR did well on YouTube) instead of publishing many near-duplicate videos on one sensor."
   ],
   "stopDoing": [
-    "Stop re-posting near-duplicate topics (breathalyzer x2, UV x2, clap switch x3) without a new angle",
-    "Stop generic 'Kaise kaam karta hai? 🤔' titles and niche module-code titles (KY-038, FC-51), which got almost no reach",
-    "Stop posting only to one platform per video: the October clips never reached Instagram and the December clips barely reached YouTube"
+    "Posting near-duplicate topics within days (UV x2, breathalyzer x2, DHT11 x2): the repeats get far fewer views than the first.",
+    "Generic 'Kaise kaam karta hai? 🤔' titles on low-interest items like taps, smoke alarms and doors: they stall at 10-30 views.",
+    "Cross-posting the same title to both platforms and expecting equal results; Instagram and YouTube respond to different hooks."
   ],
   "nextTopics": [
-    "Potentiometer / volume knob",
-    "Light sensor LDR",
-    "Fingerprint scanner",
-    "Accelerometer in step counter",
-    "Wireless charger"
+    "Why a Hall effect sensor works without touching",
+    "Why a fingerprint sensor reads a picture, not your finger",
+    "Why a smartwatch SpO2 can fail with a tattoo",
+    "Why a rain sensor measures water without drinking it",
+    "Why a potentiometer is just a resistor with a slider"
   ],
   "bestTimes": {
     "times": [

@@ -1,0 +1,40 @@
+{
+  "file": "out/auto/rain-sensor-short-circuit.mp4",
+  "title": "Rain sensor paani peeta hai kya? 🌧️ #shorts",
+  "description": "Rain sensor paani nahi napta! Ye sirf copper traces ka short circuit pakadta hai.\nJaaniye kaise ek boond khula circuit band kar deti hai.\n🌧️ Bare copper traces, no moving parts\n⚡ Paani se resistance girta hai, AO girta hai\n🔧 LM393 aur pot se DO LOW hota hai\n🛡️ Pad corrode hota hai, module waterproof nahi\nSubscribe karo Echo Lab 3D ko!\n#shorts #rainsensor #arduino #electronics #sensors #makers #echolab3d #hindi\n\nSources:\nhttps://lastminuteengineers.com/rain-sensor-arduino-tutorial\nhttps://docs.soldered.com/simple-sensor/simple-rain-sensor/simple-rain-sensor-how-it-works/\nhttps://arduinogetstarted.com/tutorials/arduino-rain-sensor\nhttps://components101.com/sensors/rain-drop-sensor-module",
+  "sources": [
+    "https://lastminuteengineers.com/rain-sensor-arduino-tutorial",
+    "https://docs.soldered.com/simple-sensor/simple-rain-sensor/simple-rain-sensor-how-it-works/",
+    "https://arduinogetstarted.com/tutorials/arduino-rain-sensor",
+    "https://components101.com/sensors/rain-drop-sensor-module"
+  ],
+  "tags": [
+    "rain sensor kaise kaam karta hai",
+    "rain drop sensor arduino",
+    "rain sensor hindi",
+    "rain sensor AO DO",
+    "LM393 comparator",
+    "rain sensor corrosion",
+    "arduino sensors hindi",
+    "rain sensor kya hai",
+    "rain sensor digital output low",
+    "electronics for students",
+    "arduino project ideas",
+    "echo lab 3d"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Rain sensor paani nahi, sirf short circuit!",
+  "format": "teardown3",
+  "captions": "out/auto/rain-sensor-short-circuit.srt",
+  "social": {
+    "instagram": "Rain sensor paani nahi, sirf short circuit pakadta hai! 🌧️\nCopper traces ke beech khula gap, boond se band.\nPaani badha, resistance ghata, AO gira.\nDO LOW matlab baarish.\nYe us dost ko bhejo jo Arduino banata hai 🔧\nSave karo! Aapko kya lagta tha, sensor paani peeta hai?\n#rainsensor #arduino #electronics #echolab3d #sensors",
+    "tiktok": "Rain sensor paani nahi, sirf short circuit pakadta hai! 🌧️ #rainsensor #arduino #electronics #sensors #echolab3d"
+  }
+}

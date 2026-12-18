@@ -1,24 +1,19 @@
 {
   "queue": [
     {
-      "topic": "Potentiometer / volume knob",
-      "hook": "Volume knob awaaz nahi badalta, sirf resistance ghumata hai"
+      "topic": "Why a Hall effect sensor works without touching",
+      "hook": "Ye sensor bina chhue magnet ko pehchan leta hai!",
+      "module": "hall"
     },
     {
-      "topic": "Light sensor LDR",
-      "hook": "LDR roshni nahi dekhta, sirf resistance badalta hai"
-    },
-    {
-      "topic": "Fingerprint scanner",
-      "hook": "Fingerprint scanner ungli nahi dekhta, sirf ridges ka photo leta hai"
-    },
-    {
-      "topic": "Accelerometer in step counter",
-      "hook": "Pedometer kadam nahi ginta, sirf jhatke pakadta hai"
+      "topic": "Why a smartwatch SpO2 can fail with a tattoo",
+      "hook": "Tattoo se smartwatch ka oxygen reading galat kyun aata hai?",
+      "module": "max30102"
     },
     {
       "topic": "Wireless charger",
-      "hook": "Wireless charger hawa se nahi, sirf magnetic field se charge karta hai"
+      "hook": "Wireless charger hawa se nahi, sirf magnetic field se charge karta hai",
+      "module": ""
     },
     {
       "topic": "Power bank cuts charging by itself",
@@ -49,11 +44,6 @@
       "topic": "Why cloudy days still burn you, with a simple UV demo",
       "hook": "Badal mein dhoop nahi dikhti, UV phir bhi aa jaata hai",
       "module": "uv_guva"
-    },
-    {
-      "topic": "Wireless charging with no wire",
-      "hook": "Wireless charger mein hawa nahi, sirf magnetic field chalta hai!",
-      "module": ""
     },
     {
       "topic": "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
@@ -205,6 +195,7 @@
     "Hall sensor in a phone flip cover",
     "How a car reverse parking sensor beeps faster as you get closer",
     "Why a cheap smartwatch still reads heartbeat on dark skin",
-    "Touch sensor TTP223 and body capacitance"
+    "Touch sensor TTP223 and body capacitance",
+    "Why a rain sensor measures water without drinking it"
   ]
 }

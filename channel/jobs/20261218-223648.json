@@ -4,7 +4,7 @@
   "hook": "Rain sensor paani nahi, sirf ek short circuit pakadta hai!",
   "lang": "hi",
   "started": "2026-12-18T22:36:48",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Why a rain sensor measures water without drinking it (open with this hook: \"Rain sensor paani nahi, sirf ek short circuit pakadta hai!\")\" (rain, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "rain"
+  "module": "rain",
+  "finished": "2026-12-18T22:56:46",
+  "uploadId": "WbFCDQJSDcM"
 }
