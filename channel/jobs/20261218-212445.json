@@ -1,0 +1,16 @@
+{
+  "id": "20261218-212445",
+  "topic": "Touch sensor TTP223 and body capacitance",
+  "hook": "Touch sensor ungli nahi, aapki body ki bijli pakadta hai ⚡",
+  "lang": "hi",
+  "started": "2026-12-18T21:24:45",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Touch sensor TTP223 and body capacitance (open with this hook: \"Touch sensor ungli nahi, aapki body ki bijli pakadta hai ⚡\")\" (touch, Claude)",
+      "at": "2026-12-18T21:24:45"
+    }
+  ],
+  "format": "teardown3",
+  "module": "touch"
+}
