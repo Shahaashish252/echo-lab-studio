@@ -1181,10 +1181,16 @@
     "id": "vZEvdza9nvM",
     "meta": "channel/videos/td3-pulse-sensor-green-light.json",
     "date": "2026-12-17",
-    "status": "approved",
+    "status": "published",
     "topic": "Why a cheap smartwatch still reads heartbeat on dark skin",
     "job": "20261217-212722",
-    "postAt": "2026-12-19T17:00"
+    "postAt": "2026-12-19T17:00",
+    "published": {
+      "youtube": "2026-12-19",
+      "instagram": "https://www.instagram.com/reel/DhIYQQKSWWF/",
+      "facebook": "https://www.facebook.com/reel/1904330304325655/"
+    },
+    "postedAt": "2026-12-19T18:28"
   },
   {
     "id": "VDfkZfPzCS8",
