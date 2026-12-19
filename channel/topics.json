@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Smartwatch heart rate without touching the heart",
+      "hook": "Smartwatch dil nahi sunti, sirf aapki khaal ka rang dekhti hai"
+    },
+    {
+      "topic": "Fingerprint scanner",
+      "hook": "Fingerprint sensor ungli ki photo nahi leta, sirf ubhaar naapta hai"
+    },
+    {
+      "topic": "Why a cheap multimeter reads wrong",
+      "hook": "Multimeter galat nahi, aap galat jagah naap rahe ho"
+    },
+    {
+      "topic": "Wireless charging",
+      "hook": "Wireless charger mein koi wireless nahi, bas ek chhupa magnet-coil hai"
+    },
+    {
       "topic": "Why a Hall effect sensor works without touching",
       "hook": "Ye sensor bina chhue magnet ko pehchan leta hai!",
       "module": "hall"

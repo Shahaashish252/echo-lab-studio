@@ -1,9 +1,18 @@
 {
-  "updated": "18 Dec 2026, 22:36",
+  "updated": "19 Dec 2026, 14:19",
   "youtube": {
     "subs": 9,
     "views": 5030,
     "videos": [
+      {
+        "title": "Rain sensor paani peeta hai kya? 🌧️ #shorts",
+        "id": "WbFCDQJSDcM",
+        "status": "private",
+        "published": "2026-12-18",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Touch sensor press nahi, body ki capacitance pakadta hai ⚡ #shorts",
         "id": "VDfkZfPzCS8",
@@ -18,7 +27,7 @@
         "id": "tUX0SS6B8dY",
         "status": "public",
         "published": "2026-12-18",
-        "views": 0,
+        "views": 5,
         "likes": 0,
         "comments": 0
       },
@@ -54,7 +63,7 @@
         "id": "7fSkamIkeME",
         "status": "public",
         "published": "2026-12-15",
-        "views": 16,
+        "views": 17,
         "likes": 0,
         "comments": 0
       },
@@ -216,7 +225,7 @@
         "id": "fMS-L8_dcRI",
         "status": "public",
         "published": "2026-11-24",
-        "views": 45,
+        "views": 47,
         "likes": 1,
         "comments": 0
       },
@@ -446,12 +455,12 @@
         "comments": 2
       },
       {
-        "title": "Car Sensor Deewar Dekhta Nahi, Sunta Hai 🔊 #shorts",
-        "id": "-XOCO-xDL_4",
-        "status": "private",
-        "published": "2026-11-04",
-        "views": 0,
-        "likes": 0,
+        "title": "Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun? #shorts",
+        "id": "yg0sWNjFBTs",
+        "status": "public",
+        "published": "2026-11-05",
+        "views": 519,
+        "likes": 7,
         "comments": 0
       },
       {
@@ -826,12 +835,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-20",
-        "views": 46,
-        "minutes": 10,
-        "subs": 0
-      },
-      {
         "day": "2026-11-21",
         "views": 45,
         "minutes": 4,
@@ -980,12 +983,18 @@
         "views": 13,
         "minutes": 1,
         "subs": 0
+      },
+      {
+        "day": "2026-12-16",
+        "views": 15,
+        "minutes": 1,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 33,
+    "followers": 32,
     "posts": [
       {
         "title": "Gaadi ko deewar dikhti nahi, phir beep kaise? 🚗",
@@ -993,9 +1002,9 @@
         "published": "2026-12-18",
         "likes": 2,
         "comments": 0,
-        "reach": 106,
-        "views": 120,
-        "saved": 0,
+        "reach": 125,
+        "views": 143,
+        "saved": 1,
         "shares": 0
       },
       {
@@ -1004,7 +1013,7 @@
         "published": "2026-12-17",
         "likes": 10,
         "comments": 0,
-        "reach": 343,
+        "reach": 344,
         "views": 382,
         "saved": 2,
         "shares": 2
