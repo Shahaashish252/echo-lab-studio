@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-19T14:19",
-  "videos": 60,
-  "summary": "Your biggest numbers come from two places: early YouTube Shorts in October and early November (about 400-680 views each on PIR, gyro robot and clap switch) and newer Instagram Reels from late November onward (about 1,000-1,200 views on breathalyzer, gyro, joystick and compass). YouTube views have since dropped to almost nothing (mostly under 50), while Instagram gives steady reach but very few likes, saves or shares. The one clear exception is the UV sensor video, which got 33 shares, so a surprising 'it does not do what you think' fact can get people to pass it on.",
-  "winningPattern": "Single everyday sensor, one surprising myth-busting fact. Hook is 'X doesn't do [obvious thing], it only does [real thing]' (e.g. Joystick has no camera, just 2 resistors; Gyro measures speed, not angle). Short Hinglish title with one emoji. On YouTube, relatable gadgets people see daily (PIR, clap switch, robot falling, line follower) worked best; on Instagram, the myth-busting 'nahi... sirf...' titles with a surprising visual worked best. Strong topics also had a hook tied to a weather or body-related surprise (cloudy-day sunburn, alcohol).",
+  "updated": "2026-12-19T20:36",
+  "videos": 61,
+  "summary": "Instagram is where the recent videos get real attention: the newest 'X nahi, sirf Y' videos get 150 to 1,200 views each, while the same style gets almost nothing on YouTube (under 50 views). YouTube's best results (400 to 680 views) came from older October and November videos on clap switch, PIR, gyro robot and line follower, and YouTube has since dried up. Viewers react most to short, surprising 'sensor misunderstanding' explainers on familiar sensors (breathalyzer, gyro, joystick, compass), and they save and share only a few of them.",
+  "winningPattern": "Single familiar sensor or gadget (breathalyzer, gyro, joystick, compass, touch sensor) with a myth-busting Hinglish title in the form '[Sensor] [common belief] nahi, sirf [real trick] hai' plus one emoji and #shorts. The hook is a surprising contradiction that creates curiosity, the payoff is a one-line simple mechanism (2 resistors, charge, field, speed). Best on Instagram Reels (1,000+ views, 3 to 6 saves each), while YouTube rewards curiosity or a robot-failure angle ('Gyro ke bina robot gir jaata', 'Clap switch seeti se bhi chalti hai').",
   "doMore": [
-    "Keep the 'X nahi karta, sirf Y karta hai' hook, but make the first line a surprising question or claim people want to argue with, such as 'Badal mein bhi sunburn kyun?'",
-    "Pick topics people meet in daily life (sunburn, alcohol test, phone, lift, tap) rather than bare module names like KY-038 or FC-51",
-    "Add a clear call to action at the end: 'Share with a friend who thinks...' or 'Save this for your Arduino project', since saves and shares are almost zero on most videos",
-    "Remake the top performers (UV, breathalyzer, gyro, joystick, compass) with a new angle or a follow-up, since the audience has already shown interest",
-    "Go back to the October style that worked on YouTube: a question title with a visible problem or demo (robot falls without gyro, clap switch reacts to a whistle)"
+    "Post the 'X nahi, sirf Y' myth-bust format on Instagram first, since it consistently gets 150 to 1,200 views there",
+    "Pick sensors people meet daily and are curious about (breathalyzer, compass, joystick, gyro, touch) and give one surprising mechanism each",
+    "For YouTube, go back to October-style hooks: a failure or a 'why does this also work?' question (robot falls without gyro, whistle triggers clap switch)",
+    "Add a clear save or share reason, such as 'save this for your Arduino project', since saves and shares are the strongest signals and are rare right now",
+    "Make a part 2 or sequel of the top performers (breathalyzer, gyro, joystick, compass) with a new angle instead of repeating the same title"
   ],
   "stopDoing": [
-    "Stop posting near-duplicate topics (two UV, two breathalyzer, several clap switch and PIR videos) within weeks of each other; they split views and teach the audience nothing new",
-    "Stop using module-code or dry spec-style titles (KY-038, FC-51, TDS meter, DHT11) that don't promise a surprise",
-    "Stop posting the same video to both platforms without checking which hook fits where; YouTube has been almost silent since mid-November, so test what changed (title, first seconds, posting time) instead of just repeating"
+    "Stop posting near-duplicate topics (two breathalyzer, several clap switch, PIR, IR and DHT11 videos); the repeats get far fewer views than the first",
+    "Stop posting the same video to YouTube expecting Instagram-level results; the recent YouTube posts get under 50 views, so rework the hook for it",
+    "Stop generic 'Kaise kaam karta hai? 🤔' titles on low-interest parts (smoke alarm, ultrasonic, TV remote), which get under 30 views"
   ],
   "nextTopics": [
-    "Smartwatch heart rate without touching the heart",
-    "Fingerprint scanner",
-    "Phone proximity sensor during calls",
-    "Why a cheap multimeter reads wrong",
-    "Wireless charging"
+    "Fingerprint sensor",
+    "Potentiometer / volume knob",
+    "Hall effect sensor",
+    "Load cell / digital scale",
+    "Infrared thermometer gun"
   ],
   "bestTimes": {
     "times": [
       "17:00",
       "22:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (59 posts)"
+    "reason": "from our own posts: these hours averaged the most views (60 posts)"
   }
 }

@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Potentiometer / volume knob",
+      "hook": "Volume knob awaaz nahi badhata, sirf resistance ghumata hai"
+    },
+    {
+      "topic": "Hall effect sensor",
+      "hook": "Is sensor ko magnet dikhta hai, chhoona nahi padta"
+    },
+    {
+      "topic": "Load cell / digital scale",
+      "hook": "Weighing scale wajan nahi, sirf halka sa jhukav naapti hai"
+    },
+    {
+      "topic": "Infrared thermometer gun",
+      "hook": "Thermometer gun tumhe chhooe bina bukhar kaise pakadti hai?"
+    },
+    {
       "topic": "Smartwatch heart rate without touching the heart",
       "hook": "Smartwatch dil nahi sunti, sirf aapki khaal ka rang dekhti hai"
     },
