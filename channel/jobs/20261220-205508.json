@@ -1,0 +1,16 @@
+{
+  "id": "20261220-205508",
+  "topic": "Water dispenser fills without touching the water",
+  "hook": "It sees water through plastic, without touching it! 💧",
+  "lang": "hi",
+  "started": "2026-12-20T20:55:08",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Water dispenser fills without touching the water (open with this hook: \"It sees water through plastic, without touching it! 💧\")\" (xkc_y25, Claude)",
+      "at": "2026-12-20T20:55:08"
+    }
+  ],
+  "format": "teardown3",
+  "module": "xkc_y25"
+}
