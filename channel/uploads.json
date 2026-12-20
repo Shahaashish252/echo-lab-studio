@@ -1196,10 +1196,16 @@
     "id": "VDfkZfPzCS8",
     "meta": "channel/videos/td3-ttp223-touch-sensor-body-c.json",
     "date": "2026-12-18",
-    "status": "approved",
+    "status": "published",
     "topic": "Touch sensor TTP223 and body capacitance",
     "job": "20261218-212445",
-    "postAt": "2026-12-20T17:00"
+    "postAt": "2026-12-20T17:00",
+    "published": {
+      "youtube": "2026-12-20",
+      "instagram": "https://www.instagram.com/reel/DhLFlV3v6IG/",
+      "facebook": "https://www.facebook.com/reel/1195296983481104/"
+    },
+    "postedAt": "2026-12-20T19:44"
   },
   {
     "id": "WbFCDQJSDcM",
