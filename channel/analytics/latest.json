@@ -1,17 +1,17 @@
 {
-  "updated": "19 Dec 2026, 20:36",
+  "updated": "20 Dec 2026, 14:25",
   "youtube": {
     "subs": 9,
-    "views": 5038,
+    "views": 5065,
     "videos": [
       {
         "title": "Smartwatch dil nahi sunti, sirf hari roshni dekhti hai 💚 #shorts",
         "id": "vZEvdza9nvM",
         "status": "public",
         "published": "2026-12-19",
-        "views": 1,
+        "views": 17,
         "likes": 0,
-        "comments": 0
+        "comments": 2
       },
       {
         "title": "Rain sensor paani peeta hai kya? 🌧️ #shorts",
@@ -36,7 +36,7 @@
         "id": "tUX0SS6B8dY",
         "status": "public",
         "published": "2026-12-18",
-        "views": 7,
+        "views": 10,
         "likes": 0,
         "comments": 0
       },
@@ -72,7 +72,7 @@
         "id": "14AiwryGO8k",
         "status": "public",
         "published": "2026-12-13",
-        "views": 6,
+        "views": 7,
         "likes": 0,
         "comments": 0
       },
@@ -729,7 +729,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 594,
+        "views": 595,
         "likes": 9,
         "comments": 2
       },
@@ -834,12 +834,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-21",
-        "views": 45,
-        "minutes": 4,
-        "subs": 0
-      },
       {
         "day": "2026-11-22",
         "views": 24,
@@ -989,23 +983,29 @@
         "views": 15,
         "minutes": 1,
         "subs": 0
+      },
+      {
+        "day": "2026-12-17",
+        "views": 46,
+        "minutes": 9,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 32,
+    "followers": 35,
     "posts": [
       {
         "title": "💚 Smartwatch dil nahi sunti, sirf hari roshni dekhti hai!",
         "url": "https://www.instagram.com/reel/DhIYQQKSWWF/",
         "published": "2026-12-19",
-        "likes": 2,
+        "likes": 8,
         "comments": 0,
-        "reach": 117,
-        "views": 131,
-        "saved": 0,
-        "shares": 0
+        "reach": 166,
+        "views": 195,
+        "saved": 1,
+        "shares": 1
       },
       {
         "title": "Gaadi ko deewar dikhti nahi, phir beep kaise? 🚗",
@@ -1035,8 +1035,8 @@
         "published": "2026-12-16",
         "likes": 1,
         "comments": 0,
-        "reach": 164,
-        "views": 185,
+        "reach": 165,
+        "views": 186,
         "saved": 0,
         "shares": 0
       },

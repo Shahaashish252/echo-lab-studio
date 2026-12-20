@@ -1,6 +1,18 @@
 {
   "queue": [
     {
+      "topic": "Ultrasonic distance sensor",
+      "hook": "Ye sensor dekhta nahi, sirf echo ginta hai 🦇"
+    },
+    {
+      "topic": "Accelerometer step counter",
+      "hook": "Smartwatch tumhare kadam nahi ginti, sirf jhatke pakadti hai"
+    },
+    {
+      "topic": "Solar panel light sensor",
+      "hook": "Solar panel garmi se nahi, roshni se bijli banata hai"
+    },
+    {
       "topic": "Potentiometer / volume knob",
       "hook": "Volume knob awaaz nahi badhata, sirf resistance ghumata hai"
     },
