@@ -1,60 +1,6 @@
 {
   "queue": [
     {
-      "topic": "Ultrasonic distance sensor",
-      "hook": "Ye sensor dekhta nahi, sirf echo ginta hai 🦇"
-    },
-    {
-      "topic": "Accelerometer step counter",
-      "hook": "Smartwatch tumhare kadam nahi ginti, sirf jhatke pakadti hai"
-    },
-    {
-      "topic": "Solar panel light sensor",
-      "hook": "Solar panel garmi se nahi, roshni se bijli banata hai"
-    },
-    {
-      "topic": "Potentiometer / volume knob",
-      "hook": "Volume knob awaaz nahi badhata, sirf resistance ghumata hai"
-    },
-    {
-      "topic": "Hall effect sensor",
-      "hook": "Is sensor ko magnet dikhta hai, chhoona nahi padta"
-    },
-    {
-      "topic": "Load cell / digital scale",
-      "hook": "Weighing scale wajan nahi, sirf halka sa jhukav naapti hai"
-    },
-    {
-      "topic": "Infrared thermometer gun",
-      "hook": "Thermometer gun tumhe chhooe bina bukhar kaise pakadti hai?"
-    },
-    {
-      "topic": "Smartwatch heart rate without touching the heart",
-      "hook": "Smartwatch dil nahi sunti, sirf aapki khaal ka rang dekhti hai"
-    },
-    {
-      "topic": "Fingerprint scanner",
-      "hook": "Fingerprint sensor ungli ki photo nahi leta, sirf ubhaar naapta hai"
-    },
-    {
-      "topic": "Why a cheap multimeter reads wrong",
-      "hook": "Multimeter galat nahi, aap galat jagah naap rahe ho"
-    },
-    {
-      "topic": "Wireless charging",
-      "hook": "Wireless charger mein koi wireless nahi, bas ek chhupa magnet-coil hai"
-    },
-    {
-      "topic": "Why a Hall effect sensor works without touching",
-      "hook": "Ye sensor bina chhue magnet ko pehchan leta hai!",
-      "module": "hall"
-    },
-    {
-      "topic": "Why a smartwatch SpO2 can fail with a tattoo",
-      "hook": "Tattoo se smartwatch ka oxygen reading galat kyun aata hai?",
-      "module": "max30102"
-    },
-    {
       "topic": "Wireless charger",
       "hook": "Wireless charger hawa se nahi, sirf magnetic field se charge karta hai",
       "module": ""
@@ -65,14 +11,10 @@
       "module": ""
     },
     {
-      "topic": "Hall sensor and magnets in everyday gadgets",
-      "hook": "Is sensor ko chhoone ki zarurat nahi, bas magnet chahiye!",
-      "module": "hall"
-    },
-    {
       "topic": "How a phone counts steps without a step sensor",
       "hook": "Phone ko aapke kadam kaise pata chalte hain?",
-      "module": "adxl345"
+      "module": "adxl345",
+      "fresh60": true
     },
     {
       "topic": "Rain sensor on a car windshield",
@@ -82,17 +24,8 @@
     {
       "topic": "Fitness band step counter",
       "hook": "Step counter kadam nahi ginta, sirf hilna pakadta hai",
-      "module": "adxl345"
-    },
-    {
-      "topic": "Why cloudy days still burn you, with a simple UV demo",
-      "hook": "Badal mein dhoop nahi dikhti, UV phir bhi aa jaata hai",
-      "module": "uv_guva"
-    },
-    {
-      "topic": "Smart watch SpO2 and why it fails with dark nail polish or tattoos",
-      "hook": "Tattoo se smartwatch ki reading galat kyun aati hai?",
-      "module": "max30102"
+      "module": "adxl345",
+      "fresh60": true
     },
     {
       "topic": "Smart bulb or AC thermostat not measuring room feel",
@@ -148,6 +81,31 @@
       "topic": "CMOS camera sensor",
       "hook": "Every photo is millions of tiny light buckets.",
       "module": ""
+    },
+    {
+      "topic": "Washing machine checks how dirty the water is",
+      "hook": "How does the washer know the water is dirty? 🧺",
+      "module": "turbidity"
+    },
+    {
+      "topic": "Printer knows when paper runs out",
+      "hook": "How does a printer know the paper is finished? 🖨️",
+      "module": "tcrt5000"
+    },
+    {
+      "topic": "Supermarket barcode scanner",
+      "hook": "Why does the scanner shine a red light? 🛒",
+      "module": "barcode"
+    },
+    {
+      "topic": "Iron box current measured without cutting wires",
+      "hook": "How do they measure current without cutting the wire? ⚡",
+      "module": "acs712"
+    },
+    {
+      "topic": "Robot vacuum avoids sofa legs and beds",
+      "hook": "No eyes, yet it avoids your sofa legs! 🤖",
+      "module": "vl53l0x"
     }
   ],
   "done": [
@@ -240,6 +198,7 @@
     "How a car reverse parking sensor beeps faster as you get closer",
     "Why a cheap smartwatch still reads heartbeat on dark skin",
     "Touch sensor TTP223 and body capacitance",
-    "Why a rain sensor measures water without drinking it"
+    "Why a rain sensor measures water without drinking it",
+    "Water dispenser fills without touching the water"
   ]
 }

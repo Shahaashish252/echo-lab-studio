@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-20T14:25",
-  "videos": 61,
-  "summary": "Instagram is where the newest videos are getting real reach: the best ones hit 1,000+ views, while the same style of video on YouTube gets under 50. YouTube's best results (500-680 views) came from October clips with simple 'how does X work' or 'without X, robot falls' hooks, but nothing recent has repeated that. Most videos get almost no likes, shares or saves, so viewers watch but don't react, and the best engagement came from relatable everyday devices like the breathalyzer, gyro, joystick and compass.",
-  "winningPattern": "Short 'X doesn't do the obvious thing, it only does Y' myth-busting titles about a familiar device or sensor (breathalyzer, gyro, joystick, compass), written in simple Hinglish with one emoji. Best on Instagram Reels, where these get 900-1,200 views with the most likes, saves and shares. On YouTube, curiosity or consequence hooks ('Motion sensor doesn't see you', 'Without gyro the robot falls', 'Clap switch only hears noise') on popular beginner sensors did best.",
+  "updated": "2026-12-20T20:53",
+  "videos": 62,
+  "summary": "Instagram is where the newer videos get real attention: the best ones get 900-1,200 views plus likes, shares and saves, while the same style on YouTube gets almost nothing. YouTube's best results (500-680 views) came from October-November videos on relatable topics like PIR sensors, robots and clap switches. Most other videos, on either platform, get very little and almost no saves or shares.",
+  "winningPattern": "Hindi videos on a single common sensor or part, with a 'X doesn't do [obvious thing], only does [surprising simple thing]' title (e.g. 'Gyro angle nahi naapta, sirf speed pakadta hai', 'Joystick mein camera nahi, sirf 2 resistor!'). Short punchy myth-busting hook with one emoji, posted on Instagram Reels. Best subjects are things people use daily or build in Arduino projects (gyro, joystick, compass, touch, flip cover). On YouTube, the best performers were curiosity or fear-based hooks about robots and clap switches ('Gyro ke bina robot gir jaata', 'Clap switch taali nahi, sirf shor sunta hai').",
   "doMore": [
-    "Post the 'X doesn't do A, it only does B' reveal on Instagram first, using familiar devices such as breathalyzer, gyro, joystick and compass",
-    "Pick subjects with a surprising everyday twist; joystick 'just 2 resistors' and breathalyzer got the most engagement",
-    "Make YouTube versions with a curiosity or consequence hook ('Without this, the robot falls') on popular sensors like PIR, gyro and clap switch",
-    "End with a save-worthy line or a quick tip (pin wiring, a cheap module name) so viewers save and share",
-    "Remake top performers from a new angle (e.g. clap switch with whistle, gyro with a robot) since variations of the same topic worked twice"
+    "Keep the 'sensor doesn't do X, only does Y' myth-bust title with a visual-friendly everyday part",
+    "Post every Short on Instagram Reels first, since it brings 10-100x more views than YouTube right now",
+    "Pick topics that tie to phone, gadget or robot behavior (gyro, compass, magnet, touch) that viewers can try themselves",
+    "End with a question or 'save this for your project' line to raise saves and shares",
+    "Re-make the YouTube hits (robot falls without gyro, clap switch, PIR) in the myth-bust style and test them on Instagram"
   ],
   "stopDoing": [
-    "Niche or technical topics with no everyday link (geophone, TDS meter, encoder, thermocouple) that got almost no views",
-    "Cross-posting the same title to YouTube and expecting similar results; the 'doesn't X, only Y' format gets under 50 views there",
-    "Generic 'Kaise kaam karta hai?' titles on obscure devices like street lights, lifts or taps"
+    "Generic 'Kaise kaam karta hai? 🤔' titles with no surprising claim",
+    "Posting niche or repetitive topics (DHT11, IR, smoke alarm) that keep getting under 50 views",
+    "Posting only to YouTube without cross-posting to Instagram"
   ],
   "nextTopics": [
-    "Fingerprint sensor",
-    "Ultrasonic distance sensor",
-    "Potentiometer / volume knob",
-    "Accelerometer step counter",
-    "Solar panel light sensor"
+    "Accelerometer in phone",
+    "Hall effect sensor",
+    "Potentiometer volume knob",
+    "Fingerprint scanner",
+    "Servo motor"
   ],
   "bestTimes": {
     "times": [
       "17:00",
       "22:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (60 posts)"
+    "reason": "from our own posts: these hours averaged the most views (61 posts)"
   }
 }

@@ -1,0 +1,43 @@
+{
+  "file": "out/auto/xkc-y25-water-sensor.mp4",
+  "title": "Dispenser paani ko chhue bina kaise dekhta hai? 💧 #shorts",
+  "description": "Plastic ke paar paani dikh jaata hai, camera ke bina! 💧\nIs sensor mein light ya sound nahi, sirf capacitance hai.\n💧 Paani ki permittivity 80, hawa ki 1\n📏 Deewar 0–13 mm tak chalta hai\n⚡ 5–24 V DC, sirf 5 mA\n⏱️ Response time 500 ms\nAisi aur 3D teardown videos ke liye Echo Lab 3D ko subscribe karo!\n#shorts #xkcy25 #arduino #liquidsensor #capacitivesensor #electronics #hindi #echolab3d\n\nSources:\nhttps://wiki.dfrobot.com/Non-contact_Liquid_Level_Sensor_XKC-Y25-T12V_SKU__SEN0204\nhttps://docs.keyestudio.com/projects/KS0346/en/latest/docs/KS0346.html\nhttps://en.wikipedia.org/wiki/Relative_permittivity\nhttps://en.wikipedia.org/wiki/Capacitive_sensing",
+  "sources": [
+    "https://wiki.dfrobot.com/Non-contact_Liquid_Level_Sensor_XKC-Y25-T12V_SKU__SEN0204",
+    "https://docs.keyestudio.com/projects/KS0346/en/latest/docs/KS0346.html",
+    "https://en.wikipedia.org/wiki/Relative_permittivity",
+    "https://en.wikipedia.org/wiki/Capacitive_sensing",
+    "https://www.electronicsforu.com/electronics-projects/fully-non-invasive-liquid-level-detector"
+  ],
+  "tags": [
+    "XKC-Y25",
+    "non contact liquid sensor",
+    "water level sensor arduino",
+    "capacitive sensor kaise kaam karta hai",
+    "liquid sensor hindi",
+    "water dispenser sensor",
+    "arduino sensors hindi",
+    "capacitance sensor explained",
+    "non contact water sensor",
+    "XKC Y25 arduino",
+    "electronics hindi",
+    "arduino projects hindi",
+    "sensor teardown 3D",
+    "Echo Lab 3D"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Dispenser mein camera nahi, sirf capacitor!",
+  "format": "teardown3",
+  "captions": "out/auto/xkc-y25-water-sensor.srt",
+  "social": {
+    "instagram": "Dispenser mein camera nahi, sirf capacitor! 💧\nPaani ki permittivity 80, hawa ki 1.\nPaani paas aaya, capacitance badhi, signal badla.\nPlastic ke paar chalta hai, par metal mein nahi.\nYe us dost ko bhejo jo Arduino banata hai 🤖\nSave karo apne project ke liye!\nComment karo: kis tank mein lagaoge?\n#arduino #sensors #electronics #hindi #echolab3d",
+    "tiktok": "Plastic ke paar paani dekhta hai, bina chhue! 💧 #arduino #sensors #electronics #hindi #echolab3d"
+  }
+}
