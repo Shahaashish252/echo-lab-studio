@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-20T20:53",
+  "updated": "2026-12-21T15:26",
   "videos": 62,
-  "summary": "Instagram is where the newer videos get real attention: the best ones get 900-1,200 views plus likes, shares and saves, while the same style on YouTube gets almost nothing. YouTube's best results (500-680 views) came from October-November videos on relatable topics like PIR sensors, robots and clap switches. Most other videos, on either platform, get very little and almost no saves or shares.",
-  "winningPattern": "Hindi videos on a single common sensor or part, with a 'X doesn't do [obvious thing], only does [surprising simple thing]' title (e.g. 'Gyro angle nahi naapta, sirf speed pakadta hai', 'Joystick mein camera nahi, sirf 2 resistor!'). Short punchy myth-busting hook with one emoji, posted on Instagram Reels. Best subjects are things people use daily or build in Arduino projects (gyro, joystick, compass, touch, flip cover). On YouTube, the best performers were curiosity or fear-based hooks about robots and clap switches ('Gyro ke bina robot gir jaata', 'Clap switch taali nahi, sirf shor sunta hai').",
+  "summary": "Instagram is now where the audience is: the December videos get roughly 150 to 1,200 views each there, while YouTube gives most videos under 50. The best YouTube results came from the October videos (about 400 to 680 views), but they have not repeated since. The strongest Instagram videos use a short 'X doesn't do the obvious thing, it only does Y' hook on a familiar sensor, and these also earn the likes, saves and shares.",
+  "winningPattern": "Top Instagram videos (gyro, joystick, compass) use a Hindi 'X nahi, sirf Y' myth-busting title: a familiar sensor, a surprising claim that it doesn't do what people assume, then a simple real answer, with one emoji and #shorts. They are about 1 concept per video and are posted on Instagram, where the last 3 weeks reached 300 to 1,200 views. The best YouTube videos were curiosity or consequence hooks on well-known devices (PIR motion sensor, a robot falling without a gyro, clap switch), posted in October.",
   "doMore": [
-    "Keep the 'sensor doesn't do X, only does Y' myth-bust title with a visual-friendly everyday part",
-    "Post every Short on Instagram Reels first, since it brings 10-100x more views than YouTube right now",
-    "Pick topics that tie to phone, gadget or robot behavior (gyro, compass, magnet, touch) that viewers can try themselves",
-    "End with a question or 'save this for your project' line to raise saves and shares",
-    "Re-make the YouTube hits (robot falls without gyro, clap switch, PIR) in the myth-bust style and test them on Instagram"
+    "Post every new video to Instagram first, since it outperforms YouTube by about 10x right now",
+    "Keep the 'sensor doesn't do X, only does Y' hook, especially for gyro, joystick, compass and touch sensor topics",
+    "Make follow-ups to the winners: other motion/orientation sensors such as accelerometer, magnetometer and tilt switch",
+    "End with a save or share prompt (e.g. 'save this for your next project'), since saves and shares are the weakest numbers",
+    "Reuse the October YouTube hooks that worked (a consequence or a curious question on a familiar device) and test them on Instagram"
   ],
   "stopDoing": [
-    "Generic 'Kaise kaam karta hai? 🤔' titles with no surprising claim",
-    "Posting niche or repetitive topics (DHT11, IR, smoke alarm) that keep getting under 50 views",
-    "Posting only to YouTube without cross-posting to Instagram"
+    "Stop making near-duplicate videos on the same topic (clap switch, IR sensor, breathalyzer, smoke alarm) that split views",
+    "Stop plain 'X kaise kaam karta hai?' titles on obscure or niche sensors (oximeter, TDS, geophone), which get under 50 YouTube views",
+    "Stop posting to YouTube alone, since the Instagram-only gap in reach is large"
   ],
   "nextTopics": [
-    "Accelerometer in phone",
+    "Accelerometer",
+    "Tilt switch",
+    "Rotary potentiometer",
     "Hall effect sensor",
-    "Potentiometer volume knob",
-    "Fingerprint scanner",
-    "Servo motor"
+    "Barometer / pressure sensor"
   ],
   "bestTimes": {
     "times": [

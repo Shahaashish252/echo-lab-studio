@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Accelerometer",
+      "hook": "Accelerometer speed nahi naapta, sirf dhakka mehsoos karta hai!"
+    },
+    {
+      "topic": "Tilt switch",
+      "hook": "Tilt switch mein dimaag nahi, sirf ek chhoti goli hai!"
+    },
+    {
+      "topic": "Rotary potentiometer",
+      "hook": "Volume knob awaaz nahi badalta, sirf resistance badalta hai!"
+    },
+    {
+      "topic": "Hall effect sensor",
+      "hook": "Ye sensor magnet ko dekhta nahi, sirf voltage badalta hai!"
+    },
+    {
+      "topic": "Barometer / pressure sensor",
+      "hook": "Phone height nahi jaanta, sirf hawa ka dabaav naapta hai!"
+    },
+    {
       "topic": "Wireless charger",
       "hook": "Wireless charger hawa se nahi, sirf magnetic field se charge karta hai",
       "module": ""

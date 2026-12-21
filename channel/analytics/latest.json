@@ -1,15 +1,24 @@
 {
-  "updated": "20 Dec 2026, 21:13",
+  "updated": "21 Dec 2026, 15:27",
   "youtube": {
     "subs": 9,
-    "views": 5068,
+    "views": 5074,
     "videos": [
+      {
+        "title": "Dispenser paani ko chhue bina kaise dekhta hai? 💧 #shorts",
+        "id": "hoiaDU0bk6k",
+        "status": "private",
+        "published": "2026-12-20",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Touch sensor press nahi, body ki capacitance pakadta hai ⚡ #shorts",
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 0,
+        "views": 7,
         "likes": 0,
         "comments": 0
       },
@@ -18,7 +27,7 @@
         "id": "vZEvdza9nvM",
         "status": "public",
         "published": "2026-12-19",
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 2
       },
@@ -117,7 +126,7 @@
         "id": "xPw1xQvxn2k",
         "status": "public",
         "published": "2026-12-08",
-        "views": 31,
+        "views": 32,
         "likes": 0,
         "comments": 0
       },
@@ -446,15 +455,6 @@
         "comments": 0
       },
       {
-        "title": "Sensor Aapko Dekhta Nahi, Bas Garmi Mehsoos Karta Hai #shorts",
-        "id": "nHR2_Dsl4I0",
-        "status": "public",
-        "published": "2026-11-04",
-        "views": 57,
-        "likes": 1,
-        "comments": 2
-      },
-      {
         "title": "Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun? #shorts",
         "id": "yg0sWNjFBTs",
         "status": "public",
@@ -471,6 +471,15 @@
         "views": 57,
         "likes": 1,
         "comments": 2
+      },
+      {
+        "title": "Gas Sensor Smell Nahi Karta, Phir Bhi Pakad Leta Hai #shorts",
+        "id": "_d9YWN5UW3I",
+        "status": "private",
+        "published": "2026-11-04",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
       },
       {
         "title": "Gaadi Ko Deewar Dikhti Nahi, Sirf Sunti Hai 🚗 #shorts",
@@ -729,7 +738,7 @@
         "id": "JCHBMaykw24",
         "status": "public",
         "published": "2026-10-17",
-        "views": 595,
+        "views": 596,
         "likes": 9,
         "comments": 2
       },
@@ -834,12 +843,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-22",
-        "views": 24,
-        "minutes": 4,
-        "subs": 0
-      },
       {
         "day": "2026-11-23",
         "views": 27,
@@ -989,6 +992,12 @@
         "views": 46,
         "minutes": 9,
         "subs": 0
+      },
+      {
+        "day": "2026-12-18",
+        "views": 11,
+        "minutes": 2,
+        "subs": 0
       }
     ]
   },
@@ -1002,8 +1011,8 @@
         "published": "2026-12-20",
         "likes": 0,
         "comments": 0,
-        "reach": 107,
-        "views": 126,
+        "reach": 130,
+        "views": 151,
         "saved": 0,
         "shares": 0
       },
