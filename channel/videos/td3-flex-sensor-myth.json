@@ -1,0 +1,43 @@
+{
+  "file": "out/auto/flex-sensor-myth.mp4",
+  "title": "Flex sensor mudta hai ya sirf badalta? 🤔 #shorts",
+  "description": "Flex sensor bend ko nahi naapta, sirf resistance badalta hai!\nArduino us resistance ko voltage mein badal kar angle ka andaza lagata hai.\n🔧 Polymer mein conductive kan mudne par door ho jaate hain\n⚡ 47k resistor ke saath voltage divider banta hai\n📈 ADC 0 se 1023 deta hai\n⚠️ Ulta mode ya base par kink kiya to kharab\n🔔 Echo Lab 3D ko subscribe karo, har hafte ek sensor kholke dekhenge!\n#shorts #flexsensor #arduino #electronics #sensors #hindi #maker #stem\n\nSources:\nhttps://circuitdigest.com/microcontroller-projects/interfacing-flex-sensor-with-arduino\nhttps://tge.readthedocs.io/en/latest/content/labs/flex_data_acquisition.html\nhttps://lastminuteengineers.com/flex-sensor-arduino-tutorial/\nhttps://en.wikipedia.org/wiki/Flex_sensor",
+  "sources": [
+    "https://circuitdigest.com/microcontroller-projects/interfacing-flex-sensor-with-arduino",
+    "https://tge.readthedocs.io/en/latest/content/labs/flex_data_acquisition.html",
+    "https://lastminuteengineers.com/flex-sensor-arduino-tutorial/",
+    "https://en.wikipedia.org/wiki/Flex_sensor",
+    "https://cdn.sparkfun.com/assets/d/6/6/b/1/SpectraFlex-Flex-Sensor-Datasheet-v2023a.pdf"
+  ],
+  "tags": [
+    "flex sensor",
+    "flex sensor kaise kaam karta hai",
+    "flex sensor arduino",
+    "flex sensor hindi",
+    "voltage divider",
+    "arduino sensors hindi",
+    "dataglove",
+    "flex sensor resistance",
+    "arduino ADC",
+    "electronics for students",
+    "arduino projects hindi",
+    "echo lab 3d",
+    "sensor explained",
+    "robotics for beginners"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Flex sensor mudta nahi, sirf resistance!",
+  "format": "teardown3",
+  "captions": "out/auto/flex-sensor-myth.srt",
+  "social": {
+    "instagram": "Flex sensor mudta nahi, sirf resistance badalta hai! 🤯\nAndar conductive kan mudne par door ho jaate hain.\nArduino ko milta hai bas voltage, angle sirf andaza hai.\n47k resistor se banta hai voltage divider.\nYe us dost ko bhejo jo Arduino banata hai 🤖\nSave karo, kaam aayega!\nComment mein batao: tum flex sensor se kya banaoge?\n#flexsensor #arduino #electronics #maker #echolab3d",
+    "tiktok": "Flex sensor mudta nahi, sirf resistance badalta hai! 🤯 #flexsensor #arduino #electronics #maker #hindi"
+  }
+}

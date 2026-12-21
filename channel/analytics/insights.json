@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-21T15:26",
-  "videos": 62,
-  "summary": "Instagram is now where the audience is: the December videos get roughly 150 to 1,200 views each there, while YouTube gives most videos under 50. The best YouTube results came from the October videos (about 400 to 680 views), but they have not repeated since. The strongest Instagram videos use a short 'X doesn't do the obvious thing, it only does Y' hook on a familiar sensor, and these also earn the likes, saves and shares.",
-  "winningPattern": "Top Instagram videos (gyro, joystick, compass) use a Hindi 'X nahi, sirf Y' myth-busting title: a familiar sensor, a surprising claim that it doesn't do what people assume, then a simple real answer, with one emoji and #shorts. They are about 1 concept per video and are posted on Instagram, where the last 3 weeks reached 300 to 1,200 views. The best YouTube videos were curiosity or consequence hooks on well-known devices (PIR motion sensor, a robot falling without a gyro, clap switch), posted in October.",
+  "updated": "2026-12-22T00:47",
+  "videos": 63,
+  "summary": "Instagram is where the newer videos get real traction: the top Reels reach 900-1,200 views, with the most likes and saves, while YouTube Shorts for the same videos get almost nothing (under 50 views). On YouTube, only a few older videos broke out (500-700 views): the PIR motion sensor, the gyro robot and the clap switch. Most other videos on both platforms sit in the low views, so the 'X doesn't do Y, it only does Z' idea works but only some topics (gyro, joystick, compass) really catch on.",
+  "winningPattern": "Short 'X nahi, sirf Y' myth-busting titles about a familiar sensor (gyro, joystick, compass, touch, rain sensor) with a surprising one-line truth and an emoji, posted as Instagram Reels. The best ones pair a common gadget with a simple twist ('only 2 resistors', 'only senses the field'). On YouTube, the winners were curiosity questions or 'without it the robot falls' stories about motion, clap and gyro topics.",
   "doMore": [
-    "Post every new video to Instagram first, since it outperforms YouTube by about 10x right now",
-    "Keep the 'sensor doesn't do X, only does Y' hook, especially for gyro, joystick, compass and touch sensor topics",
-    "Make follow-ups to the winners: other motion/orientation sensors such as accelerometer, magnetometer and tilt switch",
-    "End with a save or share prompt (e.g. 'save this for your next project'), since saves and shares are the weakest numbers",
-    "Reuse the October YouTube hooks that worked (a consequence or a curious question on a familiar device) and test them on Instagram"
+    "Post the 'X doesn't do Y, only does Z' format on Instagram first, since it gets about 10-30x the views of YouTube",
+    "Make more videos on motion and orientation sensors (gyro, joystick, compass, accelerometer), the strongest topic family on both platforms",
+    "Add a 'what if it was missing' story hook like 'Gyro ke bina robot gir jaata', which did well on YouTube",
+    "End with a question or a 'save this' prompt to increase shares and saves, which are weak on most videos",
+    "Reuse the top hooks with a different sensor and a fresh visual instead of repeating the same topic"
   ],
   "stopDoing": [
-    "Stop making near-duplicate videos on the same topic (clap switch, IR sensor, breathalyzer, smoke alarm) that split views",
-    "Stop plain 'X kaise kaam karta hai?' titles on obscure or niche sensors (oximeter, TDS, geophone), which get under 50 YouTube views",
-    "Stop posting to YouTube alone, since the Instagram-only gap in reach is large"
+    "Generic 'Kaise kaam karta hai?' titles on niche parts (tap, lift door, smoke alarm), which stay under 30 views",
+    "Posting only to YouTube, or reposting identical Shorts there and expecting the Instagram result",
+    "Publishing near-duplicate topics (several clap switch, IR and breathalyzer videos) that split the audience"
   ],
   "nextTopics": [
-    "Accelerometer",
-    "Tilt switch",
-    "Rotary potentiometer",
+    "Accelerometer in a phone",
+    "Potentiometer / volume knob",
     "Hall effect sensor",
-    "Barometer / pressure sensor"
+    "Flex sensor",
+    "Servo motor angle"
   ],
   "bestTimes": {
     "times": [
       "17:00",
       "22:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (61 posts)"
+    "reason": "from our own posts: these hours averaged the most views (62 posts)"
   }
 }

@@ -4,7 +4,7 @@
   "hook": "Flex sensor mudta nahi, sirf resistance badalta hai",
   "lang": "hi",
   "started": "2026-12-22T00:47:54",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Flex sensor (open with this hook: \"Flex sensor mudta nahi, sirf resistance badalta hai\")\" (flex, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "flex"
+  "module": "flex",
+  "finished": "2026-12-22T01:07:12",
+  "uploadId": "NMGbKCa8NwM"
 }

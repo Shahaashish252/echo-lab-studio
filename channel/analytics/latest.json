@@ -1,9 +1,18 @@
 {
-  "updated": "21 Dec 2026, 15:27",
+  "updated": "22 Dec 2026, 01:07",
   "youtube": {
     "subs": 9,
-    "views": 5074,
+    "views": 5078,
     "videos": [
+      {
+        "title": "Rain sensor paani peeta hai kya? 🌧️ #shorts",
+        "id": "WbFCDQJSDcM",
+        "status": "public",
+        "published": "2026-12-21",
+        "views": 6,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Dispenser paani ko chhue bina kaise dekhta hai? 💧 #shorts",
         "id": "hoiaDU0bk6k",
@@ -18,7 +27,7 @@
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 7,
+        "views": 8,
         "likes": 0,
         "comments": 0
       },
@@ -30,15 +39,6 @@
         "views": 19,
         "likes": 0,
         "comments": 2
-      },
-      {
-        "title": "Rain sensor paani peeta hai kya? 🌧️ #shorts",
-        "id": "WbFCDQJSDcM",
-        "status": "private",
-        "published": "2026-12-18",
-        "views": 0,
-        "likes": 0,
-        "comments": 0
       },
       {
         "title": "Parking sensor dekhta nahi, sirf sunta hai! 🚗 #shorts",
@@ -198,7 +198,7 @@
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 39,
+        "views": 42,
         "likes": 0,
         "comments": 0
       },
@@ -844,12 +844,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-23",
-        "views": 27,
-        "minutes": 2,
-        "subs": 0
-      },
-      {
         "day": "2026-11-24",
         "views": 18,
         "minutes": 0,
@@ -1005,6 +999,17 @@
     "username": "echo.lab3d",
     "followers": 35,
     "posts": [
+      {
+        "title": "Rain sensor paani nahi, sirf short circuit pakadta hai! 🌧️",
+        "url": "https://www.instagram.com/reel/DhN7DYjTryi/",
+        "published": "2026-12-21",
+        "likes": 11,
+        "comments": 0,
+        "reach": 359,
+        "views": 487,
+        "saved": 3,
+        "shares": 2
+      },
       {
         "title": "Touch sensor press nahi, aapki body ki bijli pakadta hai ⚡",
         "url": "https://www.instagram.com/reel/DhLFlV3v6IG/",
@@ -1267,17 +1272,6 @@
         "reach": 450,
         "views": 503,
         "saved": 1,
-        "shares": 0
-      },
-      {
-        "title": "Class mein neend CO2 se nahi aati? 😴",
-        "url": "https://www.instagram.com/reel/DgFXZnpjKl5/",
-        "published": "2026-11-23",
-        "likes": 4,
-        "comments": 0,
-        "reach": 131,
-        "views": 159,
-        "saved": 0,
         "shares": 0
       }
     ]

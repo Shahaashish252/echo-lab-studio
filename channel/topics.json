@@ -1,24 +1,9 @@
 {
   "queue": [
     {
-      "topic": "Accelerometer",
-      "hook": "Accelerometer speed nahi naapta, sirf dhakka mehsoos karta hai!"
-    },
-    {
-      "topic": "Tilt switch",
-      "hook": "Tilt switch mein dimaag nahi, sirf ek chhoti goli hai!"
-    },
-    {
-      "topic": "Rotary potentiometer",
-      "hook": "Volume knob awaaz nahi badalta, sirf resistance badalta hai!"
-    },
-    {
-      "topic": "Hall effect sensor",
-      "hook": "Ye sensor magnet ko dekhta nahi, sirf voltage badalta hai!"
-    },
-    {
       "topic": "Barometer / pressure sensor",
-      "hook": "Phone height nahi jaanta, sirf hawa ka dabaav naapta hai!"
+      "hook": "Phone height nahi jaanta, sirf hawa ka dabaav naapta hai!",
+      "module": "bmp280"
     },
     {
       "topic": "Wireless charger",
@@ -219,6 +204,7 @@
     "Why a cheap smartwatch still reads heartbeat on dark skin",
     "Touch sensor TTP223 and body capacitance",
     "Why a rain sensor measures water without drinking it",
-    "Water dispenser fills without touching the water"
+    "Water dispenser fills without touching the water",
+    "Flex sensor"
   ]
 }
