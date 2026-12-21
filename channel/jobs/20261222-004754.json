@@ -1,0 +1,16 @@
+{
+  "id": "20261222-004754",
+  "topic": "Flex sensor",
+  "hook": "Flex sensor mudta nahi, sirf resistance badalta hai",
+  "lang": "hi",
+  "started": "2026-12-22T00:47:54",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Flex sensor (open with this hook: \"Flex sensor mudta nahi, sirf resistance badalta hai\")\" (flex, Claude)",
+      "at": "2026-12-22T00:47:54"
+    }
+  ],
+  "format": "teardown3",
+  "module": "flex"
+}
