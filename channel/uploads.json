@@ -1211,10 +1211,16 @@
     "id": "WbFCDQJSDcM",
     "meta": "channel/videos/td3-rain-sensor-short-circuit.json",
     "date": "2026-12-18",
-    "status": "approved",
+    "status": "published",
     "topic": "Why a rain sensor measures water without drinking it",
     "job": "20261218-223648",
-    "postAt": "2026-12-21T17:00"
+    "postAt": "2026-12-21T17:00",
+    "published": {
+      "youtube": "2026-12-21",
+      "instagram": "https://www.instagram.com/reel/DhN7DYjTryi/",
+      "facebook": "https://www.facebook.com/reel/2030818821207196/"
+    },
+    "postedAt": "2026-12-21T22:09"
   },
   {
     "id": "hoiaDU0bk6k",
