@@ -1,25 +1,26 @@
 {
-  "updated": "2026-12-22T15:14",
+  "updated": "2026-12-22T22:37",
   "videos": 63,
-  "summary": "Your recent strongest reach is on Instagram: Gyro, Rain sensor, Joystick and Compass each got about 900-1,200 views, while most recent YouTube uploads stayed under 50. Older YouTube hits about robots, clap switches and motion sensors reached roughly 400-700 views. The \"X nahi, sirf Y\" title appears in both hits and flops, so the topic and the surprise matter more than the wording alone.",
-  "winningPattern": "A familiar part, gadget or robot + a hook that breaks a common belief or shows a visible failure + a short Hinglish title with the object named first (\"X ye nahi karta, sirf ye karta hai\" or \"X ke bina ye hota hai\"). Instagram Reels is currently the stronger platform; on YouTube, the older winners showed something happening, such as a robot falling or a whistle triggering a clap switch.",
+  "summary": "On Instagram, short surprise explainers about familiar maker parts are working best: the Gyro, Rain sensor and Joystick videos each passed 1,100 views, and Compass got the most saves. YouTube is weak right now, with most recent videos under 50 views, although several October to early November videos reached about 400-700. The \"X nahi, sirf Y\" title alone is not enough, because many videos using it stayed under 200 Instagram views.",
+  "winningPattern": "Subject: a part or module makers have handled (gyro, rain sensor, joystick, compass), or a robot or project behaving in a visible way (falling, following a line, reacting to a clap). Hook: break a common belief, then reveal the simple trick inside. Title: short Hinglish, one concrete object plus one surprise, with an emoji. Platform: Instagram for current reach; on YouTube, the past winners showed a robot or project action (Gyro robot, Clap switch, Line follower) or explained PIR motion sensing.",
   "doMore": [
-    "Open on the object doing something surprising in the first second, then explain why",
-    "Pick things viewers have held or built with: joystick, gyro, rain sensor, flip cover, robot parts",
-    "Test visible-failure titles on YouTube, such as \"X ke bina\" or \"Y se bhi chal jaata hai\"",
-    "End with one save-worthy frame showing the working principle or wiring, and ask viewers to share it with a project partner",
-    "Compare each new video at the same age, such as 72 hours, on both platforms to see which topics really win"
+    "Open on the object doing something visible in the first second (robot falls, reading jumps, motor turns), then explain why.",
+    "Pick parts from Arduino and robotics kits, and show the inside or the signal that proves the surprise.",
+    "Test a YouTube-specific cut that starts with a robot or project action, and compare it with the Instagram version over 5 uploads.",
+    "End with a specific reason to save or share, such as a wiring tip or a common project mistake.",
+    "Make follow-ups to winners: gyro drift, why a rain sensor corrodes, how a joystick's centre drifts."
   ],
   "stopDoing": [
-    "Using \"nahi, sirf\" on every title, especially when the viewer never held the wrong belief",
-    "Re-covering the same sensor with a near-identical angle, as with automatic taps, breathalyzers and touch sensors"
+    "Using \"nahi..., sirf...\" on nearly every title; vary it with visible failures and \"andar kya hai\" reveals.",
+    "Generic \"Yeh kaise kaam karta hai? 🤔\" titles with no surprise in them.",
+    "Reposting the same idea with only small wording changes (tap, breathalyzer, touch sensor, UV), unless it has a new angle or demo."
   ],
   "nextTopics": [
-    "Optical mouse as a tiny camera",
-    "How a servo motor knows its angle",
-    "Metro card working without a battery",
-    "Induction cooktop heating the vessel through a magnetic field",
-    "Arduino resetting when a motor starts on shared power"
+    "Servo motor's hidden potentiometer",
+    "MPU6050 gyro drift",
+    "Optical mouse image sensor",
+    "Cycle speedometer with Hall sensor",
+    "Relay module switching a high-voltage load"
   ],
   "bestTimes": {
     "times": [

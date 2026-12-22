@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Servo motor's hidden potentiometer",
+      "hook": "Servo ko apna angle kaise pata? Andar ek knob hai! ⚙️"
+    },
+    {
+      "topic": "MPU6050 gyro drift",
+      "hook": "Robot ruka hai, phir angle kyun badal raha hai? 🤖"
+    },
+    {
+      "topic": "Optical mouse image sensor",
+      "hook": "Aapke mouse ke andar sach mein camera hai! 🖱️"
+    },
+    {
+      "topic": "Cycle speedometer with Hall sensor",
+      "hook": "Speedometer speed nahi dekhta, sirf magnet ke chakkar ginta hai 🚲"
+    },
+    {
+      "topic": "Relay module switching a high-voltage load",
+      "hook": "5V ka Arduino 220V ka bulb kaise chalata hai? 💡"
+    },
+    {
       "topic": "Optical mouse as a tiny camera",
       "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
     },
