@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Optical mouse as a tiny camera",
+      "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
+    },
+    {
+      "topic": "How a servo motor knows its angle",
+      "hook": "Servo ko apna angle kaise pata? Andar jaasoos hai! ⚙️"
+    },
+    {
+      "topic": "Metro card working without a battery",
+      "hook": "Metro card mein battery nahi, phir chalta kaise? 💳"
+    },
+    {
+      "topic": "Induction cooktop heating the vessel through a magnetic field",
+      "hook": "Induction chulha garmi nahi deta, bartan khud garam hota hai! 🍳"
+    },
+    {
+      "topic": "Arduino resetting when a motor starts on shared power",
+      "hook": "Motor chalte hi Arduino restart? Code ki galti nahi! ⚡"
+    },
+    {
       "topic": "Barometer / pressure sensor",
       "hook": "Phone height nahi jaanta, sirf hawa ka dabaav naapta hai!",
       "module": "bmp280"

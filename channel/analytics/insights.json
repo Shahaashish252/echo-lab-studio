@@ -1,31 +1,30 @@
 {
-  "updated": "2026-12-22T00:47",
+  "updated": "2026-12-22T15:14",
   "videos": 63,
-  "summary": "Instagram is where the newer videos get real traction: the top Reels reach 900-1,200 views, with the most likes and saves, while YouTube Shorts for the same videos get almost nothing (under 50 views). On YouTube, only a few older videos broke out (500-700 views): the PIR motion sensor, the gyro robot and the clap switch. Most other videos on both platforms sit in the low views, so the 'X doesn't do Y, it only does Z' idea works but only some topics (gyro, joystick, compass) really catch on.",
-  "winningPattern": "Short 'X nahi, sirf Y' myth-busting titles about a familiar sensor (gyro, joystick, compass, touch, rain sensor) with a surprising one-line truth and an emoji, posted as Instagram Reels. The best ones pair a common gadget with a simple twist ('only 2 resistors', 'only senses the field'). On YouTube, the winners were curiosity questions or 'without it the robot falls' stories about motion, clap and gyro topics.",
+  "summary": "Your recent strongest reach is on Instagram: Gyro, Rain sensor, Joystick and Compass each got about 900-1,200 views, while most recent YouTube uploads stayed under 50. Older YouTube hits about robots, clap switches and motion sensors reached roughly 400-700 views. The \"X nahi, sirf Y\" title appears in both hits and flops, so the topic and the surprise matter more than the wording alone.",
+  "winningPattern": "A familiar part, gadget or robot + a hook that breaks a common belief or shows a visible failure + a short Hinglish title with the object named first (\"X ye nahi karta, sirf ye karta hai\" or \"X ke bina ye hota hai\"). Instagram Reels is currently the stronger platform; on YouTube, the older winners showed something happening, such as a robot falling or a whistle triggering a clap switch.",
   "doMore": [
-    "Post the 'X doesn't do Y, only does Z' format on Instagram first, since it gets about 10-30x the views of YouTube",
-    "Make more videos on motion and orientation sensors (gyro, joystick, compass, accelerometer), the strongest topic family on both platforms",
-    "Add a 'what if it was missing' story hook like 'Gyro ke bina robot gir jaata', which did well on YouTube",
-    "End with a question or a 'save this' prompt to increase shares and saves, which are weak on most videos",
-    "Reuse the top hooks with a different sensor and a fresh visual instead of repeating the same topic"
+    "Open on the object doing something surprising in the first second, then explain why",
+    "Pick things viewers have held or built with: joystick, gyro, rain sensor, flip cover, robot parts",
+    "Test visible-failure titles on YouTube, such as \"X ke bina\" or \"Y se bhi chal jaata hai\"",
+    "End with one save-worthy frame showing the working principle or wiring, and ask viewers to share it with a project partner",
+    "Compare each new video at the same age, such as 72 hours, on both platforms to see which topics really win"
   ],
   "stopDoing": [
-    "Generic 'Kaise kaam karta hai?' titles on niche parts (tap, lift door, smoke alarm), which stay under 30 views",
-    "Posting only to YouTube, or reposting identical Shorts there and expecting the Instagram result",
-    "Publishing near-duplicate topics (several clap switch, IR and breathalyzer videos) that split the audience"
+    "Using \"nahi, sirf\" on every title, especially when the viewer never held the wrong belief",
+    "Re-covering the same sensor with a near-identical angle, as with automatic taps, breathalyzers and touch sensors"
   ],
   "nextTopics": [
-    "Accelerometer in a phone",
-    "Potentiometer / volume knob",
-    "Hall effect sensor",
-    "Flex sensor",
-    "Servo motor angle"
+    "Optical mouse as a tiny camera",
+    "How a servo motor knows its angle",
+    "Metro card working without a battery",
+    "Induction cooktop heating the vessel through a magnetic field",
+    "Arduino resetting when a motor starts on shared power"
   ],
   "bestTimes": {
     "times": [
-      "17:00",
-      "22:00"
+      "22:00",
+      "17:00"
     ],
     "reason": "from our own posts: these hours averaged the most views (62 posts)"
   }
