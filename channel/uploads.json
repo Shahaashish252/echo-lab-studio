@@ -1226,10 +1226,16 @@
     "id": "hoiaDU0bk6k",
     "meta": "channel/videos/td3-xkc-y25-water-sensor.json",
     "date": "2026-12-20",
-    "status": "approved",
+    "status": "published",
     "topic": "Water dispenser fills without touching the water",
     "job": "20261220-205508",
-    "postAt": "2026-12-22T22:00"
+    "postAt": "2026-12-22T22:00",
+    "published": {
+      "youtube": "2026-12-22",
+      "instagram": "https://www.instagram.com/reel/DhQpIWcuSwl/",
+      "facebook": "https://www.facebook.com/reel/2305708366954543/"
+    },
+    "postedAt": "2026-12-22T23:30"
   },
   {
     "id": "NMGbKCa8NwM",
