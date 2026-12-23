@@ -1,0 +1,16 @@
+{
+  "id": "20261223-145601",
+  "topic": "Metro card working without a battery",
+  "hook": "Metro card mein battery nahi, phir chalta kaise? 💳",
+  "lang": "hi",
+  "started": "2026-12-23T14:56:01",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Metro card working without a battery (open with this hook: \"Metro card mein battery nahi, phir chalta kaise? 💳\")\" (rc522, Claude)",
+      "at": "2026-12-23T14:56:01"
+    }
+  ],
+  "format": "teardown3",
+  "module": "rc522"
+}
