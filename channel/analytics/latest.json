@@ -1,15 +1,24 @@
 {
-  "updated": "23 Dec 2026, 15:09",
+  "updated": "23 Dec 2026, 22:18",
   "youtube": {
     "subs": 9,
-    "views": 5101,
+    "views": 5104,
     "videos": [
+      {
+        "title": "Gate card ko power kahan se milti hai? 💳 #shorts",
+        "id": "BrdUh-qVgOI",
+        "status": "private",
+        "published": "2026-12-23",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Dispenser paani ko chhue bina kaise dekhta hai? 💧 #shorts",
         "id": "hoiaDU0bk6k",
         "status": "public",
         "published": "2026-12-22",
-        "views": 6,
+        "views": 9,
         "likes": 1,
         "comments": 0
       },
@@ -81,7 +90,7 @@
         "id": "7fSkamIkeME",
         "status": "public",
         "published": "2026-12-15",
-        "views": 18,
+        "views": 19,
         "likes": 0,
         "comments": 0
       },
@@ -446,21 +455,21 @@
         "comments": 0
       },
       {
-        "title": "2 kaante wala sensor paudhe ki pyaas jaanta hai 🌱 #shorts",
-        "id": "QaKoT26kQGU",
-        "status": "private",
-        "published": "2026-11-04",
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      {
         "title": "Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun? #shorts",
         "id": "yg0sWNjFBTs",
         "status": "public",
         "published": "2026-11-05",
         "views": 519,
         "likes": 7,
+        "comments": 0
+      },
+      {
+        "title": "Escalator Ko Pehle Se Pata Hai Aap Aa Rahe Ho #shorts",
+        "id": "W-y8kYyD_H0",
+        "status": "private",
+        "published": "2026-11-04",
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       {
@@ -1012,17 +1021,17 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 36,
+    "followers": 37,
     "posts": [
       {
         "title": "Dispenser mein camera nahi, sirf capacitor! 💧",
         "url": "https://www.instagram.com/reel/DhQpIWcuSwl/",
         "published": "2026-12-22",
-        "likes": 14,
+        "likes": 17,
         "comments": 0,
-        "reach": 507,
-        "views": 538,
-        "saved": 3,
+        "reach": 640,
+        "views": 676,
+        "saved": 5,
         "shares": 0
       },
       {

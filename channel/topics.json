@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "Optical mouse movement tracking",
+      "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️"
+    },
+    {
+      "topic": "Induction cooktop heating only suitable vessels",
+      "hook": "Induction on hai, par kaanch ka bartan thanda kyun? 🍳"
+    },
+    {
+      "topic": "Washing machine water level sensing with air pressure",
+      "hook": "Washing machine paani chhue bina level kaise jaanti hai? 🌊"
+    },
+    {
+      "topic": "Self-balancing robot tilt correction using gyro and accelerometer",
+      "hook": "Robot ko dhakka do, phir bhi girta kyun nahi? 🤖"
+    },
+    {
       "topic": "Optical mouse sensor",
       "hook": "Mouse hilna kaise jaanta hai? Andar chhota camera hai! 🖱️",
       "module": ""

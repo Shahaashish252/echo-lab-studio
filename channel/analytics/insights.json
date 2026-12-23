@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-23T14:55",
+  "updated": "2026-12-23T22:18",
   "videos": 64,
-  "summary": "Instagram is your stronger platform right now: Joystick, Gyro, Rain sensor and Compass each got about 900 to 1,200 views, while most recent YouTube uploads got under 50. Your early YouTube hits about robots, clap switches and PIR sensors reached roughly 400 to 700 views, but the data does not show why that dropped. The 'X nahi, sirf Y' title appears in both hits and flops, so the title style alone is not what makes a video work.",
-  "winningPattern": "A familiar part or object you can see doing something (joystick, rain sensor, compass, gyro, robot, clap switch), plus a hook that breaks a common belief or asks a surprising question, with a short Hinglish title naming the object and the twist. Instagram Reels currently gives the most views, likes and saves; on YouTube, the best past results came from robot and everyday-action demos.",
+  "summary": "Instagram now brings most of your views, and the best recent reels, about a familiar object or a motion sensor, reached roughly 650 to 1,200 views. YouTube did best in October and early November with robot, clap switch and motion sensor videos (about 400 to 700 views), but most later uploads got under 100. Likes, shares and saves are still low, and the data does not show why YouTube dropped.",
+  "winningPattern": "Subject: something people have used or seen in action (joystick, rain sensor, water dispenser, self-balancing robot, clap switch). Hook: challenge a common belief or ask about a strange behaviour, with the object visibly doing it. Title: simple Hinglish naming the object plus one surprise, such as 'X nahi, Y!' or 'Y kyun hota hai?'. Platform: Instagram leads for recent videos; YouTube's winners are mostly older robot and clap switch videos.",
   "doMore": [
-    "Open on the object in action in the first second, such as water hitting the sensor or the joystick moving, with the twist in large text.",
-    "Show one simple cause and effect per video, ending on a reveal that shows the hidden part inside.",
-    "End with a specific prompt to save or share, such as 'Apne project wale dost ko bhejo', and track whether shares and saves rise.",
-    "Test YouTube with 4 robot or clap-style action demos, using a different first frame and title from the Instagram version, then compare views after 7 days.",
-    "Alternate title styles between 'kyun?', 'kya hoga agar?' and 'X nahi, sirf Y', and compare results on similar topics."
+    "Open with the object in action in the first second, then reveal the hidden part",
+    "Pick everyday gadgets first, and introduce the sensor or module name after the hook",
+    "Test YouTube again with robot and 'why does it fail or get fooled' stories, like the whistle triggering a clap switch",
+    "End with one useful takeaway or maker tip and ask viewers to save or share it",
+    "Alternate 'nahi, sirf' titles with 'kyun' questions, then compare views, shares and saves after 7 days"
   ],
   "stopDoing": [
-    "Stop using 'nahi... sirf' as the default title for almost every video.",
-    "Stop leading with abstract measurement terms like velocity, capacitance or field when a visible action can explain the idea.",
-    "Stop repeating a topic with nearly the same angle, such as touch sensor, automatic tap or breathalyzer, unless the hook and demo are clearly new."
+    "Using the same 'nahi, sirf' title formula on nearly every video",
+    "Repeating a topic with the same angle, such as touch sensor or breathalyzer",
+    "Leading with part names or abstract terms like geophone, TDS or encoder"
   ],
   "nextTopics": [
-    "Optical mouse sensor",
-    "Servo motor position feedback",
-    "Cycle speedometer with magnet sensor",
-    "Noise cancelling headphones",
-    "Induction cooktop"
+    "Optical mouse movement tracking",
+    "Metro card working without a battery",
+    "Induction cooktop heating only suitable vessels",
+    "Washing machine water level sensing with air pressure",
+    "Self-balancing robot tilt correction using gyro and accelerometer"
   ],
   "bestTimes": {
     "times": [
