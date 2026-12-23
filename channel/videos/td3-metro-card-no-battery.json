@@ -1,0 +1,43 @@
+{
+  "file": "out/auto/metro-card-no-battery.mp4",
+  "title": "Gate card ko power kahan se milti hai? 💳 #shorts",
+  "description": "Jis card mein battery hi nahi, uski chip jaagti kaise hai?\nRC522 reader se poora funda samjho.\n🧲 Reader ki coil magnetic field banati hai\n⚡ Card ki coil usse power leti hai\n📶 Card load badal kar jawab deta hai\n⚠️ RC522 ko 3.3 V do, 5 V nahi\nAise aur 3D explainers ke liye Echo Lab 3D subscribe karo!\n#shorts #RFID #RC522 #MetroCard #Arduino #Electronics #EchoLab3D\n\nSources:\nhttps://en.wikipedia.org/wiki/Contactless_smart_card\nhttps://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html\nhttps://en.wikipedia.org/wiki/ISO/IEC_14443\nhttps://www.nxp.com/docs/en/data-sheet/MFRC522.pdf",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Contactless_smart_card",
+    "https://www.righto.com/2024/06/montreal-mifare-ultralight-nfc.html",
+    "https://en.wikipedia.org/wiki/ISO/IEC_14443",
+    "https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf",
+    "https://lastminuteengineers.com/how-rfid-works-rc522-arduino-tutorial/",
+    "https://techcrunch.com/2022/11/02/india-delhi-metro-smart-card-bug",
+    "https://en.wikipedia.org/wiki/MIFARE"
+  ],
+  "tags": [
+    "metro card kaise kaam karta hai",
+    "metro card without battery",
+    "contactless card working",
+    "RFID kaise kaam karta hai",
+    "RC522 RFID reader",
+    "RC522 Arduino",
+    "NFC card working hindi",
+    "RFID project for students",
+    "electronics in hindi",
+    "Arduino project hindi",
+    "load modulation hindi",
+    "13.56 MHz RFID"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Metro card: battery nahi, phir chalta kaise?",
+  "format": "teardown3",
+  "captions": "out/auto/metro-card-no-battery.srt",
+  "social": {
+    "instagram": "Metro card mein battery nahi, sirf coil aur chip! 💳\nReader ki magnetic field se chip ko power milti hai ⚡\nCard apna load badal kar jawab deta hai 📶\nRC522 project mein 3.3 V hi lagana ⚠️\nYe us dost ko bhejo jo Arduino banata hai 🤖\nProject ke liye save karo 📌\nAapka RC522 kabhi card scan karne se mana kiya hai? Comment karo 👇\n#RFID #Arduino #Electronics #MetroCard #EchoLab3D",
+    "tiktok": "Metro card bina battery kaise chalta hai? 💳⚡ #RFID #Arduino #Electronics #MetroCard #EchoLab3D"
+  }
+}

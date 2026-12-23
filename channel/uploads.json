@@ -1245,5 +1245,14 @@
     "topic": "Flex sensor",
     "job": "20261222-004754",
     "postAt": "2026-12-23T22:00"
+  },
+  {
+    "id": "BrdUh-qVgOI",
+    "meta": "channel/videos/td3-metro-card-no-battery.json",
+    "date": "2026-12-23",
+    "status": "approved",
+    "topic": "Metro card working without a battery",
+    "job": "20261223-145601",
+    "postAt": "2026-12-24T22:00"
   }
 ]

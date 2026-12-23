@@ -1,9 +1,18 @@
 {
-  "updated": "22 Dec 2026, 22:37",
+  "updated": "23 Dec 2026, 15:09",
   "youtube": {
     "subs": 9,
-    "views": 5092,
+    "views": 5101,
     "videos": [
+      {
+        "title": "Dispenser paani ko chhue bina kaise dekhta hai? 💧 #shorts",
+        "id": "hoiaDU0bk6k",
+        "status": "public",
+        "published": "2026-12-22",
+        "views": 6,
+        "likes": 1,
+        "comments": 0
+      },
       {
         "title": "Flex sensor mudta hai ya sirf badalta? 🤔 #shorts",
         "id": "NMGbKCa8NwM",
@@ -18,16 +27,7 @@
         "id": "WbFCDQJSDcM",
         "status": "public",
         "published": "2026-12-21",
-        "views": 9,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Dispenser paani ko chhue bina kaise dekhta hai? 💧 #shorts",
-        "id": "hoiaDU0bk6k",
-        "status": "private",
-        "published": "2026-12-20",
-        "views": 0,
+        "views": 10,
         "likes": 0,
         "comments": 0
       },
@@ -853,12 +853,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-24",
-        "views": 18,
-        "minutes": 0,
-        "subs": 0
-      },
-      {
         "day": "2026-11-25",
         "views": 20,
         "minutes": 1,
@@ -1007,6 +1001,12 @@
         "views": 27,
         "minutes": 9,
         "subs": 0
+      },
+      {
+        "day": "2026-12-20",
+        "views": 10,
+        "minutes": 2,
+        "subs": 0
       }
     ]
   },
@@ -1014,6 +1014,17 @@
     "username": "echo.lab3d",
     "followers": 36,
     "posts": [
+      {
+        "title": "Dispenser mein camera nahi, sirf capacitor! 💧",
+        "url": "https://www.instagram.com/reel/DhQpIWcuSwl/",
+        "published": "2026-12-22",
+        "likes": 14,
+        "comments": 0,
+        "reach": 507,
+        "views": 538,
+        "saved": 3,
+        "shares": 0
+      },
       {
         "title": "Rain sensor paani nahi, sirf short circuit pakadta hai! 🌧️",
         "url": "https://www.instagram.com/reel/DhN7DYjTryi/",
@@ -1277,17 +1288,6 @@
         "views": 318,
         "saved": 2,
         "shares": 2
-      },
-      {
-        "title": "Zameen ki halchal ek coil kaise pakadti hai? 🌍",
-        "url": "https://www.instagram.com/reel/DgHqhiykYwK/",
-        "published": "2026-11-24",
-        "likes": 8,
-        "comments": 6,
-        "reach": 450,
-        "views": 503,
-        "saved": 1,
-        "shares": 0
       }
     ]
   }

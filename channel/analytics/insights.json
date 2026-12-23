@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-22T22:37",
-  "videos": 63,
-  "summary": "On Instagram, short surprise explainers about familiar maker parts are working best: the Gyro, Rain sensor and Joystick videos each passed 1,100 views, and Compass got the most saves. YouTube is weak right now, with most recent videos under 50 views, although several October to early November videos reached about 400-700. The \"X nahi, sirf Y\" title alone is not enough, because many videos using it stayed under 200 Instagram views.",
-  "winningPattern": "Subject: a part or module makers have handled (gyro, rain sensor, joystick, compass), or a robot or project behaving in a visible way (falling, following a line, reacting to a clap). Hook: break a common belief, then reveal the simple trick inside. Title: short Hinglish, one concrete object plus one surprise, with an emoji. Platform: Instagram for current reach; on YouTube, the past winners showed a robot or project action (Gyro robot, Clap switch, Line follower) or explained PIR motion sensing.",
+  "updated": "2026-12-23T14:55",
+  "videos": 64,
+  "summary": "Instagram is your stronger platform right now: Joystick, Gyro, Rain sensor and Compass each got about 900 to 1,200 views, while most recent YouTube uploads got under 50. Your early YouTube hits about robots, clap switches and PIR sensors reached roughly 400 to 700 views, but the data does not show why that dropped. The 'X nahi, sirf Y' title appears in both hits and flops, so the title style alone is not what makes a video work.",
+  "winningPattern": "A familiar part or object you can see doing something (joystick, rain sensor, compass, gyro, robot, clap switch), plus a hook that breaks a common belief or asks a surprising question, with a short Hinglish title naming the object and the twist. Instagram Reels currently gives the most views, likes and saves; on YouTube, the best past results came from robot and everyday-action demos.",
   "doMore": [
-    "Open on the object doing something visible in the first second (robot falls, reading jumps, motor turns), then explain why.",
-    "Pick parts from Arduino and robotics kits, and show the inside or the signal that proves the surprise.",
-    "Test a YouTube-specific cut that starts with a robot or project action, and compare it with the Instagram version over 5 uploads.",
-    "End with a specific reason to save or share, such as a wiring tip or a common project mistake.",
-    "Make follow-ups to winners: gyro drift, why a rain sensor corrodes, how a joystick's centre drifts."
+    "Open on the object in action in the first second, such as water hitting the sensor or the joystick moving, with the twist in large text.",
+    "Show one simple cause and effect per video, ending on a reveal that shows the hidden part inside.",
+    "End with a specific prompt to save or share, such as 'Apne project wale dost ko bhejo', and track whether shares and saves rise.",
+    "Test YouTube with 4 robot or clap-style action demos, using a different first frame and title from the Instagram version, then compare views after 7 days.",
+    "Alternate title styles between 'kyun?', 'kya hoga agar?' and 'X nahi, sirf Y', and compare results on similar topics."
   ],
   "stopDoing": [
-    "Using \"nahi..., sirf...\" on nearly every title; vary it with visible failures and \"andar kya hai\" reveals.",
-    "Generic \"Yeh kaise kaam karta hai? 🤔\" titles with no surprise in them.",
-    "Reposting the same idea with only small wording changes (tap, breathalyzer, touch sensor, UV), unless it has a new angle or demo."
+    "Stop using 'nahi... sirf' as the default title for almost every video.",
+    "Stop leading with abstract measurement terms like velocity, capacitance or field when a visible action can explain the idea.",
+    "Stop repeating a topic with nearly the same angle, such as touch sensor, automatic tap or breathalyzer, unless the hook and demo are clearly new."
   ],
   "nextTopics": [
-    "Servo motor's hidden potentiometer",
-    "MPU6050 gyro drift",
-    "Optical mouse image sensor",
-    "Cycle speedometer with Hall sensor",
-    "Relay module switching a high-voltage load"
+    "Optical mouse sensor",
+    "Servo motor position feedback",
+    "Cycle speedometer with magnet sensor",
+    "Noise cancelling headphones",
+    "Induction cooktop"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "17:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (62 posts)"
+    "reason": "from our own posts: these hours averaged the most views (63 posts)"
   }
 }

@@ -1,44 +1,34 @@
 {
   "queue": [
     {
-      "topic": "Servo motor's hidden potentiometer",
-      "hook": "Servo ko apna angle kaise pata? Andar ek knob hai! ⚙️"
+      "topic": "Optical mouse sensor",
+      "hook": "Mouse hilna kaise jaanta hai? Andar chhota camera hai! 🖱️",
+      "module": ""
+    },
+    {
+      "topic": "Cycle speedometer with magnet sensor",
+      "hook": "Speedometer pahiya nahi dekhta, sirf magnet ginta hai! 🚲",
+      "module": "hall"
+    },
+    {
+      "topic": "Noise cancelling headphones",
+      "hook": "Shor mitane ke liye headphone aur shor banata hai! 🎧",
+      "module": ""
+    },
+    {
+      "topic": "Induction cooktop",
+      "hook": "Aag nahi, phir bartan garam kaise hua? 🍳",
+      "module": ""
     },
     {
       "topic": "MPU6050 gyro drift",
-      "hook": "Robot ruka hai, phir angle kyun badal raha hai? 🤖"
-    },
-    {
-      "topic": "Optical mouse image sensor",
-      "hook": "Aapke mouse ke andar sach mein camera hai! 🖱️"
-    },
-    {
-      "topic": "Cycle speedometer with Hall sensor",
-      "hook": "Speedometer speed nahi dekhta, sirf magnet ke chakkar ginta hai 🚲"
+      "hook": "Robot ruka hai, phir angle kyun badal raha hai? 🤖",
+      "module": "mpu6050"
     },
     {
       "topic": "Relay module switching a high-voltage load",
-      "hook": "5V ka Arduino 220V ka bulb kaise chalata hai? 💡"
-    },
-    {
-      "topic": "Optical mouse as a tiny camera",
-      "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
-    },
-    {
-      "topic": "How a servo motor knows its angle",
-      "hook": "Servo ko apna angle kaise pata? Andar jaasoos hai! ⚙️"
-    },
-    {
-      "topic": "Metro card working without a battery",
-      "hook": "Metro card mein battery nahi, phir chalta kaise? 💳"
-    },
-    {
-      "topic": "Induction cooktop heating the vessel through a magnetic field",
-      "hook": "Induction chulha garmi nahi deta, bartan khud garam hota hai! 🍳"
-    },
-    {
-      "topic": "Arduino resetting when a motor starts on shared power",
-      "hook": "Motor chalte hi Arduino restart? Code ki galti nahi! ⚡"
+      "hook": "5V ka Arduino 220V ka bulb kaise chalata hai? 💡",
+      "module": ""
     },
     {
       "topic": "Barometer / pressure sensor",
@@ -245,6 +235,7 @@
     "Touch sensor TTP223 and body capacitance",
     "Why a rain sensor measures water without drinking it",
     "Water dispenser fills without touching the water",
-    "Flex sensor"
+    "Flex sensor",
+    "Metro card working without a battery"
   ]
 }
