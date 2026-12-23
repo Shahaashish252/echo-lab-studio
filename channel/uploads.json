@@ -1241,10 +1241,16 @@
     "id": "NMGbKCa8NwM",
     "meta": "channel/videos/td3-flex-sensor-myth.json",
     "date": "2026-12-22",
-    "status": "approved",
+    "status": "published",
     "topic": "Flex sensor",
     "job": "20261222-004754",
-    "postAt": "2026-12-23T22:00"
+    "postAt": "2026-12-23T22:00",
+    "published": {
+      "youtube": "2026-12-23",
+      "instagram": "https://www.instagram.com/reel/DhTGnfMB0S-/",
+      "facebook": "https://www.facebook.com/reel/1959727045449265/"
+    },
+    "postedAt": "2026-12-23T22:26"
   },
   {
     "id": "BrdUh-qVgOI",
