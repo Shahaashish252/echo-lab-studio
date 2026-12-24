@@ -1,9 +1,18 @@
 {
-  "updated": "23 Dec 2026, 22:18",
+  "updated": "24 Dec 2026, 15:32",
   "youtube": {
     "subs": 9,
-    "views": 5104,
+    "views": 5143,
     "videos": [
+      {
+        "title": "Flex sensor mudta hai ya sirf badalta? 🤔 #shorts",
+        "id": "NMGbKCa8NwM",
+        "status": "public",
+        "published": "2026-12-23",
+        "views": 40,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Gate card ko power kahan se milti hai? 💳 #shorts",
         "id": "BrdUh-qVgOI",
@@ -18,17 +27,8 @@
         "id": "hoiaDU0bk6k",
         "status": "public",
         "published": "2026-12-22",
-        "views": 9,
+        "views": 11,
         "likes": 1,
-        "comments": 0
-      },
-      {
-        "title": "Flex sensor mudta hai ya sirf badalta? 🤔 #shorts",
-        "id": "NMGbKCa8NwM",
-        "status": "private",
-        "published": "2026-12-21",
-        "views": 0,
-        "likes": 0,
         "comments": 0
       },
       {
@@ -45,7 +45,7 @@
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 9,
+        "views": 11,
         "likes": 0,
         "comments": 0
       },
@@ -72,7 +72,7 @@
         "id": "3Jp56zLopvE",
         "status": "public",
         "published": "2026-12-17",
-        "views": 32,
+        "views": 33,
         "likes": 1,
         "comments": 0
       },
@@ -862,12 +862,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-25",
-        "views": 20,
-        "minutes": 1,
-        "subs": 0
-      },
-      {
         "day": "2026-11-26",
         "views": 14,
         "minutes": 2,
@@ -1016,6 +1010,12 @@
         "views": 10,
         "minutes": 2,
         "subs": 0
+      },
+      {
+        "day": "2026-12-21",
+        "views": 12,
+        "minutes": 2,
+        "subs": 0
       }
     ]
   },
@@ -1024,13 +1024,24 @@
     "followers": 37,
     "posts": [
       {
+        "title": "Flex sensor mudta nahi, sirf resistance badalta hai! 🤯",
+        "url": "https://www.instagram.com/reel/DhTGnfMB0S-/",
+        "published": "2026-12-23",
+        "likes": 6,
+        "comments": 0,
+        "reach": 268,
+        "views": 305,
+        "saved": 2,
+        "shares": 0
+      },
+      {
         "title": "Dispenser mein camera nahi, sirf capacitor! 💧",
         "url": "https://www.instagram.com/reel/DhQpIWcuSwl/",
         "published": "2026-12-22",
         "likes": 17,
         "comments": 0,
-        "reach": 640,
-        "views": 676,
+        "reach": 661,
+        "views": 691,
         "saved": 5,
         "shares": 0
       },
@@ -1041,7 +1052,7 @@
         "likes": 24,
         "comments": 0,
         "reach": 1076,
-        "views": 1160,
+        "views": 1162,
         "saved": 4,
         "shares": 2
       },
@@ -1052,7 +1063,7 @@
         "likes": 0,
         "comments": 0,
         "reach": 130,
-        "views": 151,
+        "views": 152,
         "saved": 0,
         "shares": 0
       },
@@ -1286,17 +1297,6 @@
         "views": 137,
         "saved": 0,
         "shares": 0
-      },
-      {
-        "title": "Phone ka battery % koi sensor seedha nahi padhta 🔋",
-        "url": "https://www.instagram.com/reel/DgSTGLrzjWg/",
-        "published": "2026-11-28",
-        "likes": 5,
-        "comments": 0,
-        "reach": 293,
-        "views": 318,
-        "saved": 2,
-        "shares": 2
       }
     ]
   }

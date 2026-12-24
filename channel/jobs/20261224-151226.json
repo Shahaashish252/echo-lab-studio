@@ -4,7 +4,7 @@
   "hook": "No eyes, yet it avoids your sofa legs! 🤖",
   "lang": "hi",
   "started": "2026-12-24T15:12:26",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Robot vacuum avoids sofa legs and beds (open with this hook: \"No eyes, yet it avoids your sofa legs! 🤖\")\" (vl53l0x, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "vl53l0x"
+  "module": "vl53l0x",
+  "finished": "2026-12-24T15:32:21",
+  "uploadId": "VnygJYCchd4"
 }

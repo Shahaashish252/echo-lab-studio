@@ -1,0 +1,40 @@
+{
+  "file": "out/auto/robot-vacuum-laser-sense.mp4",
+  "title": "Bina aankh vacuum sofa se kaise bachta? 🤖 #shorts",
+  "description": "Aankhen nahi, phir bhi sofa leg ka pata? 🤖\nAise sensor apni laser light ka time naapte hain.\n🔦 940 nm invisible infrared laser\n⏱️ 1 m par round trip kareeb 6.7 ns\n📏 Default mode mein 50 mm se 1.2 m\n🧠 Chip distance nikaal ke I2C se bhejti hai\nAise aur 3D explainers ke liye Echo Lab 3D subscribe karo!\n#shorts #VL53L0X #Arduino #RobotVacuum #Sensors #Electronics #Robotics #EchoLab3D\n\nSources:\nhttps://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-sensor-breakout/overview\nhttps://www.pololu.com/file/download/VL53L0X.pdf?file_id=0J1187\nhttps://www.eejournal.com/industry_news/20160606-02\nhttps://robovacguide.com/robot-vacuum-sensors-explained/",
+  "sources": [
+    "https://learn.adafruit.com/adafruit-vl53l0x-micro-lidar-distance-sensor-breakout/overview",
+    "https://www.pololu.com/file/download/VL53L0X.pdf?file_id=0J1187",
+    "https://www.eejournal.com/industry_news/20160606-02",
+    "https://robovacguide.com/robot-vacuum-sensors-explained/"
+  ],
+  "tags": [
+    "VL53L0X sensor",
+    "VL53L0X Hindi",
+    "time of flight sensor",
+    "laser distance sensor",
+    "robot vacuum sensor",
+    "robot vacuum kaise kaam karta hai",
+    "ToF sensor Arduino",
+    "VL53L0X Arduino",
+    "obstacle avoidance robot",
+    "Arduino sensors Hindi",
+    "electronics Hindi",
+    "robotics for students"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Aankhen nahi, phir bhi sofa leg se bachta!",
+  "format": "teardown3",
+  "captions": "out/auto/robot-vacuum-laser-sense.srt",
+  "social": {
+    "instagram": "Aankhen nahi, phir bhi sofa leg se bachta! 🤖\nAise sensor apni invisible laser ka time naapte hain.\nLight takra ke lautti hai, chip distance nikaalti hai.\nMudna ya rukna robot ka software decide karta hai.\nYe us dost ko bhejo jo robot banata hai 🤖\nProject banate waqt kaam aayega, save karo.\nAapke ghar mein vacuum kis cheez se takrata hai?\n#VL53L0X #Arduino #Robotics #Electronics #EchoLab3D",
+    "tiktok": "Aankhen nahi, phir bhi sofa leg ka pata! Laser ka time naapne wala sensor 🤖 #VL53L0X #Arduino #Robotics #Sensors #Electronics"
+  }
+}

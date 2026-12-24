@@ -1260,5 +1260,14 @@
     "topic": "Metro card working without a battery",
     "job": "20261223-145601",
     "postAt": "2026-12-24T22:00"
+  },
+  {
+    "id": "VnygJYCchd4",
+    "meta": "channel/videos/td3-robot-vacuum-laser-sense.json",
+    "date": "2026-12-24",
+    "status": "approved",
+    "topic": "Robot vacuum avoids sofa legs and beds",
+    "job": "20261224-151226",
+    "postAt": "2026-12-25T22:00"
   }
 ]

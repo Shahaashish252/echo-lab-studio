@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-23T22:18",
-  "videos": 64,
-  "summary": "Instagram now brings most of your views, and the best recent reels, about a familiar object or a motion sensor, reached roughly 650 to 1,200 views. YouTube did best in October and early November with robot, clap switch and motion sensor videos (about 400 to 700 views), but most later uploads got under 100. Likes, shares and saves are still low, and the data does not show why YouTube dropped.",
-  "winningPattern": "Subject: something people have used or seen in action (joystick, rain sensor, water dispenser, self-balancing robot, clap switch). Hook: challenge a common belief or ask about a strange behaviour, with the object visibly doing it. Title: simple Hinglish naming the object plus one surprise, such as 'X nahi, Y!' or 'Y kyun hota hai?'. Platform: Instagram leads for recent videos; YouTube's winners are mostly older robot and clap switch videos.",
+  "updated": "2026-12-24T15:11",
+  "videos": 65,
+  "summary": "Instagram is where people are watching now: your best Reels, on joystick, gyro, rain sensor and compass, reached about 800 to 1,100 people each, while most others stayed under 400. YouTube Shorts had several videos with 380 to 680 views around late October and early November, but recent ones mostly get under 50. Likes, shares and saves are still very small, so treat these patterns as leads to test rather than proven rules.",
+  "winningPattern": "Subject: a familiar object or popular module you can picture doing something (joystick, gyro, rain sensor, compass, water dispenser). Hook: break a common belief or ask a puzzling everyday question, then reveal one simple mechanism. Title: short Hinglish, object name first, in the style 'X yeh nahi karta, sirf yeh karta hai' plus one emoji. The wording alone is not enough, since several videos with it did poorly. Platform: Instagram Reels currently leads. On YouTube, the earlier hits mostly showed a visible action, such as a robot balancing or a clap switching something on.",
   "doMore": [
-    "Open with the object in action in the first second, then reveal the hidden part",
-    "Pick everyday gadgets first, and introduce the sensor or module name after the hook",
-    "Test YouTube again with robot and 'why does it fail or get fooled' stories, like the whistle triggering a clap switch",
-    "End with one useful takeaway or maker tip and ask viewers to save or share it",
-    "Alternate 'nahi, sirf' titles with 'kyun' questions, then compare views, shares and saves after 7 days"
+    "Pick objects viewers have touched or seen working, and show the object in action in the first second before any circuit diagram.",
+    "Make one surprising claim per video, with a payoff the viewer can repeat to a friend in one sentence.",
+    "For YouTube, test 5 videos that open on visible movement or failure (robot falling, switch triggering on a whistle) and compare views after 7 days.",
+    "End with a specific reason to save or share, such as 'Project banate waqt kaam aayega, save karo'.",
+    "Remake 2 early YouTube hits (gyro balancing robot, clap switch whistle) as fresh Reels, since they show no Instagram numbers."
   ],
   "stopDoing": [
-    "Using the same 'nahi, sirf' title formula on nearly every video",
-    "Repeating a topic with the same angle, such as touch sensor or breathalyzer",
-    "Leading with part names or abstract terms like geophone, TDS or encoder"
+    "Using 'nahi, sirf' on abstract or niche subjects where viewers have no belief to break, such as encoder counting.",
+    "Repeating the same sensor with a near-identical angle, such as touch, breathalyzer or automatic tap videos.",
+    "Opening with the module's part number or technical name, such as KY-038 or FC-51, instead of the everyday situation."
   ],
   "nextTopics": [
-    "Optical mouse movement tracking",
-    "Metro card working without a battery",
-    "Induction cooktop heating only suitable vessels",
-    "Washing machine water level sensing with air pressure",
-    "Self-balancing robot tilt correction using gyro and accelerometer"
+    "Optical mouse sensor",
+    "Car rain-sensing wiper",
+    "Cycle speedometer with Hall sensor",
+    "Volume knob potentiometer",
+    "Coin-type phone vibration motor"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "17:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (63 posts)"
+    "reason": "from our own posts: these hours averaged the most views (64 posts)"
   }
 }

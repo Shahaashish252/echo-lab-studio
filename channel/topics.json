@@ -1,39 +1,28 @@
 {
   "queue": [
     {
-      "topic": "Optical mouse movement tracking",
-      "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️"
-    },
-    {
-      "topic": "Induction cooktop heating only suitable vessels",
-      "hook": "Induction on hai, par kaanch ka bartan thanda kyun? 🍳"
-    },
-    {
-      "topic": "Washing machine water level sensing with air pressure",
-      "hook": "Washing machine paani chhue bina level kaise jaanti hai? 🌊"
-    },
-    {
-      "topic": "Self-balancing robot tilt correction using gyro and accelerometer",
-      "hook": "Robot ko dhakka do, phir bhi girta kyun nahi? 🤖"
-    },
-    {
-      "topic": "Optical mouse sensor",
-      "hook": "Mouse hilna kaise jaanta hai? Andar chhota camera hai! 🖱️",
+      "topic": "Car rain-sensing wiper",
+      "hook": "Wiper baarish dekhta nahi, roshni ka hisaab rakhta hai! 🌧️",
       "module": ""
     },
     {
-      "topic": "Cycle speedometer with magnet sensor",
-      "hook": "Speedometer pahiya nahi dekhta, sirf magnet ginta hai! 🚲",
+      "topic": "Cycle speedometer with Hall sensor",
+      "hook": "Speedometer speed nahi dekhta, sirf magnet ginta hai! 🚲",
       "module": "hall"
+    },
+    {
+      "topic": "Optical mouse movement tracking",
+      "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
+      "module": ""
+    },
+    {
+      "topic": "Induction cooktop heating only suitable vessels",
+      "hook": "Induction on hai, par kaanch ka bartan thanda kyun? 🍳",
+      "module": ""
     },
     {
       "topic": "Noise cancelling headphones",
       "hook": "Shor mitane ke liye headphone aur shor banata hai! 🎧",
-      "module": ""
-    },
-    {
-      "topic": "Induction cooktop",
-      "hook": "Aag nahi, phir bartan garam kaise hua? 🍳",
       "module": ""
     },
     {
@@ -66,11 +55,6 @@
       "hook": "Phone ko aapke kadam kaise pata chalte hain?",
       "module": "adxl345",
       "fresh60": true
-    },
-    {
-      "topic": "Rain sensor on a car windshield",
-      "hook": "Wiper baarish nahi dekhta, sirf roshni ka bounce naapta hai",
-      "module": ""
     },
     {
       "topic": "Fitness band step counter",
@@ -152,11 +136,6 @@
       "topic": "Iron box current measured without cutting wires",
       "hook": "How do they measure current without cutting the wire? ⚡",
       "module": "acs712"
-    },
-    {
-      "topic": "Robot vacuum avoids sofa legs and beds",
-      "hook": "No eyes, yet it avoids your sofa legs! 🤖",
-      "module": "vl53l0x"
     }
   ],
   "done": [
@@ -252,6 +231,7 @@
     "Why a rain sensor measures water without drinking it",
     "Water dispenser fills without touching the water",
     "Flex sensor",
-    "Metro card working without a battery"
+    "Metro card working without a battery",
+    "Robot vacuum avoids sofa legs and beds"
   ]
 }
