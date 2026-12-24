@@ -1,0 +1,16 @@
+{
+  "id": "20261224-151226",
+  "topic": "Robot vacuum avoids sofa legs and beds",
+  "hook": "No eyes, yet it avoids your sofa legs! 🤖",
+  "lang": "hi",
+  "started": "2026-12-24T15:12:26",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Robot vacuum avoids sofa legs and beds (open with this hook: \"No eyes, yet it avoids your sofa legs! 🤖\")\" (vl53l0x, Claude)",
+      "at": "2026-12-24T15:12:26"
+    }
+  ],
+  "format": "teardown3",
+  "module": "vl53l0x"
+}
