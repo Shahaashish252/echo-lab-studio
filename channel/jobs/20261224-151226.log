@@ -11,3 +11,38 @@
   Bina aankh vacuum sofa se kaise bachta? 🤖 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded piper-tts
+ Downloaded onnxruntime
+Installed 12 packages in 18ms
+[0;93m2026-12-24 15:16:37.274500970 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.39s  आँखें नहीं, फिर भी सोफ़ा लेग से बचता!
+  a2    2.88s  ऐसा ही लेज़र दूरी सेंसर, दो मीटर तक।
+  a3    2.81s  लेज़र से अदृश्य इन्फ़्रारेड रोशनी निकलती है।
+  a4    2.56s  क्लास वन लेज़र, आँखों के लिए सेफ़।
+  a5    2.76s  लौटती रोशनी को एस पी ए डी ऐरे पकड़ता।
+  a6    2.77s  चिप खुद दूरी निकालकर आई टू सी भेजती।
+  b1    2.26s  पहले इन्फ़्रारेड पल्स बाहर जाती है।
+  b2    2.35s  पल्स सोफ़े के पैर से टकराकर लौटती है।
+  b3    3.26s  रीडिंग तैयार, तो जी पी आई ओ वन सिग्नल।
+  b4    3.23s  चीज़ जितनी दूर, रोशनी को उतना ज़्यादा समय।
+  b5    3.33s  दूरी बराबर रोशनी की स्पीड गुणा समय, बटा दो।
+  b6    4.19s  एक मीटर पर आना-जाना, करीब छह दशमलव सात नैनोसेकंड।
+  c1    3.44s  डिफ़ॉल्ट में पचास मिलीमीटर से एक दशमलव दो मीटर।
+  c2    2.91s  वैक्यूम, फ़ोन कैमरा और बिना छुए नल।
+  c3    2.85s  बाहर की रोशनी और काली सतह, मुश्किल।
+  c4    4.30s  पाँच वोल्ट बोर्ड? रेगुलेटर, लेवल शिफ़्टर वाला ब्रेकआउट लो।
+  c5    2.89s  रोबोट बनाने वाले दोस्त को भेजो, सेव करो!
+  voice (Piper pratham, local) 51.2s at length 1.05
+
+== 3D model + drawings (render tools)
