@@ -1256,10 +1256,17 @@
     "id": "BrdUh-qVgOI",
     "meta": "channel/videos/td3-metro-card-no-battery.json",
     "date": "2026-12-23",
-    "status": "approved",
+    "status": "published",
     "topic": "Metro card working without a battery",
     "job": "20261223-145601",
-    "postAt": "2026-12-24T22:00"
+    "postAt": "2026-12-24T22:00",
+    "published": {
+      "youtube": "2026-12-24",
+      "instagram": "https://www.instagram.com/reel/DhVoztJCv6s/",
+      "instagram_story": "18157580788633169",
+      "facebook": "https://www.facebook.com/reel/4652387591672048/"
+    },
+    "postedAt": "2026-12-24T22:03"
   },
   {
     "id": "VnygJYCchd4",
