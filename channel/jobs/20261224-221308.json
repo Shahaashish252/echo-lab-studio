@@ -1,0 +1,16 @@
+{
+  "id": "20261224-221308",
+  "topic": "Washing machine checks how dirty the water is",
+  "hook": "How does the washer know the water is dirty? 🧺",
+  "lang": "hi",
+  "started": "2026-12-24T22:13:08",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Washing machine checks how dirty the water is (open with this hook: \"How does the washer know the water is dirty? 🧺\")\" (turbidity, Claude)",
+      "at": "2026-12-24T22:13:08"
+    }
+  ],
+  "format": "teardown3",
+  "module": "turbidity"
+}
