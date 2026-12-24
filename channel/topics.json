@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Optical mouse has a tiny camera inside",
+      "hook": "Aapke mouse ke andar camera chhupa hai! 🖱️",
+      "module": ""
+    },
+    {
+      "topic": "Petrol pump nozzle auto cut-off using air pressure",
+      "hook": "Tank full hua, nozzle ko kaise pata chala? ⛽",
+      "module": ""
+    },
+    {
+      "topic": "Induction cooktop heats the pan using a magnetic field",
+      "hook": "Bina aag ke bartan garam kaise hua? 🍳",
+      "module": ""
+    },
+    {
+      "topic": "Wireless charging through two coils",
+      "hook": "Bina taar ke phone mein bijli kaise ghusi? 🔋",
+      "module": ""
+    },
+    {
       "topic": "Car rain-sensing wiper",
       "hook": "Wiper baarish dekhta nahi, roshni ka hisaab rakhta hai! 🌧️",
       "module": ""
@@ -9,11 +29,6 @@
       "topic": "Cycle speedometer with Hall sensor",
       "hook": "Speedometer speed nahi dekhta, sirf magnet ginta hai! 🚲",
       "module": "hall"
-    },
-    {
-      "topic": "Optical mouse movement tracking",
-      "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
-      "module": ""
     },
     {
       "topic": "Induction cooktop heating only suitable vessels",
@@ -33,16 +48,6 @@
     {
       "topic": "Relay module switching a high-voltage load",
       "hook": "5V ka Arduino 220V ka bulb kaise chalata hai? 💡",
-      "module": ""
-    },
-    {
-      "topic": "Barometer / pressure sensor",
-      "hook": "Phone height nahi jaanta, sirf hawa ka dabaav naapta hai!",
-      "module": "bmp280"
-    },
-    {
-      "topic": "Wireless charger",
-      "hook": "Wireless charger hawa se nahi, sirf magnetic field se charge karta hai",
       "module": ""
     },
     {
@@ -111,16 +116,6 @@
       "topic": "RFID and NFC",
       "hook": "How a card with no battery pays for your metro ride.",
       "module": ""
-    },
-    {
-      "topic": "CMOS camera sensor",
-      "hook": "Every photo is millions of tiny light buckets.",
-      "module": ""
-    },
-    {
-      "topic": "Washing machine checks how dirty the water is",
-      "hook": "How does the washer know the water is dirty? 🧺",
-      "module": "turbidity"
     },
     {
       "topic": "Printer knows when paper runs out",
@@ -232,6 +227,7 @@
     "Water dispenser fills without touching the water",
     "Flex sensor",
     "Metro card working without a battery",
-    "Robot vacuum avoids sofa legs and beds"
+    "Robot vacuum avoids sofa legs and beds",
+    "Washing machine checks how dirty the water is"
   ]
 }

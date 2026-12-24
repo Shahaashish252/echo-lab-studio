@@ -4,7 +4,7 @@
   "hook": "How does the washer know the water is dirty? 🧺",
   "lang": "hi",
   "started": "2026-12-24T22:13:08",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Washing machine checks how dirty the water is (open with this hook: \"How does the washer know the water is dirty? 🧺\")\" (turbidity, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "turbidity"
+  "module": "turbidity",
+  "finished": "2026-12-24T22:32:29",
+  "uploadId": "GIh6lmAXGmg"
 }

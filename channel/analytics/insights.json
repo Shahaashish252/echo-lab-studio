@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-24T15:11",
-  "videos": 65,
-  "summary": "Instagram is where people are watching now: your best Reels, on joystick, gyro, rain sensor and compass, reached about 800 to 1,100 people each, while most others stayed under 400. YouTube Shorts had several videos with 380 to 680 views around late October and early November, but recent ones mostly get under 50. Likes, shares and saves are still very small, so treat these patterns as leads to test rather than proven rules.",
-  "winningPattern": "Subject: a familiar object or popular module you can picture doing something (joystick, gyro, rain sensor, compass, water dispenser). Hook: break a common belief or ask a puzzling everyday question, then reveal one simple mechanism. Title: short Hinglish, object name first, in the style 'X yeh nahi karta, sirf yeh karta hai' plus one emoji. The wording alone is not enough, since several videos with it did poorly. Platform: Instagram Reels currently leads. On YouTube, the earlier hits mostly showed a visible action, such as a robot balancing or a clap switching something on.",
+  "updated": "2026-12-24T22:12",
+  "videos": 66,
+  "summary": "Your best recent videos are on Instagram, where a familiar part or object with a surprising twist (joystick, gyro, rain sensor) reached about 1,160-1,200 views each. On YouTube, most videos from December have under 45 views, while some older robot, clap switch and motion sensor videos reached 390-680. Likes, shares and saves are low everywhere, and the newest videos are too fresh to judge.",
+  "winningPattern": "Subject: something viewers have touched or seen (joystick, rain, water dispenser, flip cover) or a part makers use (gyro), with one visual demo. Hook: break a common belief or pose a puzzle, then reveal the hidden mechanism, e.g. 'paani ko chhue bina kaise dekhta hai?'. Title: short Hinglish, object name first, one concrete surprise, one emoji. Platform: Instagram Reels is strongest for recent videos; on YouTube, the older hits showed something happening (robot falling, clap or whistle triggering a switch).",
   "doMore": [
-    "Pick objects viewers have touched or seen working, and show the object in action in the first second before any circuit diagram.",
-    "Make one surprising claim per video, with a payoff the viewer can repeat to a friend in one sentence.",
-    "For YouTube, test 5 videos that open on visible movement or failure (robot falling, switch triggering on a whistle) and compare views after 7 days.",
-    "End with a specific reason to save or share, such as 'Project banate waqt kaam aayega, save karo'.",
-    "Remake 2 early YouTube hits (gyro balancing robot, clap switch whistle) as fresh Reels, since they show no Instagram numbers."
+    "Open on the object doing something surprising in the first second, before naming any sensor or module",
+    "Pick everyday objects with a hidden trick, and connect each to the sensor or physics inside",
+    "Vary title shapes: test a question, a 'bina X ke kaise?' puzzle and a myth-bust, then compare results after 7 days",
+    "End with one specific reason to save or share, such as 'Apne project se pehle save karo' or 'Us dost ko bhejo jo ye maanta hai'",
+    "For YouTube, test motion-first openings modelled on the robot and clap switch hits, and check 'viewed vs swiped away' in Studio"
   ],
   "stopDoing": [
-    "Using 'nahi, sirf' on abstract or niche subjects where viewers have no belief to break, such as encoder counting.",
-    "Repeating the same sensor with a near-identical angle, such as touch, breathalyzer or automatic tap videos.",
-    "Opening with the module's part number or technical name, such as KY-038 or FC-51, instead of the everyday situation."
+    "Using 'X nahi, sirf Y naapta hai' as the default title; it now repeats often and many such videos stayed under 200 Instagram views",
+    "Re-covering the same topic with a near-identical angle (automatic tap, PIR, breathalyzer, touch sensor)",
+    "Leading with a module code or technical term (KY-038, FC-51, encoder) instead of a situation people recognise"
   ],
   "nextTopics": [
-    "Optical mouse sensor",
-    "Car rain-sensing wiper",
-    "Cycle speedometer with Hall sensor",
-    "Volume knob potentiometer",
-    "Coin-type phone vibration motor"
+    "Optical mouse has a tiny camera inside",
+    "Petrol pump nozzle auto cut-off using air pressure",
+    "Induction cooktop heats the pan using a magnetic field",
+    "Wireless charging through two coils",
+    "Car airbag triggered by a MEMS accelerometer"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "17:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (64 posts)"
+    "reason": "from our own posts: these hours averaged the most views (65 posts)"
   }
 }

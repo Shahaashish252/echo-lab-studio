@@ -1,0 +1,42 @@
+{
+  "file": "out/auto/washer-dirty-water-sensor.mp4",
+  "title": "Washer ko gandagi kaise dikhti hai? 🧺 #shorts",
+  "description": "Washing machine ko kaise pata ki paani abhi bhi ganda hai?\nKuch machines mein jawab chhupa hai roshni mein.\n💡 Infrared light paani se guzarti hai\n👁️ Doosri taraf phototransistor use pakadta hai\n🧺 Reading compare karke extra rinse ka faisla\n🛠️ Makers ke liye: test andhere dabbe mein karo\nAur aise teardown ke liye Echo Lab 3D ko subscribe karo!\n#shorts #turbiditysensor #washingmachine #arduino #electronics #howitworks #sciencefacts #echolab3d\n\nSources:\nhttps://en.wikipedia.org/wiki/Turbidity\nhttps://amphenol-sensors.com/en/thermometrics/turbidity/934-tsw-10\nhttps://www.manualslib.com/manual/737173/Electrolux-Washing-Machines-And-Washer-Dryers.html?page=44\nhttps://www.dfrobot.com/product-1394.html",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Turbidity",
+    "https://amphenol-sensors.com/en/thermometrics/turbidity/934-tsw-10",
+    "https://www.manualslib.com/manual/737173/Electrolux-Washing-Machines-And-Washer-Dryers.html?page=44",
+    "https://www.dfrobot.com/product-1394.html",
+    "https://wiki.dfrobot.com/Turbidity_sensor_SKU__SEN0189",
+    "https://patents.google.com/patent/US5589935"
+  ],
+  "tags": [
+    "washing machine kaise kaam karti hai",
+    "turbidity sensor",
+    "turbidity sensor in washing machine",
+    "washer dirty water sensor",
+    "SEN0189 arduino",
+    "turbidity sensor hindi",
+    "how washing machine detects dirt",
+    "phototransistor working",
+    "infrared sensor hindi",
+    "arduino water sensor project",
+    "electronics in hindi",
+    "3D teardown hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Washer ko kaise pata paani ganda hai?",
+  "format": "teardown3",
+  "captions": "out/auto/washer-dirty-water-sensor.srt",
+  "social": {
+    "instagram": "Washer kapde nahi, paani ko jaanchta hai! 🧺\nKuch machines mein infrared light paani se guzarti hai.\nDoosri taraf phototransistor use pakadta hai.\nKan zyada ho to pahunchne wali light badal jaati hai.\nHar washer mein ye sensor nahi hota.\nYe ghar mein us insaan ko bhejo jo roz washing machine chalata hai 📤\nApne agle Arduino project se pehle save karo 🔖\nTumhari washer mein extra rinse apne aap lagta hai? Comment karo!\n#washingmachine #turbiditysensor #arduino #electronics #echolab3d",
+    "tiktok": "Washer ko kaise pata paani ganda hai? Roshni se! 🧺 #washingmachine #sensor #arduino #electronics #howitworks"
+  }
+}
