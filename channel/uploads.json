@@ -1292,5 +1292,14 @@
     "topic": "Washing machine checks how dirty the water is",
     "job": "20261224-221308",
     "postAt": "2026-12-26T22:00"
+  },
+  {
+    "id": "3Ok2e6WXIJg",
+    "meta": "channel/videos/td3-how-noise-cancelling-works.json",
+    "date": "2026-12-25",
+    "status": "approved",
+    "topic": "Noise-cancelling earbuds",
+    "job": "20261225-221504",
+    "postAt": "2026-12-27T22:00"
   }
 ]

@@ -1,9 +1,18 @@
 {
-  "updated": "25 Dec 2026, 15:14",
+  "updated": "25 Dec 2026, 22:35",
   "youtube": {
     "subs": 12,
-    "views": 5617,
+    "views": 5756,
     "videos": [
+      {
+        "title": "Bina aankh vacuum sofa se kaise bachta? 🤖 #shorts",
+        "id": "VnygJYCchd4",
+        "status": "public",
+        "published": "2026-12-25",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Washer ko gandagi kaise dikhti hai? 🧺 #shorts",
         "id": "GIh6lmAXGmg",
@@ -18,17 +27,8 @@
         "id": "BrdUh-qVgOI",
         "status": "public",
         "published": "2026-12-24",
-        "views": 552,
-        "likes": 12,
-        "comments": 0
-      },
-      {
-        "title": "Bina aankh vacuum sofa se kaise bachta? 🤖 #shorts",
-        "id": "VnygJYCchd4",
-        "status": "private",
-        "published": "2026-12-24",
-        "views": 0,
-        "likes": 0,
+        "views": 663,
+        "likes": 15,
         "comments": 0
       },
       {
@@ -36,7 +36,7 @@
         "id": "NMGbKCa8NwM",
         "status": "public",
         "published": "2026-12-23",
-        "views": 49,
+        "views": 51,
         "likes": 0,
         "comments": 0
       },
@@ -1042,13 +1042,24 @@
     "followers": 37,
     "posts": [
       {
+        "title": "Aankhen nahi, phir bhi sofa leg se bachta! 🤖",
+        "url": "https://www.instagram.com/reel/DhYNfCWOVPU/",
+        "published": "2026-12-25",
+        "likes": 2,
+        "comments": 0,
+        "reach": 2,
+        "views": 71,
+        "saved": 0,
+        "shares": 0
+      },
+      {
         "title": "Metro card mein battery nahi, sirf coil aur chip! 💳",
         "url": "https://www.instagram.com/reel/DhVoztJCv6s/",
         "published": "2026-12-24",
-        "likes": 12,
+        "likes": 14,
         "comments": 0,
-        "reach": 1070,
-        "views": 1157,
+        "reach": 1083,
+        "views": 1174,
         "saved": 5,
         "shares": 1
       },
@@ -1304,17 +1315,6 @@
         "views": 146,
         "saved": 0,
         "shares": 0
-      },
-      {
-        "title": "Magnet paas laao, compass pagal! 🧲",
-        "url": "https://www.instagram.com/reel/DgUp3YxiFoy/",
-        "published": "2026-11-29",
-        "likes": 11,
-        "comments": 0,
-        "reach": 795,
-        "views": 934,
-        "saved": 6,
-        "shares": 3
       }
     ]
   }

@@ -4,7 +4,7 @@
   "hook": "Earbuds shor ko aur awaaz se kaise mitate hain? 🎧",
   "lang": "hi",
   "started": "2026-12-25T22:15:04",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Noise-cancelling earbuds (open with this hook: \"Earbuds shor ko aur awaaz se kaise mitate hain? 🎧\")\" (inmp441, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "inmp441"
+  "module": "inmp441",
+  "finished": "2026-12-25T22:35:40",
+  "uploadId": "3Ok2e6WXIJg"
 }

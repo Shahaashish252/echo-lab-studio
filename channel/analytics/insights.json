@@ -1,31 +1,32 @@
 {
-  "updated": "2026-12-25T15:14",
-  "videos": 66,
-  "summary": "Videos about things people use or see daily do best, mostly on Instagram, where the top ones reach about 900-1,200 views, while niche sensor topics often stay under 200. YouTube has mostly been under 100 views on recent uploads, although several earlier videos and the new gate card video got about 400-700. Shares and saves are low everywhere, and these numbers are small, so treat the pattern as a lead to test rather than a proven rule.",
-  "winningPattern": "Subject: a familiar object or effect with a hidden trick (gate card, joystick, rain sensor, dispenser, gyro). Hook: a curious question or a surprising correction to what people assume. Title: short, everyday Hindi, one object and one mystery, with one emoji. Platform: Instagram Reels is currently the more reliable one; the gate card video worked on both (552 YouTube, 1,157 Instagram).",
+  "updated": "2026-12-25T22:14",
+  "videos": 67,
+  "summary": "Your best recent videos are about things people already know or can picture, like a gate card, joystick, rain sensor or water dispenser, and most of their views come from Instagram. YouTube is mostly stuck under 100 views since mid-November, although the 24 Dec gate card video reached 643, and videos about lesser-known parts or repeating the same 'X nahi, sirf Y' line usually do poorly. Older videos show no Instagram numbers, so the platforms can't be fairly compared across all dates, and the 25 Dec video is too new to judge.",
+  "winningPattern": "Subject: a familiar object or a visibly behaving gadget (gate card, joystick, rain sensor, dispenser, balancing robot, clap switch). Hook: a puzzle or surprising claim about something the viewer has seen, such as where a card gets power or why a whistle triggers a clap switch. Title: short Hinglish, object named first, one curiosity gap, one emoji. 'Nahi, sirf' can work but does not guarantee views. Platform: Instagram Reels is currently the stronger and more consistent one, with YouTube Shorts giving occasional spikes.",
   "doMore": [
-    "Pick objects a non-maker has touched this week, and name the object in the first 3 words.",
-    "Show the object and the puzzling action in the first 2 seconds, then reveal the inside with 3D.",
-    "Alternate question titles with surprise-reveal titles, and compare views after 7 days.",
-    "End with one simple diagram worth saving, plus a line asking viewers to send it to a friend.",
-    "For the next 5 videos, give YouTube its own question-style title like the gate card one, and track the difference."
+    "Pick objects people touch daily, and show the object in the first frame before naming any sensor or module.",
+    "Open with one clear puzzle, like 'battery nahi, to power kahan se?', and reveal the answer visually near the end.",
+    "Make follow-ups to the gate card idea: other everyday things that work without a battery or without touch.",
+    "Rotate title styles between 'kaise?', 'kyun?' and surprising claims, then compare views after the same number of days.",
+    "End with one reason to save or share, such as a quick maker tip or a try-at-home test."
   ],
   "stopDoing": [
-    "Using the 'X nahi, sirf Y' title on most videos; it appears on many weak performers too.",
-    "Leading with module names or niche parts (KY-038, FC-51, TDS, encoder, geophone) instead of an everyday situation."
+    "Using 'X nahi, sirf Y' as the default title for almost every video.",
+    "Leading with part names or abstract terms (KY-038, geophone, TDS, capacitance) instead of a real-life situation.",
+    "Re-covering the same topic with a near-identical angle, such as automatic tap, breathalyzer or touch sensor."
   ],
   "nextTopics": [
-    "Wireless phone charger",
-    "Optical mouse",
-    "Electric kettle auto-off",
-    "Induction cooktop",
-    "Noise-cancelling earbuds"
+    "How FASTag works without a battery",
+    "How an optical mouse tracks movement",
+    "How wireless charging transfers power",
+    "How wired earphone buttons are recognised using resistors",
+    "How a hoverboard senses tilt and balances"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "17:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (65 posts)"
+    "reason": "from our own posts: these hours averaged the most views (66 posts)"
   }
 }

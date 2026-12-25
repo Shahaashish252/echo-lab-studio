@@ -1,43 +1,38 @@
 {
   "queue": [
     {
-      "topic": "Wireless phone charger",
-      "hook": "Bina taar ke phone mein bijli kaise pahunchti hai? 🔋"
+      "topic": "How an optical mouse tracks movement",
+      "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
+      "module": ""
     },
     {
-      "topic": "Optical mouse",
-      "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
+      "topic": "How wireless charging transfers power",
+      "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡",
+      "module": ""
+    },
+    {
+      "topic": "How wired earphone buttons are recognised using resistors",
+      "hook": "Teen button, ek hi line! Phone pehchanta kaise hai? 🎧",
+      "module": ""
+    },
+    {
+      "topic": "How a hoverboard senses tilt and balances",
+      "hook": "Bas aage jhuko, ye chal padta hai. Kaise? 🛴",
+      "module": "mpu6050"
+    },
+    {
+      "topic": "Wireless phone charger",
+      "hook": "Bina taar ke phone mein bijli kaise pahunchti hai? 🔋",
+      "module": ""
     },
     {
       "topic": "Electric kettle auto-off",
-      "hook": "Kettle ko kaise pata ki paani ubal gaya? ☕"
+      "hook": "Kettle ko kaise pata ki paani ubal gaya? ☕",
+      "module": ""
     },
     {
       "topic": "Induction cooktop",
-      "hook": "Bina aag ke bartan garam kaise ho jaata hai? 🍳"
-    },
-    {
-      "topic": "Noise-cancelling earbuds",
-      "hook": "Earbuds shor ko aur awaaz se kaise mitate hain? 🎧"
-    },
-    {
-      "topic": "Optical mouse has a tiny camera inside",
-      "hook": "Aapke mouse ke andar camera chhupa hai! 🖱️",
-      "module": ""
-    },
-    {
-      "topic": "Petrol pump nozzle auto cut-off using air pressure",
-      "hook": "Tank full hua, nozzle ko kaise pata chala? ⛽",
-      "module": ""
-    },
-    {
-      "topic": "Induction cooktop heats the pan using a magnetic field",
-      "hook": "Bina aag ke bartan garam kaise hua? 🍳",
-      "module": ""
-    },
-    {
-      "topic": "Wireless charging through two coils",
-      "hook": "Bina taar ke phone mein bijli kaise ghusi? 🔋",
+      "hook": "Bina aag ke bartan garam kaise ho jaata hai? 🍳",
       "module": ""
     },
     {
@@ -51,16 +46,6 @@
       "module": "hall"
     },
     {
-      "topic": "Induction cooktop heating only suitable vessels",
-      "hook": "Induction on hai, par kaanch ka bartan thanda kyun? 🍳",
-      "module": ""
-    },
-    {
-      "topic": "Noise cancelling headphones",
-      "hook": "Shor mitane ke liye headphone aur shor banata hai! 🎧",
-      "module": ""
-    },
-    {
       "topic": "MPU6050 gyro drift",
       "hook": "Robot ruka hai, phir angle kyun badal raha hai? 🤖",
       "module": "mpu6050"
@@ -68,11 +53,6 @@
     {
       "topic": "Relay module switching a high-voltage load",
       "hook": "5V ka Arduino 220V ka bulb kaise chalata hai? 💡",
-      "module": ""
-    },
-    {
-      "topic": "Power bank cuts charging by itself",
-      "hook": "Power bank ko pata kaise chalta hai ki phone full hai?",
       "module": ""
     },
     {
@@ -248,6 +228,7 @@
     "Flex sensor",
     "Metro card working without a battery",
     "Robot vacuum avoids sofa legs and beds",
-    "Washing machine checks how dirty the water is"
+    "Washing machine checks how dirty the water is",
+    "Noise-cancelling earbuds"
   ]
 }

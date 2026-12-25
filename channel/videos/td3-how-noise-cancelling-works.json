@@ -1,0 +1,44 @@
+{
+  "file": "out/auto/how-noise-cancelling-works.mp4",
+  "title": "Earbuds shor ko gayab kaise karte hain? 🎧 #shorts",
+  "description": "Earbuds shor se ladne ke liye aur awaaz banate hain!\nDekho anti-noise ka asli funda.\n🎧 Mic bahar ka shor sunta hai\n🔄 Speaker ulti wave bajata hai\n📉 Low, repeating hum par best asar\n🛠️ INMP441 demo: sirf sunne wala step\nAise aur teardown ke liye Echo Lab 3D ko subscribe karo!\n#shorts #NoiseCancelling #Earbuds #ANC #INMP441 #Electronics #ScienceInHindi\n\nSources:\nhttps://www.soundguys.com/how-noise-cancelling-headphones-work-12380/\nhttps://en.wikipedia.org/wiki/Active_noise_control\nhttps://support.apple.com/en-us/108918\nhttps://www.digikey.com.au/en/product-highlight/i/invensense/inmp441-mems-digital-microphone",
+  "sources": [
+    "https://www.soundguys.com/how-noise-cancelling-headphones-work-12380/",
+    "https://en.wikipedia.org/wiki/Active_noise_control",
+    "https://support.apple.com/en-us/108918",
+    "https://www.digikey.com.au/en/product-highlight/i/invensense/inmp441-mems-digital-microphone",
+    "https://components101.com/modules/inmp441-mems-omnidirectional-microphone",
+    "https://randomnerdtutorials.com/esp32-inmp441-i2s-microphone-arduino/",
+    "https://www.tinkered.ai/components/inmp441-i2s-mic",
+    "https://en.wikipedia.org/wiki/I2S"
+  ],
+  "tags": [
+    "noise cancelling kaise kaam karta hai",
+    "noise cancelling earbuds hindi",
+    "ANC kya hota hai",
+    "active noise cancellation hindi",
+    "anti noise kya hai",
+    "earbuds ke andar kya hai",
+    "INMP441 hindi",
+    "INMP441 ESP32",
+    "I2S microphone hindi",
+    "MEMS microphone kaise kaam karta hai",
+    "science in hindi",
+    "electronics projects for students"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Earbuds shor ko aur awaaz se kaise mitate?",
+  "format": "teardown3",
+  "captions": "out/auto/how-noise-cancelling-works.srt",
+  "social": {
+    "instagram": "ANC mein sirf kaan band nahi hota, ulti awaaz bhi bajti hai! 🎧\nMic bahar ka shor sunta hai.\nSpeaker uski ulti wave bajata hai.\nLow hum par sabse achha asar.\nYe us dost ko bhejo jo hamesha earbuds lagaye rehta hai 📲\nBaad mein dekhne ke liye save karo.\nTumhe ANC sabse zyada kahan kaam aata hai?\n#NoiseCancelling #Earbuds #Electronics #ScienceInHindi #EchoLab3D",
+    "tiktok": "Shor ko mitane ke liye aur awaaz? 🎧 #NoiseCancelling #Earbuds #ANC #Electronics #ScienceInHindi"
+  }
+}
