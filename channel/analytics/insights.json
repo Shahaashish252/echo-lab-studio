@@ -1,26 +1,25 @@
 {
-  "updated": "2026-12-24T22:12",
+  "updated": "2026-12-25T15:14",
   "videos": 66,
-  "summary": "Your best recent videos are on Instagram, where a familiar part or object with a surprising twist (joystick, gyro, rain sensor) reached about 1,160-1,200 views each. On YouTube, most videos from December have under 45 views, while some older robot, clap switch and motion sensor videos reached 390-680. Likes, shares and saves are low everywhere, and the newest videos are too fresh to judge.",
-  "winningPattern": "Subject: something viewers have touched or seen (joystick, rain, water dispenser, flip cover) or a part makers use (gyro), with one visual demo. Hook: break a common belief or pose a puzzle, then reveal the hidden mechanism, e.g. 'paani ko chhue bina kaise dekhta hai?'. Title: short Hinglish, object name first, one concrete surprise, one emoji. Platform: Instagram Reels is strongest for recent videos; on YouTube, the older hits showed something happening (robot falling, clap or whistle triggering a switch).",
+  "summary": "Videos about things people use or see daily do best, mostly on Instagram, where the top ones reach about 900-1,200 views, while niche sensor topics often stay under 200. YouTube has mostly been under 100 views on recent uploads, although several earlier videos and the new gate card video got about 400-700. Shares and saves are low everywhere, and these numbers are small, so treat the pattern as a lead to test rather than a proven rule.",
+  "winningPattern": "Subject: a familiar object or effect with a hidden trick (gate card, joystick, rain sensor, dispenser, gyro). Hook: a curious question or a surprising correction to what people assume. Title: short, everyday Hindi, one object and one mystery, with one emoji. Platform: Instagram Reels is currently the more reliable one; the gate card video worked on both (552 YouTube, 1,157 Instagram).",
   "doMore": [
-    "Open on the object doing something surprising in the first second, before naming any sensor or module",
-    "Pick everyday objects with a hidden trick, and connect each to the sensor or physics inside",
-    "Vary title shapes: test a question, a 'bina X ke kaise?' puzzle and a myth-bust, then compare results after 7 days",
-    "End with one specific reason to save or share, such as 'Apne project se pehle save karo' or 'Us dost ko bhejo jo ye maanta hai'",
-    "For YouTube, test motion-first openings modelled on the robot and clap switch hits, and check 'viewed vs swiped away' in Studio"
+    "Pick objects a non-maker has touched this week, and name the object in the first 3 words.",
+    "Show the object and the puzzling action in the first 2 seconds, then reveal the inside with 3D.",
+    "Alternate question titles with surprise-reveal titles, and compare views after 7 days.",
+    "End with one simple diagram worth saving, plus a line asking viewers to send it to a friend.",
+    "For the next 5 videos, give YouTube its own question-style title like the gate card one, and track the difference."
   ],
   "stopDoing": [
-    "Using 'X nahi, sirf Y naapta hai' as the default title; it now repeats often and many such videos stayed under 200 Instagram views",
-    "Re-covering the same topic with a near-identical angle (automatic tap, PIR, breathalyzer, touch sensor)",
-    "Leading with a module code or technical term (KY-038, FC-51, encoder) instead of a situation people recognise"
+    "Using the 'X nahi, sirf Y' title on most videos; it appears on many weak performers too.",
+    "Leading with module names or niche parts (KY-038, FC-51, TDS, encoder, geophone) instead of an everyday situation."
   ],
   "nextTopics": [
-    "Optical mouse has a tiny camera inside",
-    "Petrol pump nozzle auto cut-off using air pressure",
-    "Induction cooktop heats the pan using a magnetic field",
-    "Wireless charging through two coils",
-    "Car airbag triggered by a MEMS accelerometer"
+    "Wireless phone charger",
+    "Optical mouse",
+    "Electric kettle auto-off",
+    "Induction cooktop",
+    "Noise-cancelling earbuds"
   ],
   "bestTimes": {
     "times": [

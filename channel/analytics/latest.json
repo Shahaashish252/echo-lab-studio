@@ -1,16 +1,25 @@
 {
-  "updated": "24 Dec 2026, 22:32",
+  "updated": "25 Dec 2026, 15:14",
   "youtube": {
-    "subs": 10,
-    "views": 5153,
+    "subs": 12,
+    "views": 5617,
     "videos": [
+      {
+        "title": "Washer ko gandagi kaise dikhti hai? 🧺 #shorts",
+        "id": "GIh6lmAXGmg",
+        "status": "private",
+        "published": "2026-12-24",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Gate card ko power kahan se milti hai? 💳 #shorts",
         "id": "BrdUh-qVgOI",
         "status": "public",
         "published": "2026-12-24",
-        "views": 0,
-        "likes": 0,
+        "views": 552,
+        "likes": 12,
         "comments": 0
       },
       {
@@ -27,7 +36,7 @@
         "id": "NMGbKCa8NwM",
         "status": "public",
         "published": "2026-12-23",
-        "views": 42,
+        "views": 49,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +45,7 @@
         "id": "hoiaDU0bk6k",
         "status": "public",
         "published": "2026-12-22",
-        "views": 12,
+        "views": 13,
         "likes": 1,
         "comments": 0
       },
@@ -455,12 +464,12 @@
         "comments": 0
       },
       {
-        "title": "Clap Switch Ko Seeti Bhi Chala Deti Hai, Kyun? #shorts",
-        "id": "yg0sWNjFBTs",
-        "status": "public",
+        "title": "Camera Ke Bina Aag Dhoondhne Wala Robot 🔥 #shorts",
+        "id": "BpM6SlfHUfo",
+        "status": "private",
         "published": "2026-11-05",
-        "views": 519,
-        "likes": 7,
+        "views": 0,
+        "likes": 0,
         "comments": 0
       },
       {
@@ -559,7 +568,7 @@
         "status": "public",
         "published": "2026-10-31",
         "views": 682,
-        "likes": 4,
+        "likes": 3,
         "comments": 0
       },
       {
@@ -738,7 +747,7 @@
         "id": "JNXA3yDus8A",
         "status": "public",
         "published": "2026-10-19",
-        "views": 29,
+        "views": 30,
         "likes": 0,
         "comments": 0
       },
@@ -756,7 +765,7 @@
         "id": "fxIqZGwbWMo",
         "status": "public",
         "published": "2026-10-18",
-        "views": 78,
+        "views": 79,
         "likes": 2,
         "comments": 2
       },
@@ -864,18 +873,12 @@
         "id": "SFQcu1H9THc",
         "status": "public",
         "published": "2026-10-08",
-        "views": 161,
+        "views": 162,
         "likes": 3,
         "comments": 8
       }
     ],
     "daily": [
-      {
-        "day": "2026-11-26",
-        "views": 14,
-        "minutes": 2,
-        "subs": 0
-      },
       {
         "day": "2026-11-27",
         "views": 8,
@@ -1025,6 +1028,12 @@
         "views": 12,
         "minutes": 2,
         "subs": 0
+      },
+      {
+        "day": "2026-12-22",
+        "views": 13,
+        "minutes": 4,
+        "subs": 0
       }
     ]
   },
@@ -1036,12 +1045,12 @@
         "title": "Metro card mein battery nahi, sirf coil aur chip! 💳",
         "url": "https://www.instagram.com/reel/DhVoztJCv6s/",
         "published": "2026-12-24",
-        "likes": 0,
+        "likes": 12,
         "comments": 0,
-        "reach": 1,
-        "views": 16,
-        "saved": 0,
-        "shares": 0
+        "reach": 1070,
+        "views": 1157,
+        "saved": 5,
+        "shares": 1
       },
       {
         "title": "Flex sensor mudta nahi, sirf resistance badalta hai! 🤯",
@@ -1049,7 +1058,7 @@
         "published": "2026-12-23",
         "likes": 6,
         "comments": 0,
-        "reach": 301,
+        "reach": 302,
         "views": 341,
         "saved": 4,
         "shares": 0

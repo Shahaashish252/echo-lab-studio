@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Wireless phone charger",
+      "hook": "Bina taar ke phone mein bijli kaise pahunchti hai? 🔋"
+    },
+    {
+      "topic": "Optical mouse",
+      "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
+    },
+    {
+      "topic": "Electric kettle auto-off",
+      "hook": "Kettle ko kaise pata ki paani ubal gaya? ☕"
+    },
+    {
+      "topic": "Induction cooktop",
+      "hook": "Bina aag ke bartan garam kaise ho jaata hai? 🍳"
+    },
+    {
+      "topic": "Noise-cancelling earbuds",
+      "hook": "Earbuds shor ko aur awaaz se kaise mitate hain? 🎧"
+    },
+    {
       "topic": "Optical mouse has a tiny camera inside",
       "hook": "Aapke mouse ke andar camera chhupa hai! 🖱️",
       "module": ""
