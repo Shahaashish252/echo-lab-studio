@@ -13,3 +13,38 @@
   Earbuds shor ko gayab kaise karte hain? 🎧 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (33.2MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.0MiB)
+ Downloaded soundfile
+ Downloaded onnxruntime
+ Downloaded numpy
+ Downloaded piper-tts
+Installed 12 packages in 30ms
+[0;93m2026-12-25 22:19:33.393262681 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.80s  ईयरबड्स शोर को और आवाज़ से कैसे मिटाते हैं?
+  a2    3.38s  ये डेमो माइक सिर्फ़ सुनता है, चौबीस बिट डिजिटल।
+  a3    2.65s  नीचे के छेद से आवाज़ अंदर जाती है।
+  a4    1.98s  ये हर दिशा से आवाज़ सुनता है।
+  a5    3.05s  अंदर की चिप आवाज़ को डिजिटल नंबर बनाती है।
+  a6    2.30s  पिन्स आई टू एस पर डेटा भेजते हैं।
+  b1    2.14s  एस सी के, हर बिट पर पल्स।
+  b2    3.12s  डब्ल्यू एस लो मतलब लेफ्ट, हाई मतलब राइट।
+  b3    2.11s  एस डी पर आवाज़ के बिट्स आते हैं।
+  b4    3.15s  ईयरबड स्पीकर उलटी लहर बजाता है, शोर कटता।
+  b5    3.32s  बराबर साइज़, उलटा फेज़, आइडियल जोड़ ज़ीरो।
+  b6    3.99s  अड़तालीस किलोहर्ट्ज़ पर क्लॉक: तीन पॉइंट ज़ीरो-सात-दो मेगाहर्ट्ज़।
+  c1    2.65s  माइक की रेंज साठ हर्ट्ज़ से पंद्रह किलोहर्ट्ज़।
+  c2    3.31s  एयरपॉड्स, हवाई जहाज़ और कार में यही तरीका।
+  c3    3.18s  लो हम कटता है, बातचीत काटना मुश्किल।
+  c4    3.03s  टिप: शुरू के लगभग पचासी मिलीसेकंड ज़ीरो छोड़ो।
+  c5    2.63s  ईयरबड्स वाले दोस्त को भेजो और सेव करो!
+  voice (Piper pratham, local) 48.8s at length 1.05
+
+== 3D model + drawings (render tools)
