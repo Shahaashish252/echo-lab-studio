@@ -1272,10 +1272,17 @@
     "id": "VnygJYCchd4",
     "meta": "channel/videos/td3-robot-vacuum-laser-sense.json",
     "date": "2026-12-24",
-    "status": "approved",
+    "status": "published",
     "topic": "Robot vacuum avoids sofa legs and beds",
     "job": "20261224-151226",
-    "postAt": "2026-12-25T22:00"
+    "postAt": "2026-12-25T22:00",
+    "published": {
+      "youtube": "2026-12-25",
+      "instagram": "https://www.instagram.com/reel/DhYNfCWOVPU/",
+      "instagram_story": "18163714333445218",
+      "facebook": "https://www.facebook.com/reel/1190684436781534/"
+    },
+    "postedAt": "2026-12-25T22:02"
   },
   {
     "id": "GIh6lmAXGmg",
