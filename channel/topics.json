@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "FASTag: toll payment without a battery",
+      "hook": "FASTag mein battery nahi, phir toll kaise kata? 🚗"
+    },
+    {
+      "topic": "Wireless charger: power across a gap using two coils",
+      "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡"
+    },
+    {
+      "topic": "Optical mouse: a tiny image sensor tracks movement",
+      "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
+    },
+    {
+      "topic": "Induction cooktop: the changing magnetic field heats the pan itself",
+      "hook": "Induction khud aag nahi banata, phir khana kaise pakta? 🍳"
+    },
+    {
+      "topic": "Shop anti-theft tag: a resonant circuit or magnetic strip triggers the gate",
+      "hook": "Bina battery ka tag chor ko kaise pakadta hai? 🚨"
+    },
+    {
       "topic": "FASTag power source",
       "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
     },

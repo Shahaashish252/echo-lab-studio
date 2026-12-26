@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-26T14:47",
-  "videos": 67,
-  "summary": "Your best recent results come from a familiar thing with a surprising puzzle: the gate card video leads overall, and the joystick, gyro and rain sensor videos each passed 1,100 Instagram views. YouTube is mostly weak since December (usually under 100 views, though the gate card reached 750), while niche sensors and plain 'how does it work?' titles have often struggled. Older videos show no Instagram numbers and the newest are only days old, so treat comparisons with them as rough.",
-  "winningPattern": "Subject: something people have touched or used (gate card, joystick, rain sensor, water dispenser). Hook: one puzzle or false belief that makes them ask 'then how?'. Title: short Hinglish question or 'X nahi, sirf Y' twist with one emoji; the twist alone is not enough if the subject feels unfamiliar. Platform: Instagram is currently the more reliable one.",
+  "updated": "2026-12-26T22:04",
+  "videos": 68,
+  "summary": "Your strongest recent videos start with something people have seen or used and a small mystery about it, like the gate card video (758 YouTube views, 1,182 on Instagram, within about two days). Instagram is carrying most December videos, while YouTube has mostly stayed under 100 views apart from that one. Videos about lesser-known parts or lab-style measurements usually do weaker, and the \"X nahi, sirf Y\" title alone does not guarantee views.",
+  "winningPattern": "Subject: a familiar object or a part makers can picture (gate card, joystick, rain sensor, water dispenser). Hook: one surprising puzzle that sounds impossible, such as power without a battery or sensing without touch. Title: short, everyday Hinglish with the object first, then a question or a myth-bust, plus one emoji. Platform: Instagram has been steadier recently (top four reach about 1,060-1,100). YouTube did well on several October-November robot, PIR and clap switch videos, but this pattern is a correlation from a small sample.",
   "doMore": [
-    "Pick everyday objects first, then reveal the sensor or circuit inside them.",
-    "Open with the object on screen and the puzzle as large text, and give the answer only after showing the mystery.",
-    "Make follow-ups to the gate card idea: things that work without a battery or without contact.",
-    "End with a save-worthy one-frame diagram and ask viewers to send it to a friend who would guess wrong.",
-    "On YouTube, test question titles like the gate card's against 'X nahi, sirf Y' titles on similar everyday objects, and compare after 7 days."
+    "Make a small series on hidden power and contactless tech, following the gate card video: FASTag, wireless charging, shop security tags.",
+    "Open on the real object in action and put the puzzle on screen in the first second. Reveal the part inside after that.",
+    "Name the everyday object in the title and use the sensor name only in the narration or caption.",
+    "Alternate question titles with myth-bust titles, and compare views and saves after 7 days.",
+    "On YouTube, test the gate card style on 5 uploads before judging whether December's drop is due to topic or something else."
   ],
   "stopDoing": [
-    "Generic 'Ye kaise kaam karta hai?' titles with no surprise.",
-    "Leading with part names or niche modules that a casual viewer does not recognise.",
-    "Using 'X nahi, sirf Y' on almost every video, especially when the Y is abstract, like 'field' or 'resistance'."
+    "Leading with niche parts or technical terms such as encoder, geophone or TDS.",
+    "Using \"nahi..., sirf...\" as the default title for nearly every video.",
+    "Repeating the same topic with only a new title (automatic tap, clap switch, PIR, touch sensor) unless it adds a clearly new puzzle."
   ],
   "nextTopics": [
-    "FASTag power source",
-    "Induction cooktop and glass vessels",
-    "Optical mouse on clear glass",
-    "Wireless phone charging",
-    "Microwave door mesh"
+    "FASTag: toll payment without a battery",
+    "Wireless charger: power across a gap using two coils",
+    "Optical mouse: a tiny image sensor tracks movement",
+    "Induction cooktop: the changing magnetic field heats the pan itself",
+    "Shop anti-theft tag: a resonant circuit or magnetic strip triggers the gate"
   ],
   "bestTimes": {
     "times": [

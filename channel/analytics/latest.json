@@ -1,9 +1,18 @@
 {
-  "updated": "26 Dec 2026, 14:47",
+  "updated": "26 Dec 2026, 22:04",
   "youtube": {
     "subs": 12,
-    "views": 5911,
+    "views": 5931,
     "videos": [
+      {
+        "title": "Washer ko gandagi kaise dikhti hai? 🧺 #shorts",
+        "id": "GIh6lmAXGmg",
+        "status": "public",
+        "published": "2026-12-26",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Earbuds shor ko gayab kaise karte hain? 🎧 #shorts",
         "id": "3Ok2e6WXIJg",
@@ -23,20 +32,11 @@
         "comments": 0
       },
       {
-        "title": "Washer ko gandagi kaise dikhti hai? 🧺 #shorts",
-        "id": "GIh6lmAXGmg",
-        "status": "private",
-        "published": "2026-12-24",
-        "views": 0,
-        "likes": 0,
-        "comments": 0
-      },
-      {
         "title": "Gate card ko power kahan se milti hai? 💳 #shorts",
         "id": "BrdUh-qVgOI",
         "status": "public",
         "published": "2026-12-24",
-        "views": 750,
+        "views": 758,
         "likes": 17,
         "comments": 0
       },
@@ -45,7 +45,7 @@
         "id": "NMGbKCa8NwM",
         "status": "public",
         "published": "2026-12-23",
-        "views": 52,
+        "views": 53,
         "likes": 0,
         "comments": 0
       },
@@ -72,7 +72,7 @@
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 13,
+        "views": 14,
         "likes": 0,
         "comments": 0
       },
@@ -117,7 +117,7 @@
         "id": "7fSkamIkeME",
         "status": "public",
         "published": "2026-12-15",
-        "views": 19,
+        "views": 20,
         "likes": 0,
         "comments": 0
       },
@@ -153,7 +153,7 @@
         "id": "RzDF_o-OS2k",
         "status": "public",
         "published": "2026-12-10",
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0
       },
@@ -216,7 +216,7 @@
         "id": "mqKvf9x6PYw",
         "status": "public",
         "published": "2026-12-03",
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0
       },
@@ -243,7 +243,7 @@
         "id": "r5C8zk9bUeI",
         "status": "public",
         "published": "2026-11-30",
-        "views": 42,
+        "views": 43,
         "likes": 0,
         "comments": 0
       },
@@ -1048,16 +1048,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 36,
+    "followers": 37,
     "posts": [
+      {
+        "title": "Washer kapde nahi, paani ko jaanchta hai! 🧺",
+        "url": "https://www.instagram.com/reel/DhaySG0xQ9r/",
+        "published": "2026-12-26",
+        "likes": 0,
+        "comments": 0,
+        "reach": 0,
+        "views": 0,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "Aankhen nahi, phir bhi sofa leg se bachta! 🤖",
         "url": "https://www.instagram.com/reel/DhYNfCWOVPU/",
         "published": "2026-12-25",
         "likes": 4,
         "comments": 0,
-        "reach": 321,
-        "views": 352,
+        "reach": 338,
+        "views": 377,
         "saved": 0,
         "shares": 0
       },
@@ -1065,10 +1076,10 @@
         "title": "Metro card mein battery nahi, sirf coil aur chip! 💳",
         "url": "https://www.instagram.com/reel/DhVoztJCv6s/",
         "published": "2026-12-24",
-        "likes": 14,
+        "likes": 15,
         "comments": 0,
-        "reach": 1086,
-        "views": 1176,
+        "reach": 1089,
+        "views": 1182,
         "saved": 5,
         "shares": 1
       },
@@ -1078,8 +1089,8 @@
         "published": "2026-12-23",
         "likes": 6,
         "comments": 0,
-        "reach": 303,
-        "views": 341,
+        "reach": 306,
+        "views": 343,
         "saved": 4,
         "shares": 0
       },
@@ -1089,8 +1100,8 @@
         "published": "2026-12-22",
         "likes": 17,
         "comments": 0,
-        "reach": 661,
-        "views": 691,
+        "reach": 663,
+        "views": 693,
         "saved": 5,
         "shares": 0
       },
@@ -1100,8 +1111,8 @@
         "published": "2026-12-21",
         "likes": 24,
         "comments": 0,
-        "reach": 1076,
-        "views": 1164,
+        "reach": 1078,
+        "views": 1165,
         "saved": 4,
         "shares": 2
       },
@@ -1111,8 +1122,8 @@
         "published": "2026-12-20",
         "likes": 0,
         "comments": 0,
-        "reach": 130,
-        "views": 152,
+        "reach": 132,
+        "views": 154,
         "saved": 0,
         "shares": 0
       },
@@ -1122,8 +1133,8 @@
         "published": "2026-12-19",
         "likes": 8,
         "comments": 0,
-        "reach": 209,
-        "views": 234,
+        "reach": 211,
+        "views": 242,
         "saved": 1,
         "shares": 1
       },
@@ -1133,8 +1144,8 @@
         "published": "2026-12-18",
         "likes": 2,
         "comments": 0,
-        "reach": 133,
-        "views": 149,
+        "reach": 134,
+        "views": 154,
         "saved": 1,
         "shares": 0
       },
@@ -1144,8 +1155,8 @@
         "published": "2026-12-17",
         "likes": 10,
         "comments": 0,
-        "reach": 346,
-        "views": 383,
+        "reach": 348,
+        "views": 385,
         "saved": 2,
         "shares": 2
       },
@@ -1155,8 +1166,8 @@
         "published": "2026-12-16",
         "likes": 1,
         "comments": 0,
-        "reach": 165,
-        "views": 186,
+        "reach": 167,
+        "views": 189,
         "saved": 0,
         "shares": 0
       },
@@ -1166,8 +1177,8 @@
         "published": "2026-12-15",
         "likes": 1,
         "comments": 0,
-        "reach": 148,
-        "views": 162,
+        "reach": 150,
+        "views": 168,
         "saved": 0,
         "shares": 0
       },
@@ -1175,10 +1186,10 @@
         "title": "Gyro angle nahi naapta 🔄",
         "url": "https://www.instagram.com/reel/Dg5B_Y5KNXj/",
         "published": "2026-12-13",
-        "likes": 24,
+        "likes": 25,
         "comments": 0,
-        "reach": 1061,
-        "views": 1200,
+        "reach": 1064,
+        "views": 1206,
         "saved": 5,
         "shares": 2
       },
@@ -1312,17 +1323,6 @@
         "reach": 1103,
         "views": 1208,
         "saved": 3,
-        "shares": 0
-      },
-      {
-        "title": "Robot andha nahi hai, dhoop ne use blind kar diya ☀️",
-        "url": "https://www.instagram.com/reel/DgXHrUyOZl5/",
-        "published": "2026-11-30",
-        "likes": 2,
-        "comments": 0,
-        "reach": 127,
-        "views": 146,
-        "saved": 0,
         "shares": 0
       }
     ]
