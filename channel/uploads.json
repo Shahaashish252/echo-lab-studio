@@ -1288,10 +1288,17 @@
     "id": "GIh6lmAXGmg",
     "meta": "channel/videos/td3-washer-dirty-water-sensor.json",
     "date": "2026-12-24",
-    "status": "approved",
+    "status": "published",
     "topic": "Washing machine checks how dirty the water is",
     "job": "20261224-221308",
-    "postAt": "2026-12-26T22:00"
+    "postAt": "2026-12-26T22:00",
+    "published": {
+      "youtube": "2026-12-26",
+      "instagram": "https://www.instagram.com/reel/DhaySG0xQ9r/",
+      "instagram_story": "17950895529367401",
+      "facebook": "https://www.facebook.com/reel/1198956915972997/"
+    },
+    "postedAt": "2026-12-26T22:02"
   },
   {
     "id": "3Ok2e6WXIJg",
