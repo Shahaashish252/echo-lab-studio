@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "FASTag power source",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
+    },
+    {
+      "topic": "Induction cooktop and glass vessels",
+      "hook": "Induction pe kaanch ka bartan garam kyun nahi hota? 🍳"
+    },
+    {
+      "topic": "Optical mouse on clear glass",
+      "hook": "Mouse kaanch pe andha kyun ho jaata hai? 🖱️"
+    },
+    {
+      "topic": "Wireless phone charging",
+      "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡"
+    },
+    {
+      "topic": "Microwave door mesh",
+      "hook": "Microwave ki jaali se roshni bahar, waves andar kyun? 🤔"
+    },
+    {
       "topic": "How an optical mouse tracks movement",
       "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
       "module": ""

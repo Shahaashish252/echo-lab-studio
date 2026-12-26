@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-25T22:14",
+  "updated": "2026-12-26T14:47",
   "videos": 67,
-  "summary": "Your best recent videos are about things people already know or can picture, like a gate card, joystick, rain sensor or water dispenser, and most of their views come from Instagram. YouTube is mostly stuck under 100 views since mid-November, although the 24 Dec gate card video reached 643, and videos about lesser-known parts or repeating the same 'X nahi, sirf Y' line usually do poorly. Older videos show no Instagram numbers, so the platforms can't be fairly compared across all dates, and the 25 Dec video is too new to judge.",
-  "winningPattern": "Subject: a familiar object or a visibly behaving gadget (gate card, joystick, rain sensor, dispenser, balancing robot, clap switch). Hook: a puzzle or surprising claim about something the viewer has seen, such as where a card gets power or why a whistle triggers a clap switch. Title: short Hinglish, object named first, one curiosity gap, one emoji. 'Nahi, sirf' can work but does not guarantee views. Platform: Instagram Reels is currently the stronger and more consistent one, with YouTube Shorts giving occasional spikes.",
+  "summary": "Your best recent results come from a familiar thing with a surprising puzzle: the gate card video leads overall, and the joystick, gyro and rain sensor videos each passed 1,100 Instagram views. YouTube is mostly weak since December (usually under 100 views, though the gate card reached 750), while niche sensors and plain 'how does it work?' titles have often struggled. Older videos show no Instagram numbers and the newest are only days old, so treat comparisons with them as rough.",
+  "winningPattern": "Subject: something people have touched or used (gate card, joystick, rain sensor, water dispenser). Hook: one puzzle or false belief that makes them ask 'then how?'. Title: short Hinglish question or 'X nahi, sirf Y' twist with one emoji; the twist alone is not enough if the subject feels unfamiliar. Platform: Instagram is currently the more reliable one.",
   "doMore": [
-    "Pick objects people touch daily, and show the object in the first frame before naming any sensor or module.",
-    "Open with one clear puzzle, like 'battery nahi, to power kahan se?', and reveal the answer visually near the end.",
-    "Make follow-ups to the gate card idea: other everyday things that work without a battery or without touch.",
-    "Rotate title styles between 'kaise?', 'kyun?' and surprising claims, then compare views after the same number of days.",
-    "End with one reason to save or share, such as a quick maker tip or a try-at-home test."
+    "Pick everyday objects first, then reveal the sensor or circuit inside them.",
+    "Open with the object on screen and the puzzle as large text, and give the answer only after showing the mystery.",
+    "Make follow-ups to the gate card idea: things that work without a battery or without contact.",
+    "End with a save-worthy one-frame diagram and ask viewers to send it to a friend who would guess wrong.",
+    "On YouTube, test question titles like the gate card's against 'X nahi, sirf Y' titles on similar everyday objects, and compare after 7 days."
   ],
   "stopDoing": [
-    "Using 'X nahi, sirf Y' as the default title for almost every video.",
-    "Leading with part names or abstract terms (KY-038, geophone, TDS, capacitance) instead of a real-life situation.",
-    "Re-covering the same topic with a near-identical angle, such as automatic tap, breathalyzer or touch sensor."
+    "Generic 'Ye kaise kaam karta hai?' titles with no surprise.",
+    "Leading with part names or niche modules that a casual viewer does not recognise.",
+    "Using 'X nahi, sirf Y' on almost every video, especially when the Y is abstract, like 'field' or 'resistance'."
   ],
   "nextTopics": [
-    "How FASTag works without a battery",
-    "How an optical mouse tracks movement",
-    "How wireless charging transfers power",
-    "How wired earphone buttons are recognised using resistors",
-    "How a hoverboard senses tilt and balances"
+    "FASTag power source",
+    "Induction cooktop and glass vessels",
+    "Optical mouse on clear glass",
+    "Wireless phone charging",
+    "Microwave door mesh"
   ],
   "bestTimes": {
     "times": [

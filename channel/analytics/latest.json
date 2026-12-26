@@ -1,9 +1,18 @@
 {
-  "updated": "25 Dec 2026, 22:35",
+  "updated": "26 Dec 2026, 14:47",
   "youtube": {
     "subs": 12,
-    "views": 5756,
+    "views": 5911,
     "videos": [
+      {
+        "title": "Earbuds shor ko gayab kaise karte hain? 🎧 #shorts",
+        "id": "3Ok2e6WXIJg",
+        "status": "private",
+        "published": "2026-12-25",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Bina aankh vacuum sofa se kaise bachta? 🤖 #shorts",
         "id": "VnygJYCchd4",
@@ -27,8 +36,8 @@
         "id": "BrdUh-qVgOI",
         "status": "public",
         "published": "2026-12-24",
-        "views": 663,
-        "likes": 15,
+        "views": 750,
+        "likes": 17,
         "comments": 0
       },
       {
@@ -36,7 +45,7 @@
         "id": "NMGbKCa8NwM",
         "status": "public",
         "published": "2026-12-23",
-        "views": 51,
+        "views": 52,
         "likes": 0,
         "comments": 0
       },
@@ -63,7 +72,7 @@
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 12,
+        "views": 13,
         "likes": 0,
         "comments": 0
       },
@@ -180,7 +189,7 @@
         "id": "unddfr9R170",
         "status": "public",
         "published": "2026-12-06",
-        "views": 15,
+        "views": 17,
         "likes": 0,
         "comments": 0
       },
@@ -243,7 +252,7 @@
         "id": "L7RarfOtAxY",
         "status": "public",
         "published": "2026-11-29",
-        "views": 14,
+        "views": 15,
         "likes": 0,
         "comments": 0
       },
@@ -880,12 +889,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-27",
-        "views": 8,
-        "minutes": 0,
-        "subs": 0
-      },
-      {
         "day": "2026-11-28",
         "views": 33,
         "minutes": 2,
@@ -1034,21 +1037,27 @@
         "views": 13,
         "minutes": 4,
         "subs": 0
+      },
+      {
+        "day": "2026-12-23",
+        "views": 49,
+        "minutes": 11,
+        "subs": 0
       }
     ]
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 37,
+    "followers": 36,
     "posts": [
       {
         "title": "Aankhen nahi, phir bhi sofa leg se bachta! 🤖",
         "url": "https://www.instagram.com/reel/DhYNfCWOVPU/",
         "published": "2026-12-25",
-        "likes": 2,
+        "likes": 4,
         "comments": 0,
-        "reach": 2,
-        "views": 71,
+        "reach": 321,
+        "views": 352,
         "saved": 0,
         "shares": 0
       },
@@ -1058,8 +1067,8 @@
         "published": "2026-12-24",
         "likes": 14,
         "comments": 0,
-        "reach": 1083,
-        "views": 1174,
+        "reach": 1086,
+        "views": 1176,
         "saved": 5,
         "shares": 1
       },
@@ -1069,7 +1078,7 @@
         "published": "2026-12-23",
         "likes": 6,
         "comments": 0,
-        "reach": 302,
+        "reach": 303,
         "views": 341,
         "saved": 4,
         "shares": 0
@@ -1166,10 +1175,10 @@
         "title": "Gyro angle nahi naapta 🔄",
         "url": "https://www.instagram.com/reel/Dg5B_Y5KNXj/",
         "published": "2026-12-13",
-        "likes": 23,
+        "likes": 24,
         "comments": 0,
         "reach": 1061,
-        "views": 1199,
+        "views": 1200,
         "saved": 5,
         "shares": 2
       },
