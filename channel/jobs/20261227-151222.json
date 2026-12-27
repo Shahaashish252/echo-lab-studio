@@ -9,6 +9,10 @@
     {
       "name": "research & storyboard: \"How a phone counts steps without a step sensor (open with this hook: \"Phone ko aapke kadam kaise pata chalte hain?\")\" (adxl345, Claude)",
       "at": "2026-12-27T15:12:22"
+    },
+    {
+      "name": "storyboard (script from the research)",
+      "at": "2026-12-27T15:15:53"
     }
   ],
   "format": "teardown3",
