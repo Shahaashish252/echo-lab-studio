@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "FASTag power and reading at toll plazas",
+      "hook": "FASTag mein battery nahi, phir toll kaise kat gaya? 🚗"
+    },
+    {
+      "topic": "Petrol pump nozzle auto cut-off",
+      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽"
+    },
+    {
+      "topic": "Induction cooktop heating only the vessel",
+      "hook": "Induction sirf bartan ko hi garam kyun karta hai? 🍳"
+    },
+    {
+      "topic": "Electric iron thermostat (bimetal strip)",
+      "hook": "Press zyada garam hote hi khud band kaise hoti hai? 🔥"
+    },
+    {
+      "topic": "Wireless phone charging by induction",
+      "hook": "Taar juda hi nahi, phir phone charge kaise? 🔋"
+    },
+    {
       "topic": "FASTag (passive RFID)",
       "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
       "module": "rc522"

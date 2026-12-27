@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-27T15:11",
-  "videos": 68,
-  "summary": "Videos about familiar things with a surprising puzzle do best, and the gate card video is the clear winner on both YouTube (767 views) and Instagram (1,185). Instagram is now your steadier platform, while most December uploads on YouTube got under 50 views. The \"X nahi, sirf Y\" title appears on both hits and many flops, so the topic seems to matter more than that wording.",
-  "winningPattern": "An everyday object or a part makers have handled (gate card, joystick, rain sensor, gyro) + a hidden-mechanism puzzle the viewer can picture, such as \"power kahan se?\" or \"camera nahi, sirf 2 resistor\". Title: short, simple Hinglish with a concrete question or surprising claim, one emoji and #shorts. Platform: Instagram Reels for reliable reach (about 1,100-1,200 views on top posts), with YouTube Shorts as a bonus that has recently been inconsistent.",
+  "updated": "2026-12-27T22:04",
+  "videos": 69,
+  "summary": "Videos about familiar things with a real puzzle are doing best: the gate card video worked on both YouTube and Instagram, and the rain sensor and washing machine ones passed 1,000 views on Instagram. Most recent YouTube uploads are stuck below 100 views, and the repeated \"it doesn't do X, only Y\" title often gets weak results, though the gyro video is a strong exception on Instagram. These are small numbers, and the newest videos are too fresh to judge, so treat this as a direction to test.",
+  "winningPattern": "Subject: an everyday object or visible machine people have wondered about (gate card, washer, water dispenser, self-balancing or clap-operated gadgets). Hook: a surprising puzzle in daily-life words, such as 'where does it get power?' or 'how does it see dirt?'. Title: a short Hindi question naming the object, not the component, with one emoji. Platform: Instagram currently gives the bigger reach for new uploads, while YouTube's best results were mostly older Oct to early Nov videos plus the recent gate card one.",
   "doMore": [
-    "Pick objects people touch daily (cards, tags, chargers, mouse) before naming any sensor or module.",
-    "Open on the real object in action with the puzzle as large text in the first second, then reveal the inside in 3D.",
-    "End with a one-frame recap diagram and ask viewers to save it for projects or exams, since saves are still low (5 at most).",
-    "Make a follow-up series to the gate card video on things that work without their own battery.",
-    "Check YouTube Studio for recent Shorts' 'viewed vs swiped away' and traffic sources, and recheck the newest uploads after a few more days."
+    "Open on the real object in action and ask the puzzle in the first 2 seconds, then reveal the sensor or circuit.",
+    "Make 3 of every 5 videos about things found at home, on the road or at a society gate.",
+    "Post the older YouTube hits that show no Instagram views (gyro robot, clap switch, PIR, line follower) as Reels, if they were never posted there.",
+    "End with one saveable takeaway, such as a simple 3-step diagram of how it works, and ask viewers to share it with a friend.",
+    "Test the question title against the 'nahi, sirf' style on similar topics and compare views after 7 days."
   ],
   "stopDoing": [
-    "Stop using \"X nahi, sirf Y\" as the default title; save it for beliefs viewers actually hold.",
-    "Stop leading with technical names or niche quantities (geophone, TDS, encoder, capacitance).",
-    "Stop repeating near-identical topics such as clap switch, automatic tap and touch sensor without a clearly new puzzle."
+    "Using the 'X nahi..., sirf Y' title as the default template.",
+    "Leading titles with part names or technical terms (KY-038, geophone, capacitance, encoder).",
+    "Re-covering the same sensor with nearly the same angle, such as automatic tap, touch sensor or breathalyzer."
   ],
   "nextTopics": [
-    "FASTag (passive RFID)",
-    "Optical mouse sensor",
-    "Shop anti-theft tag",
-    "Wireless phone charger",
-    "Induction cooktop"
+    "FASTag power and reading at toll plazas",
+    "Petrol pump nozzle auto cut-off",
+    "Induction cooktop heating only the vessel",
+    "Electric iron thermostat (bimetal strip)",
+    "Wireless phone charging by induction"
   ],
   "bestTimes": {
     "times": [
       "22:00",
-      "17:00"
+      "16:00"
     ],
     "reason": "from our own posts: these hours averaged the most views (67 posts)"
   }
