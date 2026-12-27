@@ -4,7 +4,7 @@
   "hook": "Phone ko aapke kadam kaise pata chalte hain?",
   "lang": "hi",
   "started": "2026-12-27T15:12:22",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"How a phone counts steps without a step sensor (open with this hook: \"Phone ko aapke kadam kaise pata chalte hain?\")\" (adxl345, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "adxl345"
+  "module": "adxl345",
+  "finished": "2026-12-27T15:40:20",
+  "uploadId": "q4H-YzfIBd4"
 }

@@ -1,54 +1,39 @@
 {
   "queue": [
     {
-      "topic": "FASTag: toll payment without a battery",
-      "hook": "FASTag mein battery nahi, phir toll kaise kata? 🚗"
+      "topic": "FASTag (passive RFID)",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
+      "module": "rc522"
     },
     {
-      "topic": "Wireless charger: power across a gap using two coils",
-      "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡"
-    },
-    {
-      "topic": "Optical mouse: a tiny image sensor tracks movement",
-      "hook": "Aapke mouse ke andar ek chhota camera hai! 🖱️"
-    },
-    {
-      "topic": "Induction cooktop: the changing magnetic field heats the pan itself",
-      "hook": "Induction khud aag nahi banata, phir khana kaise pakta? 🍳"
-    },
-    {
-      "topic": "Shop anti-theft tag: a resonant circuit or magnetic strip triggers the gate",
-      "hook": "Bina battery ka tag chor ko kaise pakadta hai? 🚨"
-    },
-    {
-      "topic": "FASTag power source",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
-    },
-    {
-      "topic": "Induction cooktop and glass vessels",
-      "hook": "Induction pe kaanch ka bartan garam kyun nahi hota? 🍳"
-    },
-    {
-      "topic": "Optical mouse on clear glass",
-      "hook": "Mouse kaanch pe andha kyun ho jaata hai? 🖱️"
-    },
-    {
-      "topic": "Wireless phone charging",
-      "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡"
-    },
-    {
-      "topic": "Microwave door mesh",
-      "hook": "Microwave ki jaali se roshni bahar, waves andar kyun? 🤔"
-    },
-    {
-      "topic": "How an optical mouse tracks movement",
+      "topic": "Optical mouse sensor",
       "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
       "module": ""
     },
     {
-      "topic": "How wireless charging transfers power",
+      "topic": "Shop anti-theft tag",
+      "hook": "Bill bina bahar gaye, gate kyun cheekhta hai? 🚨",
+      "module": ""
+    },
+    {
+      "topic": "FASTag: toll payment without a battery",
+      "hook": "FASTag mein battery nahi, phir toll kaise kata? 🚗",
+      "module": "rc522"
+    },
+    {
+      "topic": "Wireless charger: power across a gap using two coils",
       "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡",
       "module": ""
+    },
+    {
+      "topic": "Induction cooktop: the changing magnetic field heats the pan itself",
+      "hook": "Induction khud aag nahi banata, phir khana kaise pakta? 🍳",
+      "module": ""
+    },
+    {
+      "topic": "FASTag power source",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
+      "module": "rc522"
     },
     {
       "topic": "How wired earphone buttons are recognised using resistors",
@@ -61,18 +46,8 @@
       "module": "mpu6050"
     },
     {
-      "topic": "Wireless phone charger",
-      "hook": "Bina taar ke phone mein bijli kaise pahunchti hai? 🔋",
-      "module": ""
-    },
-    {
       "topic": "Electric kettle auto-off",
       "hook": "Kettle ko kaise pata ki paani ubal gaya? ☕",
-      "module": ""
-    },
-    {
-      "topic": "Induction cooktop",
-      "hook": "Bina aag ke bartan garam kaise ho jaata hai? 🍳",
       "module": ""
     },
     {
@@ -94,12 +69,6 @@
       "topic": "Relay module switching a high-voltage load",
       "hook": "5V ka Arduino 220V ka bulb kaise chalata hai? 💡",
       "module": ""
-    },
-    {
-      "topic": "How a phone counts steps without a step sensor",
-      "hook": "Phone ko aapke kadam kaise pata chalte hain?",
-      "module": "adxl345",
-      "fresh60": true
     },
     {
       "topic": "Fitness band step counter",
@@ -150,11 +119,6 @@
     {
       "topic": "GPS",
       "hook": "Your phone listens to 4 satellites at once.",
-      "module": ""
-    },
-    {
-      "topic": "RFID and NFC",
-      "hook": "How a card with no battery pays for your metro ride.",
       "module": ""
     },
     {
@@ -269,6 +233,7 @@
     "Metro card working without a battery",
     "Robot vacuum avoids sofa legs and beds",
     "Washing machine checks how dirty the water is",
-    "Noise-cancelling earbuds"
+    "Noise-cancelling earbuds",
+    "How a phone counts steps without a step sensor"
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "file": "out/auto/phone-step-counting.mp4",
+  "title": "Jeb mein phone kadam kaise ginta hai? 👣 #shorts",
+  "description": "Kya phone mein alag step sensor zaroori hai?\nAccelerometer aur software bhi kadam gin sakte hain.\n📱 Andar ka nanha dhaancha hilta hai\n⚡ Capacitance badalti hai\n📈 Software signal mein peaks dhoondta hai\n🚗 Driving mein galat steps bhi gine ja sakte hain\nAisi aur videos ke liye Echo Lab 3D ko subscribe karein.\n#shorts #accelerometer #ADXL345 #stepcounter #arduino #electronics #hindi\n\nSources:\nhttps://developer.android.com/develop/sensors-and-location/sensors/sensors_motion\nhttps://en.wikipedia.org/wiki/Accelerometer\nhttps://learn.adafruit.com/adxl345-digital-accelerometer.md?view=all\nhttps://howtomechatronics.com/tutorials/arduino/how-to-track-orientation-with-arduino-and-adxl345-accelerometer/",
+  "sources": [
+    "https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion",
+    "https://en.wikipedia.org/wiki/Accelerometer",
+    "https://learn.adafruit.com/adxl345-digital-accelerometer.md?view=all",
+    "https://howtomechatronics.com/tutorials/arduino/how-to-track-orientation-with-arduino-and-adxl345-accelerometer/",
+    "https://dev.to/grenishrai/how-smartwatches-and-smartphones-count-your-steps-the-technology-behind-pedometers-514p",
+    "https://en.wikipedia.org/wiki/Pedometer"
+  ],
+  "tags": [
+    "phone step counter kaise kaam karta hai",
+    "step counter without step sensor",
+    "accelerometer kaise kaam karta hai",
+    "ADXL345 hindi",
+    "ADXL345 pedometer",
+    "pedometer working in hindi",
+    "phone kadam kaise ginta hai",
+    "MEMS accelerometer hindi",
+    "arduino step counter project",
+    "mobile sensors hindi",
+    "Echo Lab 3D"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Phone ko aapke kadam kaise pata chalte hain?",
+  "format": "teardown3",
+  "captions": "out/auto/phone-step-counting.srt",
+  "social": {
+    "instagram": "Phone mein kadam ginne ke liye alag step sensor zaroori nahi! 👣\nAccelerometer jhatke padhta hai.\nSoftware un mein peaks dhoondta hai.\nDriving mein bhi nakli steps jud sakte hain.\nYe us dost ko bhejo jo roz steps ginta hai 🤝\nProject ya exam ke liye save karo.\nAapke phone ne kab galat steps gine? Comment karo.\n#accelerometer #ADXL345 #arduinoproject #electronics #hindiexplainer",
+    "tiktok": "Phone kadam kaise ginta hai? Accelerometer + software 👣 #accelerometer #ADXL345 #stepcounter #arduino #electronics"
+  }
+}
