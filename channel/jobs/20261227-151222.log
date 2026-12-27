@@ -1,2 +1,11 @@
 
 == research & storyboard: "How a phone counts steps without a step sensor (open with this hook: "Phone ko aapke kadam kaise pata chalte hain?")" (adxl345, Claude)
+  16 facts from 6 sources
+    https://dev.to/grenishrai/how-smartwatches-and-smartphones-count-your-steps-the-technology-behind-pedometers-514p
+    https://developer.android.com/develop/sensors-and-location/sensors/sensors_motion
+    https://en.wikipedia.org/wiki/Accelerometer
+    https://en.wikipedia.org/wiki/Pedometer
+    https://howtomechatronics.com/tutorials/arduino/how-to-track-orientation-with-arduino-and-adxl345-accelerometer/
+    https://learn.adafruit.com/adxl345-digital-accelerometer.md?view=all
+
+== storyboard (script from the research)
