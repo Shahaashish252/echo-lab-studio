@@ -1304,10 +1304,17 @@
     "id": "3Ok2e6WXIJg",
     "meta": "channel/videos/td3-how-noise-cancelling-works.json",
     "date": "2026-12-25",
-    "status": "approved",
+    "status": "published",
     "topic": "Noise-cancelling earbuds",
     "job": "20261225-221504",
-    "postAt": "2026-12-27T22:00"
+    "postAt": "2026-12-27T22:00",
+    "published": {
+      "youtube": "2026-12-27",
+      "instagram": "https://www.instagram.com/reel/DhdXEv7vCKU/",
+      "instagram_story": "17940022908421774",
+      "facebook": "https://www.facebook.com/reel/3367536266771080/"
+    },
+    "postedAt": "2026-12-27T22:03"
   },
   {
     "id": "q4H-YzfIBd4",
