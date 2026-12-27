@@ -15,3 +15,37 @@
   Jeb mein phone kadam kaise ginta hai? 👣 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.0MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded piper-tts
+ Downloaded onnxruntime
+Installed 12 packages in 9ms
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.11s  फ़ोन को आपके कदम कैसे पता चलते हैं?
+  a2    3.66s  ये तीन ऐक्सिस वाला ऐक्सेलेरोमीटर है, हमारा डेमो।
+  a3    2.91s  अंदर सिलिकॉन पर एक नन्हा लटका ढाँचा है।
+  a4    2.68s  वो हिले, तो कैपेसिटेंस बदल जाती है।
+  a5    2.66s  ये बदलाव फ़िक्स और जुड़ी प्लेटों के बीच है।
+  a6    3.45s  चिप एक्स, वाई, ज़ेड की डिजिटल रीडिंग देती है।
+  b1    3.53s  सीधा और स्थिर रखो, ज़ेड पर लगभग एक जी।
+  b2    2.51s  चलते ही रीडिंग बार-बार ऊपर-नीचे होती है।
+  b3    4.00s  सॉफ्टवेयर शोर छाँटकर हर उभार यानी पीक ढूँढता है।
+  b4    3.51s  कदम का झटका, नन्हा मास खिसका, सिग्नल बदला।
+  b5    4.03s  उदाहरण: थ्रेशोल्ड एक दशमलव दो, गैप ढाई सौ मिलीसेकंड।
+  b6    3.33s  पीक ये दोनों शर्तें पूरी करे, गिनती प्लस एक।
+  c1    2.27s  इस चिप की रेंज: दो से सोलह जी तक।
+  c2    4.26s  यही तरीका: पेडोमीटर ऐप, फ़ॉल डिटेक्टर, गेम कंट्रोलर।
+  c3    2.88s  कार ड्राइविंग या ब्रश करना भी कदम गिनवा सकता है।
+  c4    2.84s  एडाफ्रूट बोर्ड का पता: ज़ीरो एक्स पाँच तीन।
+  c5    3.02s  रोज़ वॉक करने वाले दोस्त को भेजो, सेव करो!
+  voice (Piper pratham, local) 53.6s at length 1.05
+
+== 3D model + drawings (render tools)
