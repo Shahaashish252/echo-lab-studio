@@ -37,5 +37,6 @@
   "social": {
     "instagram": "Phone mein kadam ginne ke liye alag step sensor zaroori nahi! 👣\nAccelerometer jhatke padhta hai.\nSoftware un mein peaks dhoondta hai.\nDriving mein bhi nakli steps jud sakte hain.\nYe us dost ko bhejo jo roz steps ginta hai 🤝\nProject ya exam ke liye save karo.\nAapke phone ne kab galat steps gine? Comment karo.\n#accelerometer #ADXL345 #arduinoproject #electronics #hindiexplainer",
     "tiktok": "Phone kadam kaise ginta hai? Accelerometer + software 👣 #accelerometer #ADXL345 #stepcounter #arduino #electronics"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/phone-step-counting.cover.jpg"
 }

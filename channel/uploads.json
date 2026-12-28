@@ -1320,10 +1320,16 @@
     "id": "q4H-YzfIBd4",
     "meta": "channel/videos/td3-phone-step-counting.json",
     "date": "2026-12-27",
-    "status": "approved",
+    "status": "published",
     "topic": "How a phone counts steps without a step sensor",
     "job": "20261227-151222",
-    "postAt": "2026-12-28T22:00"
+    "postAt": "2026-12-28T22:00",
+    "published": {
+      "youtube": "2026-12-29",
+      "instagram": "https://www.instagram.com/reel/Dhga3h8qZIS/",
+      "facebook": "https://www.facebook.com/reel/1511987104396012/"
+    },
+    "postedAt": "2026-12-29T02:33"
   },
   {
     "id": "r0vgl63hGXs",
