@@ -12,3 +12,37 @@
   Printer ko kaun batata hai paper khatam? 🖨️ #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+Downloading numpy (15.0MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 44ms
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.28s  प्रिंटर को कैसे पता, कागज़ खत्म?
+  a2    3.16s  ये पाँच वोल्ट मॉड्यूल, कुछ प्रिंटर्स वाली ट्रिक
+  a3    2.53s  ये आई आर एल ई डी रोशनी फेंकती है
+  a4    3.30s  नौ सौ पचास नैनोमीटर, आँखों को नहीं दिखती
+  a5    2.97s  बगल का फोटोट्रांज़िस्टर लौटी रोशनी पकड़ता है
+  a6    2.96s  एल एम तीन-सौ-तिरानवे चिप वोल्टेज तौलती है
+  b1    2.96s  कागज़ है तो रोशनी लौटी, ट्रांज़िस्टर ऑन
+  b2    3.10s  वोल्टेज गिरा, डी ओ लो, बत्ती जली
+  b3    2.68s  कागज़ गया, पीछे काला: डी ओ हाई!
+  b4    3.59s  सफ़ेद कागज़ आई आर लौटाता, काली सतह सोखती
+  b5    3.47s  सेट से ऊपर वोल्टेज? डी ओ हाई, वरना लो
+  b6    3.70s  एक टेस्ट: सफ़ेद पचास से कम, काला आठ-सौ-पार
+  c1    3.11s  बेस्ट दूरी ढाई मिलीमीटर, रेंज पंद्रह तक
+  c2    4.08s  यही तरीका: प्रिंटर, लाइन फ़ॉलोअर रोबोट, टैकोमीटर
+  c3    2.63s  धूप और काली सतह इसे उलझा देती हैं
+  c4    3.15s  कागज़ ढाई मिलीमीटर पर रखो, फिर पॉट घुमाओ
+  c5    2.86s  प्रिंटर वाले दोस्त को भेजो, और सेव करो
+  voice (Piper pratham, local) 52.5s at length 1.05
+
+== 3D model + drawings (render tools)
