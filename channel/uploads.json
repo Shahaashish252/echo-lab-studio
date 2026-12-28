@@ -1324,5 +1324,14 @@
     "topic": "How a phone counts steps without a step sensor",
     "job": "20261227-151222",
     "postAt": "2026-12-28T22:00"
+  },
+  {
+    "id": "r0vgl63hGXs",
+    "meta": "channel/videos/td3-printer-paper-out-sensor.json",
+    "date": "2026-12-28",
+    "status": "approved",
+    "topic": "Printer knows when paper runs out",
+    "job": "20261228-161151",
+    "postAt": "2026-12-29T22:00"
   }
 ]

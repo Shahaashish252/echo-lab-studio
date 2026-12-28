@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-27T22:04",
+  "updated": "2026-12-28T16:11",
   "videos": 69,
-  "summary": "Videos about familiar things with a real puzzle are doing best: the gate card video worked on both YouTube and Instagram, and the rain sensor and washing machine ones passed 1,000 views on Instagram. Most recent YouTube uploads are stuck below 100 views, and the repeated \"it doesn't do X, only Y\" title often gets weak results, though the gyro video is a strong exception on Instagram. These are small numbers, and the newest videos are too fresh to judge, so treat this as a direction to test.",
-  "winningPattern": "Subject: an everyday object or visible machine people have wondered about (gate card, washer, water dispenser, self-balancing or clap-operated gadgets). Hook: a surprising puzzle in daily-life words, such as 'where does it get power?' or 'how does it see dirt?'. Title: a short Hindi question naming the object, not the component, with one emoji. Platform: Instagram currently gives the bigger reach for new uploads, while YouTube's best results were mostly older Oct to early Nov videos plus the recent gate card one.",
+  "summary": "Your strongest recent videos ask a simple question about something people already know, like a gate card, and most of their views come from Instagram. YouTube has been very weak for most December uploads (the gate card is the big exception), and shares are low everywhere. The newest videos are only days old and the totals are small, so treat these patterns as leads to test, not proof.",
+  "winningPattern": "Subject: a familiar everyday object with a hidden trick (gate card, rain sensor, water dispenser), rather than a part number or lab module. Hook: a curious \"how or why does this happen?\" question, or a playful one like \"paani peeta hai kya?\". Title: short Hinglish question with one emoji. Platform: Instagram Reels for reach; the gate card shows the same idea can also work on YouTube Shorts.",
   "doMore": [
-    "Open on the real object in action and ask the puzzle in the first 2 seconds, then reveal the sensor or circuit.",
-    "Make 3 of every 5 videos about things found at home, on the road or at a society gate.",
-    "Post the older YouTube hits that show no Instagram views (gyro robot, clap switch, PIR, line follower) as Reels, if they were never posted there.",
-    "End with one saveable takeaway, such as a simple 3-step diagram of how it works, and ask viewers to share it with a friend.",
-    "Test the question title against the 'nahi, sirf' style on similar topics and compare views after 7 days."
+    "Make the next 5 videos about objects people touch or see daily, and name the object in the first line.",
+    "Open on the object doing something puzzling, then reveal the answer with a 3D cutaway.",
+    "End with a specific share prompt, such as \"Us dost ko bhejo jo roz FASTag use karta hai\".",
+    "Check YouTube Studio's \"viewed vs swiped away\" for the gate card against weak Shorts, and copy its first 2 seconds.",
+    "Compare each video at 7 days old, on views, shares and saves, so new uploads are judged fairly."
   ],
   "stopDoing": [
-    "Using the 'X nahi..., sirf Y' title as the default template.",
-    "Leading titles with part names or technical terms (KY-038, geophone, capacitance, encoder).",
-    "Re-covering the same sensor with nearly the same angle, such as automatic tap, touch sensor or breathalyzer."
+    "Stop using the \"X nahi..., sirf Y\" title as the default; it is overused and results are mostly modest.",
+    "Stop leading with module names or technical terms like encoder, geophone, KY-038 or capacitance.",
+    "Avoid repeating the same sensor with only a reworded title; bring a new object or a new surprise."
   ],
   "nextTopics": [
-    "FASTag power and reading at toll plazas",
+    "FASTag power without a battery",
     "Petrol pump nozzle auto cut-off",
-    "Induction cooktop heating only the vessel",
-    "Electric iron thermostat (bimetal strip)",
-    "Wireless phone charging by induction"
+    "Induction cooktop heating",
+    "Shop exit anti-theft gate",
+    "Wireless phone charging"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "16:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (67 posts)"
+    "reason": "from our own posts: these hours averaged the most views (68 posts)"
   }
 }

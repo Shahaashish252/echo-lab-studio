@@ -4,7 +4,7 @@
   "hook": "How does a printer know the paper is finished? 🖨️",
   "lang": "hi",
   "started": "2026-12-28T16:11:51",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Printer knows when paper runs out (open with this hook: \"How does a printer know the paper is finished? 🖨️\")\" (tcrt5000, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "tcrt5000"
+  "module": "tcrt5000",
+  "finished": "2026-12-28T16:31:15",
+  "uploadId": "r0vgl63hGXs"
 }

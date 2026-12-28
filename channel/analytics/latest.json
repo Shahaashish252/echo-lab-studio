@@ -1,8 +1,8 @@
 {
-  "updated": "27 Dec 2026, 22:04",
+  "updated": "28 Dec 2026, 16:31",
   "youtube": {
     "subs": 12,
-    "views": 5956,
+    "views": 5958,
     "videos": [
       {
         "title": "Earbuds shor ko gayab kaise karte hain? 🎧 #shorts",
@@ -45,7 +45,7 @@
         "id": "BrdUh-qVgOI",
         "status": "public",
         "published": "2026-12-24",
-        "views": 767,
+        "views": 766,
         "likes": 17,
         "comments": 0
       },
@@ -81,7 +81,7 @@
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 17,
+        "views": 20,
         "likes": 0,
         "comments": 0
       },
@@ -180,7 +180,7 @@
         "id": "xPw1xQvxn2k",
         "status": "public",
         "published": "2026-12-08",
-        "views": 33,
+        "views": 34,
         "likes": 0,
         "comments": 0
       },
@@ -198,7 +198,7 @@
         "id": "unddfr9R170",
         "status": "public",
         "published": "2026-12-06",
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "comments": 0
       },
@@ -234,7 +234,7 @@
         "id": "-aqszly0XkQ",
         "status": "public",
         "published": "2026-12-02",
-        "views": 24,
+        "views": 25,
         "likes": 0,
         "comments": 0
       },
@@ -243,7 +243,7 @@
         "id": "LkiAQXXBHAQ",
         "status": "public",
         "published": "2026-12-01",
-        "views": 34,
+        "views": 35,
         "likes": 0,
         "comments": 0
       },
@@ -333,7 +333,7 @@
         "id": "6H2l1IC15PA",
         "status": "public",
         "published": "2026-11-19",
-        "views": 16,
+        "views": 17,
         "likes": 0,
         "comments": 0
       },
@@ -898,12 +898,6 @@
     ],
     "daily": [
       {
-        "day": "2026-11-29",
-        "views": 14,
-        "minutes": 2,
-        "subs": 1
-      },
-      {
         "day": "2026-11-30",
         "views": 23,
         "minutes": 1,
@@ -1052,6 +1046,12 @@
         "views": 581,
         "minutes": 152,
         "subs": 3
+      },
+      {
+        "day": "2026-12-25",
+        "views": 198,
+        "minutes": 70,
+        "subs": 0
       }
     ]
   },
@@ -1065,8 +1065,8 @@
         "published": "2026-12-27",
         "likes": 1,
         "comments": 0,
-        "reach": 0,
-        "views": 3,
+        "reach": 158,
+        "views": 193,
         "saved": 0,
         "shares": 0
       },
@@ -1087,8 +1087,8 @@
         "published": "2026-12-25",
         "likes": 4,
         "comments": 0,
-        "reach": 342,
-        "views": 379,
+        "reach": 343,
+        "views": 380,
         "saved": 0,
         "shares": 0
       },
@@ -1098,7 +1098,7 @@
         "published": "2026-12-24",
         "likes": 15,
         "comments": 0,
-        "reach": 1090,
+        "reach": 1091,
         "views": 1185,
         "saved": 5,
         "shares": 1
@@ -1118,7 +1118,7 @@
         "title": "Dispenser mein camera nahi, sirf capacitor! 💧",
         "url": "https://www.instagram.com/reel/DhQpIWcuSwl/",
         "published": "2026-12-22",
-        "likes": 17,
+        "likes": 16,
         "comments": 0,
         "reach": 664,
         "views": 694,
@@ -1197,7 +1197,7 @@
         "published": "2026-12-15",
         "likes": 1,
         "comments": 0,
-        "reach": 150,
+        "reach": 151,
         "views": 168,
         "saved": 0,
         "shares": 0
@@ -1318,8 +1318,8 @@
         "published": "2026-12-03",
         "likes": 3,
         "comments": 0,
-        "reach": 123,
-        "views": 142,
+        "reach": 124,
+        "views": 143,
         "saved": 0,
         "shares": 0
       },

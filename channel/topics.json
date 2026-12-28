@@ -1,24 +1,29 @@
 {
   "queue": [
     {
+      "topic": "Induction cooktop heating",
+      "hook": "Induction thanda, phir bartan garam kaise? 🍳",
+      "module": ""
+    },
+    {
+      "topic": "Shop exit anti-theft gate",
+      "hook": "Dukaan ka gate chori kaise pakad leta hai? 🚨",
+      "module": ""
+    },
+    {
       "topic": "FASTag power and reading at toll plazas",
-      "hook": "FASTag mein battery nahi, phir toll kaise kat gaya? 🚗"
+      "hook": "FASTag mein battery nahi, phir toll kaise kat gaya? 🚗",
+      "module": ""
     },
     {
       "topic": "Petrol pump nozzle auto cut-off",
-      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽"
-    },
-    {
-      "topic": "Induction cooktop heating only the vessel",
-      "hook": "Induction sirf bartan ko hi garam kyun karta hai? 🍳"
+      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽",
+      "module": ""
     },
     {
       "topic": "Electric iron thermostat (bimetal strip)",
-      "hook": "Press zyada garam hote hi khud band kaise hoti hai? 🔥"
-    },
-    {
-      "topic": "Wireless phone charging by induction",
-      "hook": "Taar juda hi nahi, phir phone charge kaise? 🔋"
+      "hook": "Press zyada garam hote hi khud band kaise hoti hai? 🔥",
+      "module": ""
     },
     {
       "topic": "FASTag (passive RFID)",
@@ -28,11 +33,6 @@
     {
       "topic": "Optical mouse sensor",
       "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
-      "module": ""
-    },
-    {
-      "topic": "Shop anti-theft tag",
-      "hook": "Bill bina bahar gaye, gate kyun cheekhta hai? 🚨",
       "module": ""
     },
     {
@@ -46,16 +46,6 @@
       "module": ""
     },
     {
-      "topic": "Induction cooktop: the changing magnetic field heats the pan itself",
-      "hook": "Induction khud aag nahi banata, phir khana kaise pakta? 🍳",
-      "module": ""
-    },
-    {
-      "topic": "FASTag power source",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
-      "module": "rc522"
-    },
-    {
       "topic": "How wired earphone buttons are recognised using resistors",
       "hook": "Teen button, ek hi line! Phone pehchanta kaise hai? 🎧",
       "module": ""
@@ -64,11 +54,6 @@
       "topic": "How a hoverboard senses tilt and balances",
       "hook": "Bas aage jhuko, ye chal padta hai. Kaise? 🛴",
       "module": "mpu6050"
-    },
-    {
-      "topic": "Electric kettle auto-off",
-      "hook": "Kettle ko kaise pata ki paani ubal gaya? ☕",
-      "module": ""
     },
     {
       "topic": "Car rain-sensing wiper",
@@ -140,11 +125,6 @@
       "topic": "GPS",
       "hook": "Your phone listens to 4 satellites at once.",
       "module": ""
-    },
-    {
-      "topic": "Printer knows when paper runs out",
-      "hook": "How does a printer know the paper is finished? 🖨️",
-      "module": "tcrt5000"
     },
     {
       "topic": "Supermarket barcode scanner",
@@ -254,6 +234,7 @@
     "Robot vacuum avoids sofa legs and beds",
     "Washing machine checks how dirty the water is",
     "Noise-cancelling earbuds",
-    "How a phone counts steps without a step sensor"
+    "How a phone counts steps without a step sensor",
+    "Printer knows when paper runs out"
   ]
 }

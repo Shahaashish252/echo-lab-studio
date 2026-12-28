@@ -1,0 +1,44 @@
+{
+  "file": "out/auto/printer-paper-out-sensor.mp4",
+  "title": "Printer ko kaun batata hai paper khatam? 🖨️ #shorts",
+  "description": "Paper khatam hote hi printer ko kaise pata chalta hai?\nKuch printers roshni ke reflection se check karte hain!\n💡 IR LED invisible roshni bhejti hai\n📄 Paper se roshni lautti hai\n⚡ Phototransistor use pakadta hai\n🔧 TCRT5000 hobby module se yahi principle samjho\nAise aur 3D explainers ke liye Echo Lab 3D subscribe karo!\n#shorts #printer #TCRT5000 #IRsensor #arduino #electronics #stemindia #EchoLab3D\n\nSources:\nhttps://auto.manualsonline.com/manuals/mfg/star_micronics/tup400.html?p=36\nhttps://www.manualslib.com/manual/457715/Canon-Bjc-1000.html?page=86\nhttps://www.manualslib.com/manual/3320649/Epson-Tm-U925.html?page=54\nhttps://www.utmel.com/components/tcrt5000-ir-sensor-datasheet-pinout-and-circuit?id=697",
+  "sources": [
+    "https://auto.manualsonline.com/manuals/mfg/star_micronics/tup400.html?p=36",
+    "https://www.manualslib.com/manual/457715/Canon-Bjc-1000.html?page=86",
+    "https://www.manualslib.com/manual/3320649/Epson-Tm-U925.html?page=54",
+    "https://www.utmel.com/components/tcrt5000-ir-sensor-datasheet-pinout-and-circuit?id=697",
+    "https://dyor.webs.upv.es/en/?p=1018",
+    "https://docs.sunfounder.com/projects/3in1-kit-v2/en/latest/components/component_track_module.html",
+    "https://docs.soldered.com/tcrt5000/arduino/troubleshooting/",
+    "https://docs.sunfounder.com/projects/sf-components/en/latest/component_track_module.html"
+  ],
+  "tags": [
+    "printer paper sensor",
+    "printer ko kaise pata chalta hai",
+    "paper out sensor",
+    "how printer detects paper",
+    "TCRT5000",
+    "TCRT5000 arduino",
+    "IR reflective sensor",
+    "IR sensor working in hindi",
+    "phototransistor working",
+    "LM393 comparator",
+    "line follower sensor",
+    "electronics in hindi"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Printer ko kaise pata, paper khatam?",
+  "format": "teardown3",
+  "captions": "out/auto/printer-paper-out-sensor.srt",
+  "social": {
+    "instagram": "Kuch printers pages ginte nahi, sirf roshni se paper dekhte hain! 🖨️\nPaper hai toh IR roshni wapas lautti hai.\nPaper gaya toh reflection kam, aur signal badal jaata hai.\nTCRT5000 hobby module se yahi trick samjho.\n\nYe us dost ko bhejo jiska printer se roz jhagda hota hai 📤\nProject ke liye save karo 🔖\nAapne printer ke andar aur kaunsa sensor dekha hai? 👇\n\n#printer #arduino #electronics #sensors #EchoLab3D",
+    "tiktok": "Printer ko kaise pata paper khatam? Roshni wali trick 🖨️ #printer #arduino #electronics #sensors #stem"
+  }
+}
