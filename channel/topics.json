@@ -1,6 +1,22 @@
 {
   "queue": [
     {
+      "topic": "How FASTag works without a battery",
+      "hook": "FASTag mein battery nahi, phir toll kaise kaatta hai? 🚗"
+    },
+    {
+      "topic": "Shop anti-theft gate and tags",
+      "hook": "Bill bina bahar nikle, toh gate kaise pakadta hai? 🚨"
+    },
+    {
+      "topic": "Wireless phone charger",
+      "hook": "Taar juda nahi, phir phone charge kaise? 🔋"
+    },
+    {
+      "topic": "Car automatic rain-sensing wipers",
+      "hook": "Gaadi ko kaise pata chala ki baarish hui? 🌧️"
+    },
+    {
       "topic": "Induction cooktop heating",
       "hook": "Induction thanda, phir bartan garam kaise? 🍳",
       "module": ""
