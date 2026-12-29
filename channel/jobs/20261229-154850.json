@@ -1,0 +1,16 @@
+{
+  "id": "20261229-154850",
+  "topic": "How a hoverboard senses tilt and balances",
+  "hook": "Bas aage jhuko, ye chal padta hai. Kaise? 🛴",
+  "lang": "hi",
+  "started": "2026-12-29T15:48:50",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"How a hoverboard senses tilt and balances (open with this hook: \"Bas aage jhuko, ye chal padta hai. Kaise? 🛴\")\" (mpu6050, Claude)",
+      "at": "2026-12-29T15:48:50"
+    }
+  ],
+  "format": "teardown3",
+  "module": "mpu6050"
+}
