@@ -4,7 +4,7 @@
   "hook": "Bas aage jhuko, ye chal padta hai. Kaise? 🛴",
   "lang": "hi",
   "started": "2026-12-29T15:48:50",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"How a hoverboard senses tilt and balances (open with this hook: \"Bas aage jhuko, ye chal padta hai. Kaise? 🛴\")\" (mpu6050, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "mpu6050"
+  "module": "mpu6050",
+  "finished": "2026-12-29T16:06:06",
+  "uploadId": "YzSUMPfx10E"
 }

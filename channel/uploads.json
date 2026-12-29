@@ -1339,5 +1339,14 @@
     "topic": "Printer knows when paper runs out",
     "job": "20261228-161151",
     "postAt": "2026-12-29T22:00"
+  },
+  {
+    "id": "YzSUMPfx10E",
+    "meta": "channel/videos/td3-hoverboard-tilt-balance.json",
+    "date": "2026-12-29",
+    "status": "approved",
+    "topic": "How a hoverboard senses tilt and balances",
+    "job": "20261229-154850",
+    "postAt": "2026-12-30T22:00"
   }
 ]

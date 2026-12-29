@@ -1,29 +1,18 @@
 {
   "queue": [
     {
-      "topic": "How FASTag works without a battery",
-      "hook": "FASTag mein battery nahi, phir toll kaise kaatta hai? 🚗"
-    },
-    {
-      "topic": "Shop anti-theft gate and tags",
-      "hook": "Bill bina bahar nikle, toh gate kaise pakadta hai? 🚨"
-    },
-    {
-      "topic": "Wireless phone charger",
-      "hook": "Taar juda nahi, phir phone charge kaise? 🔋"
-    },
-    {
-      "topic": "Car automatic rain-sensing wipers",
-      "hook": "Gaadi ko kaise pata chala ki baarish hui? 🌧️"
-    },
-    {
-      "topic": "Induction cooktop heating",
-      "hook": "Induction thanda, phir bartan garam kaise? 🍳",
+      "topic": "Mall anti-theft tags",
+      "hook": "Bill bina bahar nikle, toh gate kyun chillata hai? 🚨",
       "module": ""
     },
     {
-      "topic": "Shop exit anti-theft gate",
-      "hook": "Dukaan ka gate chori kaise pakad leta hai? 🚨",
+      "topic": "Induction cooktop",
+      "hook": "Na aag, na laal coil, phir khana kaise pakta? 🍳",
+      "module": ""
+    },
+    {
+      "topic": "Wireless phone charger",
+      "hook": "Taar juda nahi, phir phone charge kaise? 🔋",
       "module": ""
     },
     {
@@ -57,19 +46,9 @@
       "module": "rc522"
     },
     {
-      "topic": "Wireless charger: power across a gap using two coils",
-      "hook": "Taar juda hi nahi, phir phone charge kaise? ⚡",
-      "module": ""
-    },
-    {
       "topic": "How wired earphone buttons are recognised using resistors",
       "hook": "Teen button, ek hi line! Phone pehchanta kaise hai? 🎧",
       "module": ""
-    },
-    {
-      "topic": "How a hoverboard senses tilt and balances",
-      "hook": "Bas aage jhuko, ye chal padta hai. Kaise? 🛴",
-      "module": "mpu6050"
     },
     {
       "topic": "Car rain-sensing wiper",
@@ -251,6 +230,7 @@
     "Washing machine checks how dirty the water is",
     "Noise-cancelling earbuds",
     "How a phone counts steps without a step sensor",
-    "Printer knows when paper runs out"
+    "Printer knows when paper runs out",
+    "How a hoverboard senses tilt and balances"
   ]
 }

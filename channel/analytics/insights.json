@@ -1,32 +1,32 @@
 {
-  "updated": "2026-12-29T02:07",
-  "videos": 69,
-  "summary": "Everyday things with a simple puzzle work best: the gate card video did well on both YouTube (767 views) and Instagram (1185), and several other recent Reels passed 1,000 views. Most December Shorts got under 50 YouTube views, and likes, shares and saves are still low, so people are watching more than they are reacting.",
-  "winningPattern": "A familiar object or action (gate card, water dispenser, washing machine, rain) + one curious question in plain Hindi, such as \"power kahan se?\" or \"bina chhue kaise?\" + a short title with one emoji. Instagram is currently the stronger platform; the gyro myth-buster (1206 views) shows a surprising claim can also work there.",
+  "updated": "2026-12-29T15:48",
+  "videos": 70,
+  "summary": "Videos about everyday things that pose a real puzzle are working best: the gate card video leads overall (769 YouTube and 1185 Instagram views), and Instagram is now giving several videos 1,000+ views. Most December uploads are getting very few YouTube views, and many part-name or \"X nahi, sirf Y\" titles stay under 250 on Instagram, though the gyro video shows that style can still work. The newest videos have had little time, so judge them later.",
+  "winningPattern": "A familiar object or a sensor with visible behaviour + one surprising puzzle (\"power kahan se?\", \"paani peeta hai kya?\", \"bina chhue kaise?\") + a short, conversational Hindi question as the title, with the technical term explained inside the video. Instagram Reels is currently the stronger platform; Gate card shows the same formula can also work on YouTube Shorts.",
   "doMore": [
-    "Start with an object viewers have used, and name the sensor or module only after the hook",
-    "Show the puzzle visually in the first 2 seconds, then reveal the hidden part in 3D",
-    "End with a one-frame recap diagram and say \"Save karo\" to build saves",
-    "Check YouTube Studio for the December drop: Shorts feed share, swipe-away rate and any upload issues on 0-view videos",
-    "Test the same topic with a question title and a myth-buster title on different weeks, then compare views and saves"
+    "Open on the object in action and put the puzzle on screen in the first second.",
+    "Title with the everyday object first (card, dispenser, washer), not the module name.",
+    "Make 3 of every 5 videos about things viewers touch daily, then compare views, shares and saves after 7 days.",
+    "End with a one-frame working diagram worth saving, plus a \"send this to a friend\" prompt.",
+    "Check YouTube Studio's 'viewed vs swiped away' and test new opening frames against the Gate card style."
   ],
   "stopDoing": [
-    "Using \"X nahi, sirf Y\" as the default title; it mostly underperformed in December",
-    "Leading with part names or specialist topics like encoder, geophone or KY-038",
-    "Repeating near-identical topics such as touch, clap and PIR sensors without a new everyday angle"
+    "Using \"X nahi, sirf Y\" as the default title formula.",
+    "Leading with part names like Encoder, Geophone or KY-038 without a relatable situation.",
+    "Repeating the same sensor and angle without a clearly new puzzle."
   ],
   "nextTopics": [
-    "How FASTag works without a battery",
-    "Shop anti-theft gate and tags",
-    "Wireless phone charger",
-    "Induction cooktop heating",
-    "Car automatic rain-sensing wipers"
+    "FASTag without a battery",
+    "Petrol nozzle automatic shut-off",
+    "Mall anti-theft tags",
+    "Wireless phone charging",
+    "Induction cooktop"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "16:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (68 posts)"
+    "reason": "from our own posts: these hours averaged the most views (69 posts)"
   }
 }

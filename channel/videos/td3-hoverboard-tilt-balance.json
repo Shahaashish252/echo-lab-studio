@@ -1,0 +1,46 @@
+{
+  "file": "out/auto/hoverboard-tilt-balance.mp4",
+  "title": "Hoverboard ko kaise pata aap jhuke? 🛴 #shorts",
+  "description": "Bas aage jhuko aur hoverboard chal padta hai. Kaise?\nAsli khel balance ka hai!\n🛴 Pahiye aapke neeche aane ke liye aage bhaagte hain\n🌀 Gyroscope ghoomne ki raftaar naapta hai\n📐 Accelerometer upar ki disha batata hai\n🔧 MPU6050, kai hoverboards ke andar\nAise aur 3D explainers ke liye Echo Lab 3D subscribe karo!\n#shorts #hoverboard #MPU6050 #gyroscope #arduino #electronics #hindi\n\nSources:\nhttps://www.ifixit.com/Teardown/Swagway+Teardown/60256\nhttps://hackaday.io/project/13347/log/44930-understanding-the-hoverboard\nhttps://www.fictiv.com/teardowns/hoverboard-teardown\nhttps://randomnerdtutorials.com/arduino-mpu-6050-accelerometer-gyroscope/",
+  "sources": [
+    "https://www.ifixit.com/Teardown/Swagway+Teardown/60256",
+    "https://hackaday.io/project/13347/log/44930-understanding-the-hoverboard",
+    "https://www.fictiv.com/teardowns/hoverboard-teardown",
+    "https://randomnerdtutorials.com/arduino-mpu-6050-accelerometer-gyroscope/",
+    "https://www.ultralibrarian.com/2025/12/16/mpu6050-datasheet-explained-ulc?amp=1",
+    "https://en.wikipedia.org/wiki/Vibrating_structure_gyroscope",
+    "https://en.wikipedia.org/wiki/Accelerometer",
+    "https://howtomechatronics.com/tutorials/arduino/arduino-and-mpu6050-accelerometer-and-gyroscope-tutorial/",
+    "https://sming.readthedocs.io/en/stable/_inc/Sming/Libraries/MPU6050/index.html",
+    "https://en.wikipedia.org/wiki/Inverted_pendulum"
+  ],
+  "tags": [
+    "hoverboard kaise kaam karta hai",
+    "hoverboard balance kaise karta hai",
+    "MPU6050 in hindi",
+    "gyroscope kaise kaam karta hai",
+    "accelerometer kaise kaam karta hai",
+    "tilt sensor hindi",
+    "hoverboard teardown",
+    "self balancing scooter",
+    "inverted pendulum hindi",
+    "MPU6050 drift",
+    "arduino sensor hindi",
+    "electronics for students"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Bas aage jhuko, ye chal padta hai. Kaise?",
+  "format": "teardown3",
+  "captions": "out/auto/hoverboard-tilt-balance.srt",
+  "social": {
+    "instagram": "Hoverboard sirf 'go' command nahi maanta, aapko girne se bachata hai 🛴\nAap aage jhukte ho, pahiye aapke neeche aane ko bhaagte hain.\nGyro ghoomne ki raftaar naapta hai, accelerometer drift sudhaarta hai.\nAndar ka sensor kai boards mein: MPU6050.\nYe us dost ko bhejo jo robot banata hai 🤖\nProject ke time ke liye save karo 📌\nAapne kabhi hoverboard chalaya hai? Comment karo!\n#hoverboard #MPU6050 #arduino #electronics #hindiscience",
+    "tiktok": "Bas jhuko aur hoverboard chal padta hai. Kaise? 🛴 #hoverboard #MPU6050 #arduino #electronics #hindi"
+  }
+}
