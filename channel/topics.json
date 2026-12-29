@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "FASTag without a battery",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
+    },
+    {
+      "topic": "Induction cooktop heating",
+      "hook": "Chulha thanda, phir bartan garam kaise? 🍳"
+    },
+    {
+      "topic": "Shop anti-theft gate",
+      "hook": "Bina bill bahar nikle, gate ko kaise pata? 🚨"
+    },
+    {
+      "topic": "Wireless phone charging",
+      "hook": "Taar juda hi nahi, phone charge kaise? 🔋"
+    },
+    {
+      "topic": "Lift overload sensor",
+      "hook": "Lift ko kaise pata ki wazan zyada hai? 🛗"
+    },
+    {
       "topic": "Mall anti-theft tags",
       "hook": "Bill bina bahar nikle, toh gate kyun chillata hai? 🚨",
       "module": ""

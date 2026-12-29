@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-29T15:48",
+  "updated": "2026-12-29T22:58",
   "videos": 70,
-  "summary": "Videos about everyday things that pose a real puzzle are working best: the gate card video leads overall (769 YouTube and 1185 Instagram views), and Instagram is now giving several videos 1,000+ views. Most December uploads are getting very few YouTube views, and many part-name or \"X nahi, sirf Y\" titles stay under 250 on Instagram, though the gyro video shows that style can still work. The newest videos have had little time, so judge them later.",
-  "winningPattern": "A familiar object or a sensor with visible behaviour + one surprising puzzle (\"power kahan se?\", \"paani peeta hai kya?\", \"bina chhue kaise?\") + a short, conversational Hindi question as the title, with the technical term explained inside the video. Instagram Reels is currently the stronger platform; Gate card shows the same formula can also work on YouTube Shorts.",
+  "summary": "Videos about everyday things people have seen or used, such as a gate card, rain sensor or water dispenser, are doing best, and recently mostly on Instagram. Many module-focused videos get far fewer views, and most recent YouTube uploads are barely being watched, with the gate card video a big exception. These numbers are still small and newer videos have had less time, so treat the pattern as a strong hint, not proof.",
+  "winningPattern": "Subject: a familiar object or a visible behaviour, with the sensor as the hidden answer (card, dispenser, washing machine). Hook: a simple puzzle the viewer can picture, such as 'where does it get power?' or 'does it drink water?', or a surprising correction like the gyro one. Title: short conversational Hindi question with one emoji, leading with the object rather than a part number. Platform: Instagram Reels is currently strongest, while YouTube's better results are the gate card and several older everyday or robot videos.",
   "doMore": [
-    "Open on the object in action and put the puzzle on screen in the first second.",
-    "Title with the everyday object first (card, dispenser, washer), not the module name.",
-    "Make 3 of every 5 videos about things viewers touch daily, then compare views, shares and saves after 7 days.",
-    "End with a one-frame working diagram worth saving, plus a \"send this to a friend\" prompt.",
-    "Check YouTube Studio's 'viewed vs swiped away' and test new opening frames against the Gate card style."
+    "Open on the real object in action in the first second, ask the puzzle on screen, then reveal the circuit in 3D.",
+    "Make 3 of every 5 videos about things found at home, on the road, in shops or in a pocket.",
+    "End with one clear payoff diagram worth saving, and ask viewers to send it to a friend who has wondered the same.",
+    "Check YouTube Studio for the recent near-zero uploads: processing or restriction notices, traffic sources, and viewed versus swiped away.",
+    "Retest the gate card formula with other 'no battery, so how?' objects and compare both platforms after 7 days."
   ],
   "stopDoing": [
-    "Using \"X nahi, sirf Y\" as the default title formula.",
-    "Leading with part names like Encoder, Geophone or KY-038 without a relatable situation.",
-    "Repeating the same sensor and angle without a clearly new puzzle."
+    "Leading titles with module names or technical terms like KY-038, Geophone or capacitance.",
+    "Using the 'X nahi, sirf Y' title on back-to-back videos, especially for unfamiliar parts.",
+    "Repeating the same topic with only a slightly different title, such as tap, breathalyzer or clap sensor."
   ],
   "nextTopics": [
     "FASTag without a battery",
-    "Petrol nozzle automatic shut-off",
-    "Mall anti-theft tags",
+    "Induction cooktop heating",
+    "Shop anti-theft gate",
     "Wireless phone charging",
-    "Induction cooktop"
+    "Lift overload sensor"
   ],
   "bestTimes": {
     "times": [
