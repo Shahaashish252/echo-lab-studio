@@ -1335,10 +1335,17 @@
     "id": "r0vgl63hGXs",
     "meta": "channel/videos/td3-printer-paper-out-sensor.json",
     "date": "2026-12-28",
-    "status": "approved",
+    "status": "published",
     "topic": "Printer knows when paper runs out",
     "job": "20261228-161151",
-    "postAt": "2026-12-29T22:00"
+    "postAt": "2026-12-29T22:00",
+    "published": {
+      "youtube": "2026-12-30",
+      "instagram": "https://www.instagram.com/reel/Dhiy4JeCvEe/",
+      "instagram_story": "17972985012233016",
+      "facebook": "https://www.facebook.com/reel/1054917376922152/"
+    },
+    "postedAt": "2026-12-30T00:41"
   },
   {
     "id": "YzSUMPfx10E",
