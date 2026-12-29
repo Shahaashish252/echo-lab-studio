@@ -13,3 +13,37 @@
   Hoverboard ko kaise pata aap jhuke? 🛴 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.6MiB)
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 8ms
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.06s  बस आगे झुको, ये चल पड़ता है। कैसे?
+  a2    3.04s  ये एम पी यू साठ पचास, छह-एक्सिस सेंसर।
+  a3    3.85s  इसका जायरोस्कोप घूमने की रफ़्तार नापता, एंगल नहीं।
+  a4    2.90s  अंदर काँपते हिस्सों पर घूमते ही कोरिओलिस बल।
+  a5    3.68s  एक्सेलेरोमीटर में नन्हा वज़न हिलता, कपैसिटेंस बदलती।
+  a6    2.32s  कई होवरबोर्ड में हर पहिए का अपना बोर्ड।
+  b1    2.87s  एस सी एल पर क्लॉक, एस डी ए डेटा।
+  b2    2.60s  बोर्ड का प्रोसेसर इससे झुकाव निकालता है।
+  b3    1.76s  फिर यू ए आर टी से मेन बोर्ड।
+  b4    3.68s  आप झुकते हो, पहिए आगे भागकर आपको सँभालते हैं।
+  b5    4.26s  ट्यूटोरियल फ़िल्टर: ज़ीरो पॉइंट नौ छह जायरो, बाकी एक्सेलेरोमीटर।
+  b6    3.43s  रुकने पर एक जी ऊपर दिखता, ड्रिफ्ट सुधरता है।
+  c1    3.57s  जायरो दो हज़ार डिग्री प्रति सेकंड, एक्सेल सोलह जी।
+  c2    3.37s  होवरबोर्ड, सेगवे और फ़ोन में यही सिद्धांत।
+  c3    3.25s  बैटरी ज़्यादा गरम हो या सॉफ़्टवेयर बिगड़े, ख़तरा।
+  c4    2.81s  टिप: तेज़ घुमाव के लिए रेंज दो हज़ार चुनो।
+  c5    3.08s  रोबोट बनाने वाले दोस्त को भेजो, और सेव करो!
+  voice (Piper pratham, local) 53.5s at length 1.05
+
+== 3D model + drawings (render tools)
