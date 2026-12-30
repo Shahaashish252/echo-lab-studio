@@ -1,33 +1,23 @@
 {
   "queue": [
     {
-      "topic": "FASTag without a battery",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
-    },
-    {
-      "topic": "Induction cooktop heating",
-      "hook": "Chulha thanda, phir bartan garam kaise? 🍳"
-    },
-    {
-      "topic": "Shop anti-theft gate",
-      "hook": "Bina bill bahar nikle, gate ko kaise pata? 🚨"
-    },
-    {
-      "topic": "Wireless phone charging",
-      "hook": "Taar juda hi nahi, phone charge kaise? 🔋"
-    },
-    {
-      "topic": "Lift overload sensor",
-      "hook": "Lift ko kaise pata ki wazan zyada hai? 🛗"
-    },
-    {
-      "topic": "Mall anti-theft tags",
-      "hook": "Bill bina bahar nikle, toh gate kyun chillata hai? 🚨",
+      "topic": "FASTag (passive RFID at toll plazas)",
+      "hook": "FASTag mein battery nahi, phir toll kaise kat-ta hai? 🚗",
       "module": ""
     },
     {
-      "topic": "Induction cooktop",
-      "hook": "Na aag, na laal coil, phir khana kaise pakta? 🍳",
+      "topic": "Shop anti-theft gate and tags",
+      "hook": "Bill nahi kiya toh gate ko kaise pata chala? 🚨",
+      "module": ""
+    },
+    {
+      "topic": "Electric iron thermostat",
+      "hook": "Press khud band hokar phir chalu kaise hoti hai? 🔥",
+      "module": ""
+    },
+    {
+      "topic": "Induction cooktop heating",
+      "hook": "Chulha thanda, phir bartan garam kaise? 🍳",
       "module": ""
     },
     {
@@ -36,24 +26,9 @@
       "module": ""
     },
     {
-      "topic": "FASTag power and reading at toll plazas",
-      "hook": "FASTag mein battery nahi, phir toll kaise kat gaya? 🚗",
-      "module": ""
-    },
-    {
       "topic": "Petrol pump nozzle auto cut-off",
       "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽",
       "module": ""
-    },
-    {
-      "topic": "Electric iron thermostat (bimetal strip)",
-      "hook": "Press zyada garam hote hi khud band kaise hoti hai? 🔥",
-      "module": ""
-    },
-    {
-      "topic": "FASTag (passive RFID)",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
-      "module": "rc522"
     },
     {
       "topic": "Optical mouse sensor",
@@ -140,11 +115,6 @@
       "topic": "GPS",
       "hook": "Your phone listens to 4 satellites at once.",
       "module": ""
-    },
-    {
-      "topic": "Supermarket barcode scanner",
-      "hook": "Why does the scanner shine a red light? 🛒",
-      "module": "barcode"
     },
     {
       "topic": "Iron box current measured without cutting wires",
@@ -251,6 +221,7 @@
     "Noise-cancelling earbuds",
     "How a phone counts steps without a step sensor",
     "Printer knows when paper runs out",
-    "How a hoverboard senses tilt and balances"
+    "How a hoverboard senses tilt and balances",
+    "Supermarket barcode scanner"
   ]
 }

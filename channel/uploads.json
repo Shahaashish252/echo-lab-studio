@@ -1355,5 +1355,14 @@
     "topic": "How a hoverboard senses tilt and balances",
     "job": "20261229-154850",
     "postAt": "2026-12-30T22:00"
+  },
+  {
+    "id": "VSCKiL-7rwk",
+    "meta": "channel/videos/td3-why-scanner-light-is-red.json",
+    "date": "2026-12-30",
+    "status": "approved",
+    "topic": "Supermarket barcode scanner",
+    "job": "20261230-154028",
+    "postAt": "2026-12-31T22:00"
   }
 ]

@@ -1,32 +1,31 @@
 {
-  "updated": "2026-12-29T22:58",
-  "videos": 70,
-  "summary": "Videos about everyday things people have seen or used, such as a gate card, rain sensor or water dispenser, are doing best, and recently mostly on Instagram. Many module-focused videos get far fewer views, and most recent YouTube uploads are barely being watched, with the gate card video a big exception. These numbers are still small and newer videos have had less time, so treat the pattern as a strong hint, not proof.",
-  "winningPattern": "Subject: a familiar object or a visible behaviour, with the sensor as the hidden answer (card, dispenser, washing machine). Hook: a simple puzzle the viewer can picture, such as 'where does it get power?' or 'does it drink water?', or a surprising correction like the gyro one. Title: short conversational Hindi question with one emoji, leading with the object rather than a part number. Platform: Instagram Reels is currently strongest, while YouTube's better results are the gate card and several older everyday or robot videos.",
+  "updated": "2026-12-30T15:40",
+  "videos": 71,
+  "summary": "Videos about everyday things people already use, asked as a simple curious question, are doing best, and the gate card video is the clearest winner on both YouTube and Instagram. Recent videos get far more views on Instagram than on YouTube, where most December uploads have under 50 views, while likes, shares and saves stay low on both. The newest videos are still collecting views and the numbers are small, so treat these patterns as leads to test, not proof.",
+  "winningPattern": "Subject: a familiar object or action (gate card, rain, water dispenser, washing machine) with a hidden 'how does it do that?' mystery. Hook: one direct question about something that seems impossible, such as power with no battery or seeing without touching. Title: short Hindi question naming the everyday object rather than the part number, plus one emoji. Platform: Instagram Reels currently gives the most consistent reach; YouTube Shorts can still work, as the gate card and several Oct-Nov videos show. Exception worth noting: the gyro 'nahi, sirf' video led Instagram views, so that style can work but not reliably.",
   "doMore": [
-    "Open on the real object in action in the first second, ask the puzzle on screen, then reveal the circuit in 3D.",
-    "Make 3 of every 5 videos about things found at home, on the road, in shops or in a pocket.",
-    "End with one clear payoff diagram worth saving, and ask viewers to send it to a friend who has wondered the same.",
-    "Check YouTube Studio for the recent near-zero uploads: processing or restriction notices, traffic sources, and viewed versus swiped away.",
-    "Retest the gate card formula with other 'no battery, so how?' objects and compare both platforms after 7 days."
+    "Make at least 3 of the next 5 videos about objects viewers touch in daily life, opening on the object in action before showing any circuit.",
+    "Follow the gate card with a short series on 'no battery, no touch, no eyes' mysteries, and compare results after 7 days.",
+    "End each video with one specific share or save prompt, such as 'Us dost ko bhejo jo roz FASTag use karta hai'.",
+    "Check YouTube Studio for the 0-view and near-0 uploads (visibility, processing, restrictions), then compare 'viewed vs swiped away' between the gate card and weak videos."
   ],
   "stopDoing": [
-    "Leading titles with module names or technical terms like KY-038, Geophone or capacitance.",
-    "Using the 'X nahi, sirf Y' title on back-to-back videos, especially for unfamiliar parts.",
-    "Repeating the same topic with only a slightly different title, such as tap, breathalyzer or clap sensor."
+    "Using 'X nahi, sirf Y' as the default title; many videos with it stayed small.",
+    "Leading titles with component names or technical terms such as KY-038, TDS, geophone or encoder.",
+    "Remaking near-identical topics (clap switch, touch sensor, breathalyzer, automatic tap) without a clearly new question."
   ],
   "nextTopics": [
-    "FASTag without a battery",
-    "Induction cooktop heating",
-    "Shop anti-theft gate",
-    "Wireless phone charging",
-    "Lift overload sensor"
+    "FASTag (passive RFID at toll plazas)",
+    "Induction cooktop",
+    "Shop anti-theft gate and tags",
+    "Wireless phone charger",
+    "Electric iron thermostat"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "16:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (69 posts)"
+    "reason": "from our own posts: these hours averaged the most views (70 posts)"
   }
 }

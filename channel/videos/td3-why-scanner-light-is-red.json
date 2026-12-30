@@ -1,0 +1,43 @@
+{
+  "file": "out/auto/why-scanner-light-is-red.mp4",
+  "title": "Barcode scanner ki light laal kyun hoti hai? 🛒 #shorts",
+  "description": "Checkout par wo laal light kya dhoondhti hai? 🛒\nJawab bars aur spaces ke contrast mein hai.\n🔴 Scanners aam taur par red light use karte hain\n⚪ Safed hissa zyada light lautata hai, kaala sabse kam\n📷 GM65 camera se image lekar code decode karta hai\n🔌 GM65 default serial speed: 9600 baud\nAise aur teardown ke liye Echo Lab 3D ko subscribe karo!\n#shorts #barcode #barcodescanner #GM65 #arduino #electronics #howitworks #EchoLab3D\n\nSources:\nhttps://gs1uk.org/knowledge-hub/barcodes/what-colour-should-a-barcode-be\nhttps://www.explainthatstuff.com/barcodescanners.html\nhttps://en.wikipedia.org/wiki/Barcode_reader\nhttps://si.edu/object/supermarket-scanner:nmah_892778",
+  "sources": [
+    "https://gs1uk.org/knowledge-hub/barcodes/what-colour-should-a-barcode-be",
+    "https://www.explainthatstuff.com/barcodescanners.html",
+    "https://en.wikipedia.org/wiki/Barcode_reader",
+    "https://si.edu/object/supermarket-scanner:nmah_892778",
+    "https://en.wikipedia.org/wiki/Barcode",
+    "https://www.dfrobot.com/product-1996.html",
+    "https://www.manualslib.com/manual/4787540/Dfrobot-Gm65.html",
+    "https://posguys.com/Faq/Details/1069/Can-I-scan-barcodes-directly-from-a-cell-phone-or-similar-device"
+  ],
+  "tags": [
+    "barcode scanner kaise kaam karta hai",
+    "barcode scanner red light kyun",
+    "supermarket barcode scanner",
+    "how barcode scanner works hindi",
+    "GM65 barcode scanner",
+    "GM65 arduino",
+    "QR code scanner module",
+    "barcode reader working",
+    "arduino barcode project",
+    "electronics in hindi",
+    "barcode kaise padha jata hai"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Scanner laal light kyun daalta hai?",
+  "format": "teardown3",
+  "captions": "out/auto/why-scanner-light-is-red.srt",
+  "social": {
+    "instagram": "Scanner sirf kaali lines nahi padhta, safed gap bhi! 🛒\nSafed zyada light lautata hai, kaala kam.\nLaser ya pen reader mein widths se digits bante hain.\nLaal bar red-light scanner ko dikhti hi nahi.\nYe us dost ko bhejo jo Arduino project banata hai 🤖\nAgle project ke liye save karo 📌\nAapne scanner ko kis cheez par fail hote dekha hai?\n#barcode #arduino #electronics #howitworks #EchoLab3D",
+    "tiktok": "Scanner ki laal light ka raaz 🛒 #barcode #arduino #electronics #howitworks #EchoLab3D"
+  }
+}
