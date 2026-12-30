@@ -1,0 +1,42 @@
+{
+  "file": "out/auto/cycle-speedometer-hall.mp4",
+  "title": "Cycle ko apni speed kaise pata? 🚲 #shorts",
+  "description": "Cycle ka speedometer speed dekhta hi nahi!\nPahiye ka magnet aur time, bas itna khel hai.\n🚲 Har chakkar pe ek pulse\n🧲 A3144 Hall switch, printed face pe South pole\n⏱️ Speed = wheel ka ghera ÷ pulses ke beech ka time\n🔧 OUT pe 10 kΩ pull-up lagao\nAise aur 3D explainers ke liye Echo Lab 3D ko subscribe karo!\n#shorts #HallSensor #A3144 #Arduino #Electronics #CycleSpeedometer #DIYProjects\n\nSources:\nhttps://en.wikipedia.org/wiki/Hall_effect\nhttps://en.wikipedia.org/wiki/Hall_effect_sensor\nhttps://wolles-elektronikkiste.de/en/hall-sensors-and-reed-switches\nhttps://solderhub.com/sensors/a3144",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hall_effect",
+    "https://en.wikipedia.org/wiki/Hall_effect_sensor",
+    "https://wolles-elektronikkiste.de/en/hall-sensors-and-reed-switches",
+    "https://solderhub.com/sensors/a3144",
+    "https://pinouthub.com/a3144-hall-effect-sensor/",
+    "https://protosupplies.com/product/hall-effect-3144/",
+    "https://en.wikipedia.org/wiki/Cyclocomputer"
+  ],
+  "tags": [
+    "cycle speedometer kaise kaam karta hai",
+    "hall sensor in hindi",
+    "A3144 hall sensor",
+    "A3144 arduino",
+    "hall effect in hindi",
+    "bicycle speedometer project",
+    "arduino speedometer",
+    "magnet sensor kaise kaam karta hai",
+    "A3144 pull up resistor",
+    "DIY bike computer",
+    "electronics project for students"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Speedo speed nahi dekhta, sirf magnet ginta!",
+  "format": "teardown3",
+  "captions": "out/auto/cycle-speedometer-hall.srt",
+  "social": {
+    "instagram": "Speedometer speed nahi dekhta, sirf magnet ginta hai! 🚲\nHar chakkar pe magnet sensor ke paas se guzarta hai.\nPulses ke beech ka time + wheel size = speed.\nSensor ignore kare? South pole ko printed face ki taraf karo.\nYe us dost ko bhejo jo roz cycle chalata hai.\nProject banane ke liye save karo.\nTumne Hall sensor se kya banaya hai? Comment karo!\n#HallSensor #Arduino #Electronics #DIYProjects #EchoLab3D",
+    "tiktok": "Cycle ko speed kaise pata? Magnet ka khel! 🚲 #HallSensor #Arduino #Electronics #DIY #EchoLab3D"
+  }
+}

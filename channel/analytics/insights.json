@@ -1,31 +1,32 @@
 {
-  "updated": "2026-12-30T15:40",
-  "videos": 71,
-  "summary": "Videos about everyday things people already use, asked as a simple curious question, are doing best, and the gate card video is the clearest winner on both YouTube and Instagram. Recent videos get far more views on Instagram than on YouTube, where most December uploads have under 50 views, while likes, shares and saves stay low on both. The newest videos are still collecting views and the numbers are small, so treat these patterns as leads to test, not proof.",
-  "winningPattern": "Subject: a familiar object or action (gate card, rain, water dispenser, washing machine) with a hidden 'how does it do that?' mystery. Hook: one direct question about something that seems impossible, such as power with no battery or seeing without touching. Title: short Hindi question naming the everyday object rather than the part number, plus one emoji. Platform: Instagram Reels currently gives the most consistent reach; YouTube Shorts can still work, as the gate card and several Oct-Nov videos show. Exception worth noting: the gyro 'nahi, sirf' video led Instagram views, so that style can work but not reliably.",
+  "updated": "2026-12-30T22:43",
+  "videos": 72,
+  "summary": "Your best videos ask a simple question about something people use or see daily, like how a gate card gets power, and recent ones mostly get their views on Instagram. YouTube is weak for most newer videos (the gate card one is a big exception), and repeating \"ye nahi, sirf ye\" titles about sensor parts gives mixed, often low results. Likes, saves and especially shares are still small, and the newest videos may still be gaining views.",
+  "winningPattern": "Everyday object or experience + a hidden mystery + one direct Hindi question (\"X ko kaise pata?\" or \"X ko power kahan se milti hai?\"). Name the familiar thing first, not the sensor or module, and keep one emoji. Instagram Reels is currently the stronger platform; gate card shows the same formula can also work on YouTube.",
   "doMore": [
-    "Make at least 3 of the next 5 videos about objects viewers touch in daily life, opening on the object in action before showing any circuit.",
-    "Follow the gate card with a short series on 'no battery, no touch, no eyes' mysteries, and compare results after 7 days.",
-    "End each video with one specific share or save prompt, such as 'Us dost ko bhejo jo roz FASTag use karta hai'.",
-    "Check YouTube Studio for the 0-view and near-0 uploads (visibility, processing, restrictions), then compare 'viewed vs swiped away' between the gate card and weak videos."
+    "Lead with familiar objects (card, washing machine, printer, dispenser) and reveal the sensor name only inside the video",
+    "Open on the real object in action with the question on screen in the first second",
+    "Show the answer as a clear 3D cutaway, then end with a one-frame recap worth saving",
+    "End with a specific share prompt, like \"Us dost ko bhejo jo card ko battery wala samajhta hai\"",
+    "Test more gate-card style \"bina battery / bina chhue kaise?\" puzzles and compare them at the same age, such as after 7 days"
   ],
   "stopDoing": [
-    "Using 'X nahi, sirf Y' as the default title; many videos with it stayed small.",
-    "Leading titles with component names or technical terms such as KY-038, TDS, geophone or encoder.",
-    "Remaking near-identical topics (clap switch, touch sensor, breathalyzer, automatic tap) without a clearly new question."
+    "Using \"X nahi, sirf Y\" as the default title formula",
+    "Putting part names or jargon (KY-038, FC-51, geophone, thermistor) in the title",
+    "Re-covering the same sensor with near-identical angles (clap switch, IR, smoke, breathalyzer)"
   ],
   "nextTopics": [
-    "FASTag (passive RFID at toll plazas)",
-    "Induction cooktop",
-    "Shop anti-theft gate and tags",
-    "Wireless phone charger",
-    "Electric iron thermostat"
+    "FASTag: how it works without a battery",
+    "Petrol nozzle auto cut-off",
+    "Lift overload sensing",
+    "Wireless charging with induction coils",
+    "Optical mouse as a tiny camera"
   ],
   "bestTimes": {
     "times": [
       "22:00",
       "16:00"
     ],
-    "reason": "from our own posts: these hours averaged the most views (70 posts)"
+    "reason": "from our own posts: these hours averaged the most views (71 posts)"
   }
 }

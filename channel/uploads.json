@@ -1370,5 +1370,14 @@
     "topic": "Supermarket barcode scanner",
     "job": "20261230-154028",
     "postAt": "2026-12-31T22:00"
+  },
+  {
+    "id": "BeVqDyHkVG0",
+    "meta": "channel/videos/td3-cycle-speedometer-hall.json",
+    "date": "2026-12-30",
+    "status": "approved",
+    "topic": "Cycle speedometer with Hall sensor",
+    "job": "20261230-224339",
+    "postAt": "2027-01-01T22:00"
   }
 ]

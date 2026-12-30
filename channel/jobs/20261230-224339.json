@@ -4,7 +4,7 @@
   "hook": "Speedometer speed nahi dekhta, sirf magnet ginta hai! 🚲",
   "lang": "hi",
   "started": "2026-12-30T22:43:39",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Cycle speedometer with Hall sensor (open with this hook: \"Speedometer speed nahi dekhta, sirf magnet ginta hai! 🚲\")\" (hall, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "hall"
+  "module": "hall",
+  "finished": "2026-12-30T23:30:02",
+  "uploadId": "BeVqDyHkVG0"
 }

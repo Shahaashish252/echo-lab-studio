@@ -1,6 +1,26 @@
 {
   "queue": [
     {
+      "topic": "Petrol nozzle auto cut-off",
+      "hook": "Petrol pump ko kaise pata tanki full ho gayi? ⛽",
+      "module": ""
+    },
+    {
+      "topic": "Lift overload sensing",
+      "hook": "Lift ko kaise pata ki wajan zyada hai? 🛗",
+      "module": "hx711"
+    },
+    {
+      "topic": "Wireless charging with induction coils",
+      "hook": "Bina taar ke phone mein current kaise pahunchta hai? 🔋",
+      "module": ""
+    },
+    {
+      "topic": "Optical mouse as a tiny camera",
+      "hook": "Mouse ko kaise pata aapne use kidhar khiskaya? 🖱️",
+      "module": ""
+    },
+    {
       "topic": "FASTag (passive RFID at toll plazas)",
       "hook": "FASTag mein battery nahi, phir toll kaise kat-ta hai? 🚗",
       "module": ""
@@ -26,16 +46,6 @@
       "module": ""
     },
     {
-      "topic": "Petrol pump nozzle auto cut-off",
-      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽",
-      "module": ""
-    },
-    {
-      "topic": "Optical mouse sensor",
-      "hook": "Aapke mouse ke neeche ek chhota camera chhupa hai! 🖱️",
-      "module": ""
-    },
-    {
       "topic": "FASTag: toll payment without a battery",
       "hook": "FASTag mein battery nahi, phir toll kaise kata? 🚗",
       "module": "rc522"
@@ -49,11 +59,6 @@
       "topic": "Car rain-sensing wiper",
       "hook": "Wiper baarish dekhta nahi, roshni ka hisaab rakhta hai! 🌧️",
       "module": ""
-    },
-    {
-      "topic": "Cycle speedometer with Hall sensor",
-      "hook": "Speedometer speed nahi dekhta, sirf magnet ginta hai! 🚲",
-      "module": "hall"
     },
     {
       "topic": "MPU6050 gyro drift",
@@ -222,6 +227,7 @@
     "How a phone counts steps without a step sensor",
     "Printer knows when paper runs out",
     "How a hoverboard senses tilt and balances",
-    "Supermarket barcode scanner"
+    "Supermarket barcode scanner",
+    "Cycle speedometer with Hall sensor"
   ]
 }
