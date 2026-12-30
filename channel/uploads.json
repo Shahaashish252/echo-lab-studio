@@ -1351,10 +1351,16 @@
     "id": "YzSUMPfx10E",
     "meta": "channel/videos/td3-hoverboard-tilt-balance.json",
     "date": "2026-12-29",
-    "status": "approved",
+    "status": "published",
     "topic": "How a hoverboard senses tilt and balances",
     "job": "20261229-154850",
-    "postAt": "2026-12-30T22:00"
+    "postAt": "2026-12-30T22:00",
+    "published": {
+      "youtube": "2026-12-30",
+      "instagram": "https://www.instagram.com/reel/DhlFianByX1/",
+      "facebook": "https://www.facebook.com/reel/2432331830901536/"
+    },
+    "postedAt": "2026-12-30T22:03"
   },
   {
     "id": "VSCKiL-7rwk",

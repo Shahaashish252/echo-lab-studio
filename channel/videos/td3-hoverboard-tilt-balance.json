@@ -42,5 +42,6 @@
   "social": {
     "instagram": "Hoverboard sirf 'go' command nahi maanta, aapko girne se bachata hai 🛴\nAap aage jhukte ho, pahiye aapke neeche aane ko bhaagte hain.\nGyro ghoomne ki raftaar naapta hai, accelerometer drift sudhaarta hai.\nAndar ka sensor kai boards mein: MPU6050.\nYe us dost ko bhejo jo robot banata hai 🤖\nProject ke time ke liye save karo 📌\nAapne kabhi hoverboard chalaya hai? Comment karo!\n#hoverboard #MPU6050 #arduino #electronics #hindiscience",
     "tiktok": "Bas jhuko aur hoverboard chal padta hai. Kaise? 🛴 #hoverboard #MPU6050 #arduino #electronics #hindi"
-  }
+  },
+  "cover": "/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/hoverboard-tilt-balance.cover.jpg"
 }
