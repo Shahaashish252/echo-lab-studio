@@ -1,0 +1,16 @@
+{
+  "id": "20261230-154028",
+  "topic": "Supermarket barcode scanner",
+  "hook": "Why does the scanner shine a red light? 🛒",
+  "lang": "hi",
+  "started": "2026-12-30T15:40:28",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Supermarket barcode scanner (open with this hook: \"Why does the scanner shine a red light? 🛒\")\" (barcode, Claude)",
+      "at": "2026-12-30T15:40:28"
+    }
+  ],
+  "format": "teardown3",
+  "module": "barcode"
+}
