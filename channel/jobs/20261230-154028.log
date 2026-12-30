@@ -12,3 +12,37 @@
   Barcode scanner ki light laal kyun hoti hai? 🛒 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading onnxruntime (26.5MiB)
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.6MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 9ms
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    1.99s  स्कैनर लाल रोशनी क्यों डालता है?
+  a2    3.22s  जी एम छह पाँच: बारकोड और क्यू आर रीडर।
+  a3    2.09s  कैमरा पहले कोड की फोटो लेता है।
+  a4    3.42s  यहाँ लेज़र नहीं, इमेज प्रोसेसिंग पढ़ती है।
+  a5    3.71s  एक एल ई डी नारंगी-लाल, छह सौ सत्रह नैनोमीटर।
+  a6    3.23s  डिकोड अंदर ही, आउटपुट सीरियल या यू एस बी।
+  b1    3.00s  सफ़ेद ज़्यादा रोशनी लौटाता है, काला कम।
+  b2    2.94s  लेज़र रीडर का डिटेक्टर इससे पल्स बनाता है।
+  b3    2.86s  पल्स की चौड़ाई से डिकोडर अंक निकालता है।
+  b4    2.46s  लाल या भूरी बार लाल रोशनी में गायब!
+  b5    3.11s  इस मॉड्यूल को कम से कम तीस प्रतिशत कॉन्ट्रास्ट।
+  b6    2.60s  तीस प्रतिशत से कम? तो पढ़ नहीं पाएगा।
+  c1    2.62s  सप्लाई चार दशमलव दो से छह वोल्ट।
+  c2    3.20s  चेकआउट, पेन रीडर, क्यू आर कैमरे में।
+  c3    3.73s  फ़ोन स्क्रीन पर लेज़र फेल, स्याही धब्बे भी दिक्कत।
+  c4    2.32s  पोर्ट नौ हज़ार छह सौ बॉड पर खोलो।
+  c5    2.72s  आर्डुइनो वाले दोस्त को भेजो, और सेव करो!
+  voice (Piper pratham, local) 49.2s at length 1.05
+
+== 3D model + drawings (render tools)
