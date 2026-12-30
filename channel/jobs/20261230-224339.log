@@ -12,3 +12,38 @@
   Cycle ko apni speed kaise pata? 🚲 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading numpy (15.6MiB)
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (33.2MiB)
+Downloading onnxruntime (26.5MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 16ms
+[0;93m2026-12-30 22:46:56.980008612 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    3.25s  स्पीडोमीटर स्पीड नहीं देखता, सिर्फ़ मैग्नेट गिनता है!
+  a2    2.50s  ये हॉल स्विच है, सिर्फ़ ऑन या ऑफ़।
+  a3    3.12s  अंदर मैग्नेट, चलते चार्ज को साइड धकेलता है।
+  a4    2.65s  छपी तरफ़ इसे सिर्फ़ साउथ पोल चाहिए!
+  a5    2.58s  सर्किट हॉल वोल्टेज को लिमिट से तौलता है।
+  a6    2.68s  लिमिट पार, तो आउटपुट ट्रांज़िस्टर ऑन।
+  b1    2.54s  मैग्नेट दूर हो, तो पुल-अप से आउट हाई।
+  b2    2.70s  साउथ पोल पास आया, आउट सीधा लो।
+  b3    2.82s  फ़ील्ड काफ़ी घटे, तभी आउट वापस हाई।
+  b4    3.43s  मैग्नेट से चार्ज मुड़ते हैं, हॉल वोल्टेज बनता है।
+  b5    3.45s  स्पीड यानी पहिए का घेरा, भाग पल्स-गैप टाइम।
+  b6    3.53s  एक पल्स मतलब एक चक्कर, यानी एक घेरा दूरी।
+  c1    2.79s  इसे साढ़े चार से चौबीस वोल्ट सप्लाई दो।
+  c2    2.93s  यही आइडिया कार, मोटर और कीबोर्ड में भी।
+  c3    2.69s  मैग्नेट दूर या पहिया-साइज़ गलत, तो गड़बड़।
+  c4    2.39s  आउट पर दस किलो ओम का पुल-अप लगाओ।
+  c5    2.79s  साइकिल वाले दोस्त को भेजो, और सेव करो!
+  voice (Piper pratham, local) 48.8s at length 1.05
+
+== 3D model + drawings (render tools)
