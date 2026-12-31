@@ -1,0 +1,15 @@
+[
+ {
+  "date": "2026-12-31",
+  "topic": "Optical mouse as a tiny camera (open with this hook: \"Mouse ko kaise pata aapne use kidhar khiskaya? 🖱️\")",
+  "need": "A grid of 18x18 grayscale pixels showing a surface grain pattern sliding between two consecutive frames, with a cross-correlation overlay that finds the shift and outputs delta X and delta Y arrows.",
+  "used": [
+   "setup",
+   "detector",
+   "measure",
+   "hudgraph",
+   "spectrum",
+   "formula"
+  ]
+ }
+]
