@@ -13,3 +13,7 @@
   NEW ANIMATION NEEDED: A spinning bicycle wheel with a spoke magnet sweeping past a fork-mounted sensor, with the output going LOW above an operate level and back HIGH only below a lower release level (two-threshold Schmitt trigger). (logged to channel/style_requests.json)
 
 == storyboard (script from the research, look: 🚲 NIGHT RIDE KA RAAZ)
+  spec attempt 1 failed: Extra data: line 1 column 3038 (char 3037)
+  Cycle ka magnet ulta lagaya toh kya hoga? 🚲 #shorts
+
+== voice (local Hindi: Piper pratham)
