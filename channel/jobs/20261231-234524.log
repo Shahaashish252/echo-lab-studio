@@ -17,3 +17,35 @@
   Cycle ka magnet ulta lagaya toh kya hoga? 🚲 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.6MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 9ms
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  s1    2.68s  पहिये का मैग्नेट पलटो, गिनती रुक सकती है!
+  s2    2.35s  फ़ोर्क पर लगा सेंसर मैग्नेट पकड़ता है।
+  s3    2.93s  अंदर करंट वाले हॉल एलिमेंट पर फ़ील्ड पड़ती है।
+  s4    2.52s  तो उसमें एक छोटा सा वोल्टेज बनता है।
+  s5    3.20s  एम्प्लिफ़ायर उसे बढ़ाता है, श्मिट ट्रिगर परखता है।
+  s6    3.04s  फ़ील्ड ऑन पॉइंट से ऊपर गई, तो आउटपुट लो।
+  s7    3.04s  निचले रिलीज़ पॉइंट से नीचे आई, तभी हाई।
+  s8    2.70s  हाई लाता कौन है? दस किलो ओम पुल अप।
+  s9    2.52s  ए थ्री वन फ़ोर फ़ोर एक पोल वाला है।
+  s10   3.31s  गाइड के मुताबिक साउथ पोल छपे चेहरे की तरफ़ रखो।
+  s11   2.50s  कंट्रोलर पल्स के बीच का समय नापता है।
+  s12   3.39s  पहिये का घेरा भाग समय, गुणा तीन दशमलव छह।
+  s13   2.94s  मैग्नेट दूर या टेढ़ा? रीडिंग गायब हो सकती है।
+  s14   2.96s  गलत व्हील साइज़ डाला, तो स्पीड भी गलत।
+  s15   2.97s  साइकिल वाले दोस्त को भेजो, सेव करो।
+  voice (Piper pratham, local) 43.0s at length 1.05
+
+== compose scenes (render tools)
