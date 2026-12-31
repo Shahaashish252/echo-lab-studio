@@ -13,3 +13,35 @@
   Khaali induction ko kaise pata chalta hai? 🍳 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.6MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 18ms
+[0;93m2026-12-31 23:58:29.212178909 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  s1    2.76s  इंडक्शन को कैसे पता, ऊपर बर्तन रखा है?
+  s2    2.41s  कांच के नीचे छुपी है तांबे की कॉइल।
+  s3    3.35s  इसका करंट अक्सर पच्चीस से पचास किलोहर्ट्ज़ होता है।
+  s4    2.36s  फील्ड से बर्तन में एडी करंट, और गर्मी!
+  s5    2.77s  पहचान के लिए कुछ डिज़ाइन सर्किट को छेड़ते हैं।
+  s6    3.03s  करंट घंटी की गूँज जैसा आगे-पीछे झूलता है।
+  s7    3.78s  बर्तन एनर्जी खींचे, तो गूँज जल्दी दब जाती है।
+  s8    2.94s  खाली हो तो गूँज धीरे दबे, पावर नहीं।
+  s9    2.74s  कुछ कुकटॉप दी गई पावर से भी पहचानते हैं।
+  s10   2.77s  यही खेल मेटल डिटेक्टर और भट्टी में भी!
+  s11   2.63s  ज़ोन के लिए बर्तन बहुत छोटा? हीटिंग बंद।
+  s12   3.15s  आम इंडक्शन पर एल्युमिनियम में करंट घना नहीं बनता।
+  s13   3.24s  टेस्ट आसान है, पेंदे पर चुंबक अच्छे से चिपके।
+  s14   3.12s  खाना बनाने वाले दोस्त को भेजो, और सेव करो।
+  voice (Piper pratham, local) 41.0s at length 1.05
+
+== compose scenes (render tools)
