@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-31T22:56",
+  "updated": "2026-12-31T23:45",
   "videos": 73,
-  "summary": "Questions about familiar things, like a gate card, rain sensor, washing machine or printer, are doing best, mostly on Instagram, and the gate card video worked on both YouTube and Instagram. Most December videos got very few YouTube views although several October and early-November ones reached about 400-770, and these numbers don't show why. Shares and saves are still very low, and the newest videos have had too little time to judge.",
-  "winningPattern": "An everyday object people have touched or seen + one small mystery about it, asked as a plain Hinglish question (kaise, kahan se, kaun batata hai, kya) with one emoji. Lead with the object, not the sensor or part name. Instagram is currently the stronger platform; 'X nahi, sirf Y' titles are hit-or-miss, so use them only when the object is instantly familiar.",
+  "summary": "Your best recent videos ask a curious question about something familiar, and Instagram is now bringing most of the views, often 700 to 1,200 per video. YouTube has mostly stayed very low in December, apart from the gate card video (769 views). Likes, shares and saves are still small everywhere, and the newest videos need more time before you judge them.",
+  "winningPattern": "Subject: an everyday object or a simple sensor with a visible mystery (gate card, rain sensor, water dispenser, printer). Hook: one surprising question a viewer has wondered about, or could picture at once, such as 'Gate card ko power kahan se milti hai?'. Title: short Hinglish question or playful myth-bust with one emoji, leading with the object rather than a part number. Platform: Instagram Reels first for reach, with the same video on Shorts; the gate card video is the clearest win on both.",
   "doMore": [
-    "Pick objects from home, school, shops and roads, and name the object in the first 3 words.",
-    "Open on the object in action with the question on screen, show the hidden part within 3 seconds, then give one clear answer.",
-    "End with a specific share or save prompt, such as 'Us dost ko bhejo jo roz gate card tap karta hai'.",
-    "Make follow-ups to the gate card idea: things that work without a battery or without touch.",
-    "Compare YouTube's 'viewed vs swiped away' and retention for the gate card video and recent low-view Shorts, then test new openings based on the gap."
+    "Open with the familiar object in action and the question in large text in the first second, then show the hidden part inside.",
+    "Make at least 4 of your next 5 videos about things people touch at home, college, shops or on the road.",
+    "End with a one-screen diagram of how it works and say 'Save karo', since saves are part of your score.",
+    "Add a share prompt tied to the mystery, such as 'Us dost ko bhejo jo roz card tap karta hai'.",
+    "Test YouTube separately: repackage the gyro and rain sensor ideas with a new first 2 seconds and title, then compare views after 7 days."
   ],
   "stopDoing": [
-    "Leading titles with part names or jargon like Geophone, KY-038, TDS or Thermistor.",
-    "Remaking the same idea with a near-identical title, as with breathalyzer, UV, tap and clap switch topics.",
-    "Using 'nahi, sirf' as the default title formula."
+    "Leading titles with technical names or module codes like Geophone, Encoder, KY-038 or DHT11.",
+    "Using the 'X nahi, sirf Y' title again and again; keep it for truly surprising myths and use questions more often.",
+    "Repeating near-identical topics such as clap switch, PIR, automatic tap or IR wall sensing without a clearly new mystery."
   ],
   "nextTopics": [
-    "FASTag: toll par bina battery ke kaise padha jaata hai",
-    "Petrol pump nozzle ka automatic cut-off",
-    "Induction cooktop bartan kaise pehchanta hai",
-    "Optical mouse ke andar ka chhota camera",
-    "ATM notes kaise ginta hai"
+    "FASTag: how a sticker works without a battery",
+    "Petrol pump nozzle automatic cut-off",
+    "ATM detecting two notes stuck together",
+    "Electric kettle auto switch-off",
+    "Wireless phone charging"
   ],
   "bestTimes": {
     "times": [

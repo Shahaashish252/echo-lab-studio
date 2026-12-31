@@ -1397,5 +1397,14 @@
     "job": "20261231-225638",
     "postAt": "2027-01-02T22:00",
     "note": "remade with the new designed-look system (2026-12-31)"
+  },
+  {
+    "id": "2G5hvE6dWtI",
+    "meta": "channel/videos/td3-cycle-hall-speedometer.json",
+    "date": "2026-12-31",
+    "status": "approved",
+    "topic": "Cycle speedometer with Hall sensor",
+    "job": "20261231-234524",
+    "postAt": "2027-01-01T22:00"
   }
 ]

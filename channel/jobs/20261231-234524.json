@@ -4,7 +4,7 @@
   "hook": "",
   "lang": "hi",
   "started": "2026-12-31T23:45:24",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Cycle speedometer with Hall sensor\" (hall, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "hall"
+  "module": "hall",
+  "finished": "2026-12-31T23:53:50",
+  "uploadId": "2G5hvE6dWtI"
 }

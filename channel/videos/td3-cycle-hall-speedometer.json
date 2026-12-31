@@ -1,0 +1,61 @@
+{
+  "file": "out/auto/cycle-hall-speedometer.mp4",
+  "title": "Cycle ka magnet ulta lagaya toh kya hoga? 🚲 #shorts",
+  "description": "Wheel ka magnet palta aur counting band ho sakti hai. Aisa kyun?\nDekhiye cycle speedometer ke Hall sensor ke andar kya hota hai.\n🧲 A3144 sirf ek magnetic pole par respond karta hai\n⚡ Field aane par output LOW pulse deta hai\n⏱️ Controller pulses ke beech ka time naapta hai\n📏 Wheel ke ghere se speed nikalti hai\nAise aur 3D explainers ke liye Echo Lab 3D ko subscribe karein.\n#shorts #HallSensor #Arduino #Cycle #Electronics #STEM #EchoLab3D\n\nSources:\nhttps://en.wikipedia.org/wiki/Hall_effect\nhttps://datasheet.eeworld.com.cn/view/301135.html\nhttps://solderhub.com/sensors/a3144\nhttps://en.wikipedia.org/wiki/Cyclocomputer",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hall_effect",
+    "https://datasheet.eeworld.com.cn/view/301135.html",
+    "https://solderhub.com/sensors/a3144",
+    "https://en.wikipedia.org/wiki/Cyclocomputer",
+    "https://microcontrollerslab.com/best-hall-effect-sensors-for-arduino-esp32-raspberry-pi-buying-guide/",
+    "https://en.wikipedia.org/wiki/Hall_effect_sensor"
+  ],
+  "tags": [
+    "cycle speedometer kaise kaam karta hai",
+    "hall sensor in hindi",
+    "hall effect sensor working",
+    "A3144 hall sensor",
+    "A3144 arduino",
+    "arduino speedometer project",
+    "bicycle speedometer hall sensor",
+    "hall sensor pull up resistor",
+    "magnet sensor kaise kaam karta hai",
+    "electronics project for students",
+    "cycle computer sensor",
+    "Echo Lab 3D"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Magnet palto, counting ruk sakti hai!",
+  "format": "teardown3",
+  "style": "compose",
+  "look": {
+    "badge": "🚲 NIGHT RIDE KA RAAZ",
+    "palette": {
+      "bg1": "#2A0F4A",
+      "bg2": "#0B0418",
+      "ink": "#FFF6E9",
+      "acc": "#FF3D9A",
+      "acc2": "#B6FF3B"
+    },
+    "background": "rings",
+    "gradient": "radial",
+    "font": "Jost",
+    "hookFont": "Bangers",
+    "texture": "grain",
+    "transition": "wipe",
+    "music": "drive",
+    "glow": true
+  },
+  "captions": "out/auto/cycle-hall-speedometer.srt",
+  "social": {
+    "instagram": "Wheel ka magnet palta, aur speedometer ki counting band ho sakti hai! 🚲\nA3144 Hall sensor sirf ek magnetic pole pehchanta hai.\nHar pass par ek pulse, aur pulse ke time se speed.\nOUT par 10 kΩ pull-up lagana mat bhoolna.\n📤 Us dost ko bhejo jo raat ko cycle chalata hai.\n🔖 Project banane se pehle save karo.\n💬 Aap apni cycle par aur kya measure karna chahoge?\n#HallSensor #ArduinoProjects #CycleLovers #ElectronicsHindi #EchoLab3D",
+    "tiktok": "Magnet ulta lagaya toh counting band? 🧲🚲 #HallSensor #Arduino #Cycle #Electronics #STEM"
+  }
+}
