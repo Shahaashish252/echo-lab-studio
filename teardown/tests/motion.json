@@ -1,0 +1,162 @@
+{
+ "style": "motion",
+ "hook": "Hoverboard *girne* nahi deta!",
+ "lines": [
+  {
+   "id": "s1",
+   "t": 0.35,
+   "d": 2.6,
+   "sub": "Hoverboard aapko girne se bachata hai"
+  },
+  {
+   "id": "s2",
+   "t": 3.25,
+   "d": 2.6,
+   "sub": "Andar ek gyro aur accelerometer hai"
+  },
+  {
+   "id": "s3",
+   "t": 6.15,
+   "d": 2.6,
+   "sub": "Aap aage jhuke, board ne angle naapa"
+  },
+  {
+   "id": "s4",
+   "t": 9.05,
+   "d": 2.6,
+   "sub": "Andar ek tiny mass springs pe hilta hai"
+  },
+  {
+   "id": "s5",
+   "t": 11.95,
+   "d": 2.6,
+   "sub": "Gap badla, capacitance badli"
+  },
+  {
+   "id": "s6",
+   "t": 14.85,
+   "d": 2.6,
+   "sub": "Har pal angle ka graph banta hai"
+  },
+  {
+   "id": "s7",
+   "t": 17.75,
+   "d": 2.6,
+   "sub": "Motor utna hi ghoomta hai"
+  },
+  {
+   "id": "s8",
+   "t": 20.65,
+   "d": 2.6,
+   "sub": "Phone, drone, aur robot mein bhi"
+  },
+  {
+   "id": "s9",
+   "t": 23.55,
+   "d": 2.6,
+   "sub": "Kab fail?"
+  },
+  {
+   "id": "s10",
+   "t": 26.45,
+   "d": 2.6,
+   "sub": "Us dost ko bhejo jo hoverboard chalata hai!"
+  }
+ ],
+ "scenes": [
+  {
+   "at": "s1",
+   "do": "object",
+   "glyph": "hoverboard",
+   "spot": "GYRO",
+   "label": "Hoverboard"
+  },
+  {
+   "at": "s3",
+   "do": "move",
+   "title": "Jhukav",
+   "glyph": "hoverboard",
+   "motion": "tilt",
+   "amount": 15,
+   "vectors": [
+    "gravity",
+    "tilt"
+   ],
+   "readout": "TILT"
+  },
+  {
+   "at": "s4",
+   "do": "inside",
+   "title": "Chip ke andar",
+   "mech": "mems-mass",
+   "label": "MEMS accelerometer"
+  },
+  {
+   "at": "s6",
+   "do": "graph",
+   "title": "Angle graph",
+   "shape": "tilt",
+   "freq": 2,
+   "label": "TILT vs TIME",
+   "level": 0.75,
+   "counter": "CORRECTIONS"
+  },
+  {
+   "at": "s7",
+   "do": "move",
+   "title": "Balance",
+   "glyph": "wheel",
+   "motion": "roll",
+   "amount": 12,
+   "vectors": [
+    "accel"
+   ],
+   "readout": "RPM"
+  },
+  {
+   "at": "s8",
+   "do": "uses",
+   "title": "Kahan kahan",
+   "items": [
+    {
+     "prop": "phone",
+     "label": "Phone rotate"
+    },
+    {
+     "prop": "drone",
+     "label": "Drone"
+    },
+    {
+     "prop": "robot",
+     "label": "Balancing robot"
+    }
+   ]
+  },
+  {
+   "at": "s9",
+   "do": "limits",
+   "title": "Kab fail",
+   "items": [
+    {
+     "prop": "magnet",
+     "label": "Magnet paas",
+     "sub": "reading bigde"
+    },
+    {
+     "prop": "person",
+     "label": "Jhatka",
+     "sub": "bahut tez"
+    }
+   ]
+  },
+  {
+   "at": "s10",
+   "do": "card",
+   "lines": [
+    "Gyro + accel → angle",
+    "Motor → balance"
+   ],
+   "share": "Hoverboard wale dost ko bhejo!"
+  }
+ ]
+}

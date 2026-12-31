@@ -103,6 +103,9 @@ def unsourced_numbers(spec, res, topic):
     """Numbers on screen or in subtitles that no researched fact contains (the worked example and its stamp may compute new ones)."""
     known = set(NUM.findall(json.dumps(res.get("facts", []), ensure_ascii=False) + " " + (res.get("formula") or "") + " " + topic))
     known |= {"0", "1", "2", "3"}
+    if spec.get("style", "teardown") != "teardown":
+        texts = [l["sub"] for l in spec["lines"]] + scene_texts(spec) + [spec.get("hook", "")]
+        return sorted({n for t in texts for n in NUM.findall(str(t))} - known)
     texts = [l["sub"] for l in spec["lines"] if l["id"] != "b6"]
     A, B, C = spec.get("A", {}), spec.get("B", {}), spec.get("C", {})
     texts += [str((A.get(k) or {}).get(f) or "") for k in ("stop1", "stop1b", "stop2") for f in ("name", "spec")]
@@ -123,8 +126,8 @@ Write a ~55 second vertical explainer (YouTube Short / Instagram Reel) about: "{
 The sensor module shown in 3D is: {module} (kind "{kind}"). Channel: Echo Lab 3D, Hindi narration for Indian students and makers.
 
 The film has three acts in fixed visual styles; you write the words and pick from fixed options.
-Act A (3D teardown of the module, lines a1-a6): a1 = the hook, a MYTH-FLIP about the EVERYDAY OBJECT the viewer owns (not the part
-code): "<object> mein <obvious thing> nahi, sirf <surprising simple thing>!" - it must land in the first second, so make it short and visual,
+Act A (3D teardown of the module, lines a1-a6): a1 = the hook about the EVERYDAY OBJECT the viewer owns (not the part code), using
+one of the HOOK TYPES below - it must land in the first second, so make it short and visual,
 a2 = what the module is + one headline spec, a3 = the main sensing part (camera dives into it), a4 = one surprising fact about that part,
 a5 = the second part (second sensor element, or the comparator chip/pot), a6 = what is on the back / what the chip does.
 Act B (blueprint drawing, lines b1-b6): b1-b3 = the signal, step by step (one row of a signal diagram per line),
@@ -132,6 +135,8 @@ b4 = the physics in one sentence (drawn as a cause -> effect sketch), b5 = the r
 Act C (isometric infographic, lines c1-c5): c1 = range / limits in numbers, c2 = three real uses, c3 = two things that break it,
 c4 = one practical tip with a number, c5 = a SHARE prompt that names who to send it to, plus save ("Us dost ko bhejo jo
 Arduino banata hai, aur save karo!" / "Ghar wale ko dikhao jo ye roz use karte hain!") - shares are what grow the channel.
+
+{hooks}
 
 Reply with ONLY a JSON object:
 {{
@@ -178,7 +183,7 @@ def write_spec(topic, kind, lang, res):
         pass
     insights = json.dumps({k: ins.get(k) for k in ("winningPattern", "doMore", "stopDoing")}, ensure_ascii=False)
     prompt = PROMPT.format(topic=topic, module=module, kind=kind, targets=TARGETS, props=PROPS, insights=insights,
-                           research=json.dumps(res, ensure_ascii=False, indent=1),
+                           research=json.dumps(res, ensure_ascii=False, indent=1), hooks=HOOKS.format(recent=json.dumps([p["hook"] for p in recent_posts(5)], ensure_ascii=False)),
                            say_rule=("natural spoken Hindi in Devanagari; English tech words as pronounced in Devanagari; letter abbreviations spelled letter by letter with spaces (LDR = एल डी आर, LED = एल ई डी, VCC = वी सी सी); numbers as words" if hindi else "spoken English, numbers as words"),
                            sub_rule=("the same line in Roman Hinglish, numbers as digits, max 44 chars" if hindi else "the same line, numbers as digits, max 44 chars"))
     for attempt in range(3):
@@ -201,10 +206,254 @@ def write_spec(topic, kind, lang, res):
     raise RuntimeError("could not get a valid spec")
 
 
+# ---------- 1b. style director (2026-12-31): every topic gets the visual style its idea needs ----------
+STYLES = {
+    "teardown": "3D EXPLODED TEARDOWN of a hobby sensor MODULE board, then a blueprint signal diagram, then an isometric infographic. "
+                "Fits when the story is the HARDWARE itself: what parts sit on the board and what each one does (rain sensor board, flex sensor, TTP223, HC-SR04 board).",
+    "signal": "SIGNAL LAB: a green-phosphor oscilloscope. Fits when the story is a WAVE or electrical SIGNAL changing over time: sound, noise "
+              "cancelling, ultrasonic echo timing, heartbeat pulse, counting steps or vibrations from a signal, radio/RFID/NFC, PWM.",
+    "light": "ROSHNI KA RAASTA: glowing light beams in a cross-section with an emitter, a surface/medium and a detector meter. Fits when the story is "
+             "LIGHT going out and coming back or passing through: barcode, printer paper, oximeter, smartwatch heart rate, IR remote, "
+             "washer turbidity, smoke alarm, auto-brightness, line follower, proximity sensor.",
+    "motion": "PHYSICS MODE: a holographic HUD with the object moving, force arrows, a MEMS chip mechanism and live graphs. Fits when the "
+              "story is MOVEMENT or FORCE: tilt, rotation, acceleration, falls, steps by motion, wheel speed with a magnet, balance "
+              "(phone rotation, hoverboard, gyro, accelerometer, cycle speedometer, drone, airbag, Hall sensor counting).",
+    "field": "CHUMBAK KI DUNIYA: animated magnetic field lines around coils and magnets. Fits when the story is an invisible MAGNETIC FIELD "
+             "doing work: induction cooking, wireless charging, RFID/NFC/FASTag/metro card, anti-theft gates, Hall sensor or reed switch "
+             "with a magnet (flip cover, door alarm), transformers, metal detectors.",
+    "heat": "GARMI KA KHEL: a thermal-camera look (heat colours, thermometers). Fits when the story is TEMPERATURE: bimetal thermostats "
+            "(kettle, iron, fridge, heater), thermistors and temperature sensors, fever guns, overheating protection.",
+}
+STYLE_REQ = ROOT / "channel" / "style_requests.json"
+
+
+def recent_posts(n=6):
+    """The last n made videos' style, hook line and title (to vary the look and the hook)."""
+    out = []
+    try:
+        ups = json.loads((ROOT / "channel" / "uploads.json").read_text(encoding="utf-8"))
+        for u in ups[-n:]:
+            try:
+                m = json.loads((ROOT / u["meta"]).read_text(encoding="utf-8"))
+            except Exception:  # noqa: BLE001
+                m = {}
+            out.append({"topic": u.get("topic"), "style": m.get("style", "teardown"), "title": m.get("title", ""),
+                        "hook": ((m.get("social") or {}).get("instagram") or "").split("\n")[0]})
+    except Exception:  # noqa: BLE001
+        pass
+    return out
+
+
+DIRECTOR = """You are the art director of Echo Lab 3D, a Hindi channel of ~55 s vertical explainers about the sensors inside everyday things.
+Topic: "{topic}" (3D module available for it: {module})
+How it works (from research): {how}
+
+Pick the visual style that SHOWS this topic's core idea best. The styles we can render:
+{styles}
+
+The last videos used these styles (newest last): {recent}
+Variety matters: do not pick the same style as the last video unless it is clearly the only good fit.
+If none of the styles shows the core idea well, say what visual style the topic would really need (one line, concrete) in "missing".
+
+Reply with ONLY JSON: {{"style": "one of {names}", "fit": 1-10 how well it shows the idea, "why": "one sentence", "missing": "empty, or the style this topic really needs"}}"""
+
+
+def choose_style(topic, kind, res):
+    import manager
+    recent = [p["style"] for p in recent_posts(4)]
+    prompt = DIRECTOR.format(topic=topic, module=MODULES.get(kind, "none (generic board)"), how=res.get("how_it_works", "")[:900],
+                             styles="\n".join(f"- {k}: {v}" for k, v in STYLES.items()), recent=recent or "none", names=" | ".join(STYLES))
+    try:
+        d = manager.ai_json(prompt, model="sonnet")
+        st = d.get("style") if d.get("style") in STYLES else "teardown"
+    except Exception as e:  # noqa: BLE001
+        print(f"  style director failed ({e}); using teardown")
+        return "teardown"
+    print(f"  style: {st} (fit {d.get('fit')}) - {d.get('why', '')}")
+    if d.get("missing") and int(d.get("fit") or 10) < 7:   # a style we don't have yet: log it so it gets researched and built
+        reqs = []
+        try:
+            reqs = json.loads(STYLE_REQ.read_text(encoding="utf-8"))
+        except Exception:  # noqa: BLE001
+            pass
+        reqs.append({"date": time.strftime("%Y-%m-%d"), "topic": topic, "need": d["missing"], "used": st, "fit": d.get("fit")})
+        STYLE_REQ.write_text(json.dumps(reqs[-50:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        print(f"  NEW STYLE NEEDED: {d['missing']} (logged to channel/style_requests.json)")
+    return st
+
+
+HOOKS = """HOOK TYPES (pick the one that fits this topic best, and NOT the type the recent hooks below used):
+ 1 myth-flip: "<object> mein <obvious thing> nahi, sirf <surprising thing>!"
+ 2 question: a direct curiosity question about the object in the viewer's hand ("Aapka phone kadam kaise ginta hai?")
+ 3 number shock: one researched number that sounds impossible ("Ye chip 1 second mein 1000 baar dekhti hai!")
+ 4 challenge: ask the viewer to guess ("Guess karo: is card mein battery kahan hai?")
+ 5 POV / today: tie it to something they did today ("Aaj aapne ye sensor 20 baar use kiya, pata bhi nahi chala")
+ 6 stakes: what would go wrong without it ("Ye sensor na ho toh washer kapde phaad de")
+Recent hooks on the channel (do not repeat their construction): {recent}"""
+
+SCENES = {
+    "signal": """SCENE TYPES you can use (all drawn on an oscilloscope screen):
+ object   {{"glyph": G, "spot": "what is hidden there, max 14 chars", "label": "object name, max 22 chars"}}  - the everyday object, its hidden sensor pulses
+ wave     {{"traces": [1-2 objects {{"shape": S, "freq": 1-8, "amp": 0.3-1, "label": "max 16 chars"}}]}}  - live waveform(s)
+ combine  {{"a": {{"shape": S, "freq": n, "label": ".."}}, "b": {{"invert": true, "label": ".."}} or {{"shape": S, "freq": n, "label": ".."}}, "result_label": "max 16 chars"}}  - a + b = result (noise cancelling, interference, mixing)
+ measure  {{"shape": "echo|pulse|burst", "freq": 1, "a": 0.05-0.9, "b": 0.1-0.95, "label": "the measured time, e.g. 'Δt = 2.9 ms'"}}  - cursors measure a time between two moments
+ threshold {{"shape": S, "freq": 2-8, "level": 0.3-0.9, "counter": "max 10 chars, e.g. STEPS", "level_label": "max 12 chars"}}  - every crossing is counted live
+ formula  {{"text": "the rule, max 24 chars", "sub": "one line, max 50 chars"}}
+ uses     {{"items": [3 objects {{"prop": G, "label": "max 18 chars"}}]}}
+ limits   {{"items": [2 objects {{"prop": G, "label": "max 16 chars", "sub": "max 20 chars"}}]}}
+ card     {{"lines": [2-3 summary lines max 26 chars], "share": "share prompt naming who to send it to, max 30 chars"}}
+ S (shape) = sine square pulse burst echo noise ppg(heartbeat light) steps(walking accelerometer) ramp decay flat beat digital drop(on, then cut to zero) rise(warming up to a limit)
+ Also give "scope": {{"volts": "e.g. 1 V", "time": "e.g. 10 ms"}} for the screen readout (plausible, no claims).""",
+    "light": """SCENE TYPES you can use (glowing light beams in a cross-section):
+ object   {{"glyph": G, "spot": "what is hidden there, max 14 chars", "label": "object name, max 22 chars"}}
+ setup    {{"layout": "reflect|through|scatter", "emitter": "red|ir|green|laser|white|blue|uv|yellow", "medium": M, "emitterLabel": "max 12", "detectorLabel": "max 12", "reading": 0-1}}
+          reflect = light bounces off a surface into the detector; through = light passes through the medium (finger, water); scatter = only particles send light into a side detector (smoke, dirty water)
+ change   {{"to": M, "reading": 0-1, "label": "what changed, max 22 chars"}}  - same setup, the medium changes and the meter moves (put it right after a setup)
+ graph    {{"shape": "ppg|bars|square|decay|steps|drop|rise", "freq": 1-8, "color": "red|ir|green|...", "label": "max 22 chars", "yLabel": "max 12", "xLabel": "max 12"}}  - what the detector reads over time
+ spectrum {{"nm": wavelength number from the research, "label": "max 16 chars"}}  - where that light sits; IR is invisible
+ formula  {{"text": "the rule, max 24 chars", "sub": "one line, max 50 chars"}}
+ uses     {{"items": [3 objects {{"prop": G, "label": "max 18 chars"}}]}}
+ limits   {{"items": [2 objects {{"prop": G, "label": "max 16 chars", "sub": "max 20 chars"}}]}}
+ card     {{"lines": [2-3 summary lines max 26 chars], "share": "share prompt naming who to send it to, max 30 chars"}}
+ M (medium) = paper white black barcode skin finger hand water dirty smoke glass object none air""",
+    "motion": """SCENE TYPES you can use (holographic physics HUD):
+ object   {{"glyph": G, "spot": "what is hidden there, max 14 chars", "label": "object name, max 22 chars"}}
+ move     {{"glyph": G, "motion": "tilt|spin|shake|walk|roll|fall|slide", "amount": degrees or size number, "vectors": ["gravity","tilt","spin","accel" (1-2 of them)], "readout": "HUD label max 10 chars"}}
+ inside   {{"mech": "mems-mass|mems-gyro|magnet-pass|spring", "label": "max 24 chars", "readout": "for magnet-pass: counter label"}}
+          mems-mass = accelerometer proof mass on springs with capacitor fingers; mems-gyro = vibrating mass + Coriolis push; magnet-pass = wheel magnet passing a Hall sensor (pulse per turn)
+ graph    {{"shape": "tilt|spin|shake|steps|pulses|sine|drop|rise", "freq": 1-8, "label": "max 22 chars", "level": 0.3-0.9 (optional threshold), "counter": "max 12 chars"}}
+ formula  {{"text": "the rule, max 24 chars", "sub": "one line, max 50 chars"}}
+ uses     {{"items": [3 objects {{"prop": G, "label": "max 18 chars"}}]}}
+ limits   {{"items": [2 objects {{"prop": G, "label": "max 16 chars", "sub": "max 20 chars"}}]}}
+ card     {{"lines": [2-3 summary lines max 26 chars], "share": "share prompt naming who to send it to, max 30 chars"}}""",
+}
+SCENES["field"] = """SCENE TYPES you can use (animated magnetic field lines):
+ object   {{"glyph": G, "spot": "what is hidden there, max 14 chars", "label": "object name, max 22 chars"}}
+ coil     {{"current": "ac|dc", "coilLabel": "max 14 chars", "label": "max 24 chars"}}  - a coil and the field it makes (AC: the field keeps flipping)
+ induce   {{"target": "pan|phone|card|tag|coil", "txLabel": "max 14", "rxLabel": "max 18", "gapLabel": "distance, max 10 chars or empty", "label": "max 24 chars"}}
+          - a transmit coil's field reaches the target: in a pan it swirls eddy currents that heat it; in a phone/card/tag a receiver coil gets current and powers it
+ magnet   {{"motion": "pass|near", "sensor": "hall|reed|coil|tag", "label": "max 24 chars"}}  - a magnet moves past/near a sensor, which switches; the output pulses
+ gate     {{"label": "max 24 chars"}}  - anti-theft gate pillars make a field; a tag walks through and the alarm rings
+ graph    {{"shape": "drop|rise|sine|square|pulse|decay|ramp", "freq": 1-8, "label": "max 22 chars", "yLabel": "max 12", "level": 0.3-0.9 (optional), "level_label": "max 12"}}
+ formula  {{"text": "the rule, max 24 chars", "sub": "one line, max 50 chars"}}
+ uses     {{"items": [3 objects {{"prop": G, "label": "max 18 chars"}}]}}
+ limits   {{"items": [2 objects {{"prop": G, "label": "max 16 chars", "sub": "max 20 chars"}}]}}
+ card     {{"lines": [2-3 summary lines max 26 chars], "share": "share prompt naming who to send it to, max 30 chars"}}"""
+SCENES["heat"] = """SCENE TYPES you can use (thermal-camera look):
+ object   {{"glyph": G, "spot": "what is hidden there, max 14 chars", "label": "object name, max 22 chars"}}
+ heatmap  {{"glyph": G, "hot": [x 0-1, y 0-1 where the heat is in the object], "from": "start temp from research e.g. 25°C", "to": "end temp from research", "label": "max 24 chars"}}  - the object heats up in thermal colours, a thermometer counts up
+ bimetal  {{"top": "metal that expands more, max 20 chars", "bottom": "metal that expands less, max 20 chars", "from": "temp", "to": "temp", "snapAt": 0.5-0.9, "label": "max 24 chars"}}  - a two-metal strip bends as it heats and SNAPS, opening the circuit (CLICK)
+ resistance {{"kind": "ntc|ptc", "tempLabel": "max 10 chars", "resLabel": "max 10 chars", "label": "max 24 chars"}}  - heat goes up, resistance goes down (ntc) or up (ptc)
+ particles {{"from": "temp", "to": "temp", "label": "max 24 chars"}}  - molecules move faster as it heats (what heat is)
+ graph    {{"shape": "rise|drop|ramp|decay|steps|sine", "freq": 1-4, "label": "max 22 chars", "yLabel": "max 12", "level": 0.3-0.9 (cut-off line, optional), "level_label": "max 12"}}
+ formula  {{"text": "the rule, max 24 chars", "sub": "one line, max 50 chars"}}
+ uses     {{"items": [3 objects {{"prop": G, "label": "max 18 chars"}}]}}
+ limits   {{"items": [2 objects {{"prop": G, "label": "max 16 chars", "sub": "max 20 chars"}}]}}
+ card     {{"lines": [2-3 summary lines max 26 chars], "share": "share prompt naming who to send it to, max 30 chars"}}
+ Temperatures in from/to must be researched values; leave them empty if the research has none. Graph shapes: rise = warming up, drop = switched off / cut to zero, steps = walking only."""
+SCENES = {k: v.replace("{{", "{").replace("}}", "}") for k, v in SCENES.items()}   # inserted as values, not format strings
+
+PROMPT2D = """RESEARCH (verified facts with sources, your ONLY source of numbers and claims):
+{research}
+
+WHAT WORKS ON THIS CHANNEL (from our own analytics): {insights}
+
+Write a ~50 second vertical explainer (YouTube Short / Instagram Reel) about: "{topic}"
+Channel: Echo Lab 3D, Hindi narration for Indian students and makers. Visual style: {style_desc}
+
+You write the narration as 11-15 short lines (ids s1, s2, ...) and direct 7-10 scenes; a scene starts with the line in its "at"
+and lasts until the next scene. Each scene also gets a short on-screen "title" (max 22 chars, Roman Hinglish) for viewers watching
+without sound. Build the story from what the topic needs, roughly: hook -> the object and where its sensor hides -> the mechanism
+step by step (2-4 scenes, the heart of the video: show WHY it works) -> the rule/number -> real uses -> limits -> share card.
+The first scene starts at s1 and must be "object" (or the most striking scene for the hook); the last scene must be "card".
+
+{scenes}
+ G (glyph) = {glyphs}
+
+{hooks}
+
+Reply with ONLY a JSON object:
+{{
+ "title": "short English file title, max 28 chars",
+ "hook": "2-5 word on-screen hook for the first second, Roman Hinglish, the surprising word in *stars*",
+ "lines": [11-15 objects {{"id": "s1", "say": "{say_rule}", "sub": "{sub_rule}"}}],
+ "scenes": [7-10 objects {{"at": "s1", "do": "<scene type>", "title": "max 22 chars", ...that type's fields}}],
+ "youtube": {{"title": "YouTube-only title: a SHORT curiosity QUESTION about the everyday object, max 50 chars before #shorts, worded differently from the Instagram caption", "description": "2 lines hook + 4 lines with emojis + subscribe line + 6-8 hashtags incl. #shorts", "tags": ["10-15 search phrases"]}},
+ "social": {{"instagram": "Reel caption: first line = the hook with one emoji, 3-4 short lines, a SHARE line naming who to send it to, a save prompt, a comment question, then exactly 5 hashtags", "tiktok": "short caption with 5 hashtags"}}
+}}
+
+Rules:
+- Each say line max 9 words, short and spoken, total under 125 words: the voice is read at a natural pace, never sped up.
+- EVERY number and claim must come from the RESEARCH facts above (same value and unit). No other numbers anywhere
+  (scene labels, formula, card). If a beat needs a number the research doesn't have, say it without a number.
+- Explain the real mechanism from "how_it_works" and "signal": a viewer should understand WHY, not just WHAT.
+- Answer one of the beginner_questions somewhere in the video.
+- The last line is the share prompt (who to send it to) + save."""
+
+
+def scene_texts(spec):
+    out = []
+    def walk(v):
+        if isinstance(v, str):
+            out.append(v)
+        elif isinstance(v, dict):
+            for k, x in v.items():
+                if k not in ("do", "at", "shape", "glyph", "prop", "layout", "emitter", "medium", "to", "motion", "mech", "color", "vectors"):
+                    walk(x)
+        elif isinstance(v, list):
+            for x in v:
+                walk(x)
+    walk(spec.get("scenes", []))
+    out += [str(x["nm"]) for x in spec.get("scenes", []) if isinstance(x, dict) and x.get("nm") is not None]
+    return out
+
+
+def write_spec2d(topic, kind, lang, res, style):
+    import manager
+    sys.path.insert(0, str(HERE))
+    hindi = lang == "hi"
+    ins = {}
+    try:
+        ins = json.loads((ROOT / "channel" / "analytics" / "insights.json").read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        pass
+    glyphs = re.findall(r"'(\w+)'", (PAGE / "src" / "styles" / "glyphs.js").read_text(encoding="utf-8").split("];")[0])
+    prompt = PROMPT2D.format(topic=topic, style_desc=STYLES[style], scenes=SCENES[style], glyphs=" ".join(glyphs),
+                             hooks=HOOKS.format(recent=json.dumps([p["hook"] for p in recent_posts(5)], ensure_ascii=False)),
+                             insights=json.dumps({k: ins.get(k) for k in ("winningPattern", "doMore", "stopDoing")}, ensure_ascii=False),
+                             research=json.dumps(res, ensure_ascii=False, indent=1),
+                             say_rule=("natural spoken Hindi in Devanagari; English tech words as pronounced in Devanagari; letter abbreviations spelled letter by letter with spaces (LDR = एल डी आर, LED = एल ई डी); numbers as words" if hindi else "spoken English, numbers as words"),
+                             sub_rule=("the same line in Roman Hinglish, numbers as digits, max 44 chars" if hindi else "the same line, numbers as digits, max 44 chars"))
+    known = {"object", "card", "formula", "uses", "limits"} | set(re.findall(r"^ (\w+)\s+\{", SCENES[style], re.M))
+    for attempt in range(3):
+        try:
+            d = manager.ai_json(prompt, model="sonnet")
+            ids = [l.get("id") for l in d.get("lines", [])]
+            sc = d.get("scenes", [])
+            ok = (11 <= len(ids) <= 16 and ids == [f"s{i + 1}" for i in range(len(ids))] and all(l.get("say") and l.get("sub") for l in d["lines"])
+                  and len(sc) >= 5 and sc[0].get("at") == "s1" and sc[-1].get("do") == "card" and all(x.get("at") in ids and x.get("do") in known for x in sc))
+            if not ok:
+                print(f"  spec attempt {attempt + 1}: bad shape ({len(ids)} lines, scenes {[x.get('do') for x in sc]})")
+                continue
+            d["style"] = style
+            bad = unsourced_numbers(d, res, topic)
+            if not bad or attempt == 2:
+                if bad:
+                    print(f"  warning: numbers not in the research: {bad}")
+                return d
+            print(f"  spec attempt {attempt + 1}: numbers not in the research {bad}; asking again")
+            prompt += f"\n\nYour last draft used numbers that are NOT in the research: {bad}. Remove them or use researched values."
+        except Exception as e:  # noqa: BLE001
+            print(f"  spec attempt {attempt + 1} failed: {e}")
+    raise RuntimeError("could not get a valid spec")
+
+
 # ---------- 2. voice + timings ----------
 def voice(spec, lang):
     """Hindi: local Piper "pratham" (offline). Backup / English: Microsoft neural voice through analysis/tts.py."""
     gen = None
+    two_d = spec.get("style", "teardown") != "teardown"
+    limit = 52 if two_d else 56
     vdir = JOB / "voice"
     vdir.mkdir(parents=True, exist_ok=True)
     if lang == "hi" and not os.environ.get("TD3_VOICE_EDGE"):
@@ -217,7 +466,7 @@ def voice(spec, lang):
                 gen = json.loads((vdir / "durations.json").read_text(encoding="utf-8"))
                 total = sum(gen.values())
                 print(f"  voice (Piper pratham, local) {total:.1f}s at length {length}")
-                if total <= 56:
+                if total <= limit:
                     break
         except Exception as e:  # noqa: BLE001
             print(f"  local voice failed ({e}); using the Microsoft voice")
@@ -225,9 +474,9 @@ def voice(spec, lang):
     if gen is None:
         gen = edge_voice(spec, lang)
     t, out = 0.35, []
+    gaps = ({x["at"]: .3 for x in spec.get("scenes", []) if x.get("at") != "s1"} if two_d else {"b1": .55, "c1": .55})
     for l in spec["lines"]:
-        if l["id"] in ("b1", "c1"):
-            t += 0.55
+        t += gaps.get(l["id"], 0)
         out.append({"id": l["id"], "t": round(t, 3), "d": round(gen[l["id"]], 3), "sub": l["sub"]})
         t += gen[l["id"]] + 0.27
     return out
@@ -329,7 +578,7 @@ def main():
     get = lambda k, d=None: argv[argv.index(k) + 1] if k in argv else d
     lang, kind = get("--lang", "hi"), get("--kind", "generic")
     parts = int(get("--parts", os.environ.get("TD3_PARTS", "10") if CLOUD else "0"))
-    skip = {get(k) for k in ("--lang", "--kind", "--spec", "--parts")}
+    skip = {get(k) for k in ("--lang", "--kind", "--spec", "--parts", "--style")}
     topic = " ".join(a for a in argv if not a.startswith("--") and a not in skip).strip()
     t0 = time.time()
     shutil.rmtree(JOB, ignore_errors=True)
@@ -342,8 +591,13 @@ def main():
     else:
         res = research(topic, kind)
         (JOB / "research.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-        step("storyboard (script from the research)")
-        spec = write_spec(topic, kind, lang, res)
+        style = get("--style") or os.environ.get("TD3_STYLE") or choose_style(topic, kind, res)
+        step(f"storyboard (script from the research, style: {style})")
+        spec = write_spec2d(topic, kind, lang, res, style) if style != "teardown" else write_spec(topic, kind, lang, res)
+    spec.setdefault("style", "teardown")
+    two_d = spec["style"] != "teardown"
+    if two_d and parts:
+        parts = min(parts, 3)   # 2D canvas frames are fast: fewer cloud runners
     spec["kind"] = kind if kind in KINDS else "generic"
     spec.setdefault("hook", "")
     print(f"  {spec.get('youtube', {}).get('title') or spec.get('title')}")
@@ -352,12 +606,16 @@ def main():
     spec["lines"] = voice(spec, lang)
     (JOB / "spec.json").write_text(json.dumps(spec, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    step("3D model + drawings (render tools)")
+    step("3D model + drawings (render tools)" if not two_d else f"{spec['style']} scenes (render tools)")
     ensure_tools()
     run(["node", "core/render/events.mjs", "page", "--size", "1080x1920"], cwd=HERE)
     if "--stills" in argv:   # review frames only: page/stills/s_<t>.jpg
         ev = json.loads((PAGE / "events.json").read_text(encoding="utf-8"))
         L = {l["id"]: l["t"] for l in spec["lines"]}
+        if two_d:
+            ts = [1.0] + [round(L[x["at"]] + 1.6, 2) for x in spec["scenes"][1:]] + [round(ev["dur"] - .8, 2)]
+            run(["node", "core/render/still.mjs", "page", *map(str, ts), "--size", "1080x1920", "--prefix", "s_"], cwd=HERE)
+            return
         ts = [1.5] + [round(L[i] + 1.6, 2) for i in ("a2", "a3", "a5", "a6", "b1", "b3", "b5", "b6", "c1", "c2", "c3", "c4")] + [round(ev["dur"] - 1.2, 2)]
         run(["node", "core/render/still.mjs", "page", *map(str, ts), "--size", "1080x1920", "--prefix", "s_"], cwd=HERE)
         return
@@ -391,7 +649,7 @@ def main():
     meta = {"file": f"out/auto/{name}.mp4", "title": (yt.get("title") or spec.get("title") or topic)[:100],
             "description": desc[:4900], "sources": srcs, "tags": yt.get("tags") or [topic], "categoryId": "28", "language": lang, "privacy": "private",
             "playlist": {"title": "Sensor Ki Kahani: Shorts", "description": "Quick animated explainers."},
-            "coverMs": 9000, "thumbText": spec["lines"][0]["sub"], "format": "teardown3", "captions": f"out/auto/{name}.srt",
+            "coverMs": 9000, "thumbText": spec["lines"][0]["sub"], "format": "teardown3", "style": spec["style"], "captions": f"out/auto/{name}.srt",
             **({"social": spec["social"]} if spec.get("social") else {})}
     mp = ROOT / "channel" / "videos" / f"td3-{name}.json"
     mp.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

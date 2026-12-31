@@ -1,0 +1,132 @@
+{
+ "style": "field",
+ "hook": "Chulha *thanda*, bartan garam?",
+ "lines": [
+  {
+   "id": "s1",
+   "t": 0.35,
+   "d": 2.6,
+   "sub": "Chulha thanda hai, phir bartan garam kaise?"
+  },
+  {
+   "id": "s2",
+   "t": 3.25,
+   "d": 2.6,
+   "sub": "Glass ke neeche ek copper coil hai"
+  },
+  {
+   "id": "s3",
+   "t": 6.15,
+   "d": 2.6,
+   "sub": "Coil mein AC current daudta hai"
+  },
+  {
+   "id": "s4",
+   "t": 9.05,
+   "d": 2.6,
+   "sub": "Isse magnetic field aage peeche palat-ti hai"
+  },
+  {
+   "id": "s5",
+   "t": 11.95,
+   "d": 2.6,
+   "sub": "Field bartan ke andar current ghumata hai"
+  },
+  {
+   "id": "s6",
+   "t": 14.85,
+   "d": 2.6,
+   "sub": "Ye eddy current bartan ko garam karta hai"
+  },
+  {
+   "id": "s7",
+   "t": 17.75,
+   "d": 2.6,
+   "sub": "Card aur charger bhi yahi karte hain"
+  },
+  {
+   "id": "s8",
+   "t": 20.65,
+   "d": 2.6,
+   "sub": "Shop ka gate bhi field se tag pakadta hai"
+  },
+  {
+   "id": "s9",
+   "t": 23.55,
+   "d": 2.6,
+   "sub": "Kaanch ka bartan kyun nahi chalta?"
+  },
+  {
+   "id": "s10",
+   "t": 26.45,
+   "d": 2.6,
+   "sub": "Us dost ko bhejo jo induction pe chai banata hai!"
+  }
+ ],
+ "scenes": [
+  {
+   "at": "s1",
+   "do": "object",
+   "glyph": "cooktop",
+   "spot": "COPPER COIL",
+   "label": "Induction cooktop"
+  },
+  {
+   "at": "s3",
+   "do": "coil",
+   "title": "AC current",
+   "current": "ac",
+   "coilLabel": "COPPER COIL",
+   "label": "Field palat-ti rehti hai"
+  },
+  {
+   "at": "s5",
+   "do": "induce",
+   "title": "Bartan ke andar",
+   "target": "pan",
+   "txLabel": "COIL",
+   "rxLabel": "Bartan garam!",
+   "label": "Eddy current"
+  },
+  {
+   "at": "s7",
+   "do": "induce",
+   "title": "Wireless charging",
+   "target": "phone",
+   "txLabel": "CHARGER COIL",
+   "rxLabel": "Phone ko power"
+  },
+  {
+   "at": "s8",
+   "do": "gate",
+   "title": "Anti-theft gate",
+   "label": "Tag ne jawab diya"
+  },
+  {
+   "at": "s9",
+   "do": "limits",
+   "title": "Kab fail",
+   "items": [
+    {
+     "prop": "glass",
+     "label": "Kaanch",
+     "sub": "current nahi ghoomta"
+    },
+    {
+     "prop": "pan",
+     "label": "Aluminium",
+     "sub": "magnetic nahi"
+    }
+   ]
+  },
+  {
+   "at": "s10",
+   "do": "card",
+   "lines": [
+    "AC coil → field → eddy current",
+    "Bartan khud garam"
+   ],
+   "share": "Chai wale dost ko bhejo!"
+  }
+ ]
+}

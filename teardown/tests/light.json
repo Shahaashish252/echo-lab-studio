@@ -1,0 +1,146 @@
+{
+ "style": "light",
+ "hook": "Printer *dekhta* hai, ginta nahi!",
+ "lines": [
+  {
+   "id": "s1",
+   "t": 0.35,
+   "d": 2.6,
+   "sub": "Printer pages nahi ginta, roshni se dekhta hai"
+  },
+  {
+   "id": "s2",
+   "t": 3.25,
+   "d": 2.6,
+   "sub": "Andar ek chhota IR sensor hai"
+  },
+  {
+   "id": "s3",
+   "t": 6.15,
+   "d": 2.6,
+   "sub": "LED roshni phenkta hai"
+  },
+  {
+   "id": "s4",
+   "t": 9.05,
+   "d": 2.6,
+   "sub": "Paper roshni wapas bhejta hai"
+  },
+  {
+   "id": "s5",
+   "t": 11.95,
+   "d": 2.6,
+   "sub": "Paper khatam? Roshni wapas nahi aati"
+  },
+  {
+   "id": "s6",
+   "t": 14.85,
+   "d": 2.6,
+   "sub": "Reading gir jaati hai, printer ruk jaata hai"
+  },
+  {
+   "id": "s7",
+   "t": 17.75,
+   "d": 2.6,
+   "sub": "IR hamari aankh ko nahi dikhta"
+  },
+  {
+   "id": "s8",
+   "t": 20.65,
+   "d": 2.6,
+   "sub": "Aur kahan use hota hai?"
+  },
+  {
+   "id": "s9",
+   "t": 23.55,
+   "d": 2.6,
+   "sub": "Kab galat padhta hai?"
+  },
+  {
+   "id": "s10",
+   "t": 26.45,
+   "d": 2.6,
+   "sub": "Us dost ko bhejo jiska printer pareshan karta hai!"
+  }
+ ],
+ "scenes": [
+  {
+   "at": "s1",
+   "do": "object",
+   "glyph": "printer",
+   "spot": "IR SENSOR",
+   "label": "Printer"
+  },
+  {
+   "at": "s3",
+   "do": "setup",
+   "title": "Roshni ka raasta",
+   "layout": "reflect",
+   "emitter": "ir",
+   "medium": "paper",
+   "emitterLabel": "IR LED",
+   "detectorLabel": "Photodiode",
+   "reading": 0.9
+  },
+  {
+   "at": "s5",
+   "do": "change",
+   "title": "Paper khatam",
+   "to": "none",
+   "reading": 0.05,
+   "label": "Roshni wapas nahi!"
+  },
+  {
+   "at": "s7",
+   "do": "spectrum",
+   "title": "IR kya hai?",
+   "nm": 940,
+   "label": "940 nm IR"
+  },
+  {
+   "at": "s8",
+   "do": "uses",
+   "title": "Kahan kahan",
+   "items": [
+    {
+     "prop": "remote",
+     "label": "TV remote"
+    },
+    {
+     "prop": "robot",
+     "label": "Line follower"
+    },
+    {
+     "prop": "phone",
+     "label": "Phone proximity"
+    }
+   ]
+  },
+  {
+   "at": "s9",
+   "do": "limits",
+   "title": "Kab fail",
+   "items": [
+    {
+     "prop": "sun",
+     "label": "Tez dhoop",
+     "sub": "IR se bhari"
+    },
+    {
+     "prop": "glass",
+     "label": "Kala paper",
+     "sub": "roshni kha jaata"
+    }
+   ]
+  },
+  {
+   "at": "s10",
+   "do": "card",
+   "lines": [
+    "IR LED → paper → photodiode",
+    "Roshni gayi = paper khatam"
+   ],
+   "share": "Printer wale dost ko bhejo!"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "style": "signal",
+ "hook": "Earbuds shor *mitate* nahi, *ulta* bajate hain!",
+ "scope": {
+  "volts": "0.5 V",
+  "time": "2 ms"
+ },
+ "lines": [
+  {
+   "id": "s1",
+   "t": 0.35,
+   "d": 2.6,
+   "sub": "Earbuds shor band nahi karte, ulta shor bajate hain!"
+  },
+  {
+   "id": "s2",
+   "t": 3.25,
+   "d": 2.6,
+   "sub": "Har earbud mein ek chhota mic hai"
+  },
+  {
+   "id": "s3",
+   "t": 6.15,
+   "d": 2.6,
+   "sub": "Mic bahar ka shor sunta hai"
+  },
+  {
+   "id": "s4",
+   "t": 9.05,
+   "d": 2.6,
+   "sub": "Chip us wave ka ulta banata hai"
+  },
+  {
+   "id": "s5",
+   "t": 11.95,
+   "d": 2.6,
+   "sub": "Dono milte hain, aur shor gayab!"
+  },
+  {
+   "id": "s6",
+   "t": 14.85,
+   "d": 2.6,
+   "sub": "Ye 1 second mein hazaron baar hota hai"
+  },
+  {
+   "id": "s7",
+   "t": 17.75,
+   "d": 2.6,
+   "sub": "Rule: shor + ulta shor = 0"
+  },
+  {
+   "id": "s8",
+   "t": 20.65,
+   "d": 2.6,
+   "sub": "Plane, headphones aur car mein bhi"
+  },
+  {
+   "id": "s9",
+   "t": 23.55,
+   "d": 2.6,
+   "sub": "Achanak tez awaaz pe kaam kam hota hai"
+  },
+  {
+   "id": "s10",
+   "t": 26.45,
+   "d": 2.6,
+   "sub": "Us dost ko bhejo jo metro mein gaane sunta hai!"
+  }
+ ],
+ "scenes": [
+  {
+   "at": "s1",
+   "do": "object",
+   "glyph": "earbud",
+   "spot": "MIC",
+   "label": "Noise-cancelling earbud",
+   "title": ""
+  },
+  {
+   "at": "s3",
+   "do": "wave",
+   "title": "Bahar ka shor",
+   "traces": [
+    {
+     "shape": "noise",
+     "freq": 3,
+     "label": "Mic: shor"
+    }
+   ]
+  },
+  {
+   "at": "s4",
+   "do": "combine",
+   "title": "Ulta wave",
+   "a": {
+    "shape": "sine",
+    "freq": 3,
+    "label": "Shor"
+   },
+   "b": {
+    "invert": true,
+    "label": "Ulta shor"
+   },
+   "result_label": "Kaan tak: 0"
+  },
+  {
+   "at": "s6",
+   "do": "threshold",
+   "title": "Har pal check",
+   "shape": "steps",
+   "freq": 6,
+   "level": 0.6,
+   "counter": "CHECKS"
+  },
+  {
+   "at": "s7",
+   "do": "formula",
+   "title": "Asli rule",
+   "text": "shor + (−shor) = 0",
+   "sub": "Isse destructive interference kehte hain"
+  },
+  {
+   "at": "s8",
+   "do": "uses",
+   "title": "Kahan kahan",
+   "items": [
+    {
+     "prop": "earbud",
+     "label": "Earbuds"
+    },
+    {
+     "prop": "car",
+     "label": "Car cabin"
+    },
+    {
+     "prop": "speaker",
+     "label": "Headphones"
+    }
+   ]
+  },
+  {
+   "at": "s9",
+   "do": "limits",
+   "title": "Kab fail",
+   "items": [
+    {
+     "prop": "person",
+     "label": "Achanak awaaz",
+     "sub": "tez aur alag"
+    },
+    {
+     "prop": "mic",
+     "label": "Mic band",
+     "sub": "wax ya dust"
+    }
+   ]
+  },
+  {
+   "at": "s10",
+   "do": "card",
+   "lines": [
+    "Mic → ulta wave → shor 0",
+    "Har second hazaron baar",
+    "Echo Lab 3D"
+   ],
+   "share": "Metro wale dost ko bhejo!"
+  }
+ ]
+}

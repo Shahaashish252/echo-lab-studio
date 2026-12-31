@@ -21,8 +21,10 @@ ev = json.loads((PAGE / "events.json").read_text(encoding="utf-8"))
 spec = json.loads((PAGE / "job" / "spec.json").read_text(encoding="utf-8"))
 DUR, EV = ev["dur"], ev["ev"]
 LT = {l["id"]: l["t"] for l in spec["lines"]}
-B1, C1, C5 = LT["b1"] - .3, LT["c1"] - .55, LT["c5"] + 1.4
-OPEN = LT["a2"] - .05
+STYLE = spec.get("style", "teardown")
+if STYLE == "teardown":
+    B1, C1, C5 = LT["b1"] - .3, LT["c1"] - .55, LT["c5"] + 1.4
+    OPEN = LT["a2"] - .05
 N = int((DUR + 1.5) * SR)
 BEAT = .625
 mid = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -84,23 +86,54 @@ def groove(t0, t1, kicks=True, glk=False):
         if glk: put(glock(CH[c][2] + 24, .16), b + BEAT * 1.5, 1, .4)
         b += 2.5
 
-put(glock(88, .3, 2.5), 0.02); put(pad([57, 64], OPEN, .05), .3)
-dive = LT["a3"] - .35
-groove(OPEN, dive)
-for k, tt in enumerate(np.arange(dive, LT["a5"], BEAT * 2)): put(vibes([69, 72, 76, 74][k % 4], .18, 2.4), tt, 1, .2)
-put(pad([57, 60, 64, 69], LT["a5"] - dive, .08), dive)
-groove(LT["a5"], B1, glk=True)
-put(pad([53, 57, 60, 64], 5.0, .07), B1)
-for k, tt in enumerate(np.arange(B1, C1, BEAT)):
-    c = prog[int(tt // 2.5) % 4]
-    put(marimba(CH[c][k % 3] + 12, .18, 1.0), tt, 1, -.3 + .6 * (k % 2))
-    if k % 4 == 0: put(bass(ROOTN[c], .35, 1.4), tt)
-    if k % 8 == 6: put(glock(CH[c][2] + 24, .12), tt, 1, .4)
-put(pad([55, 59, 62, 67], (C1 - B1) / 2, .06), B1 + (C1 - B1) / 2)
-groove(C1, C5, glk=True)
-put(pad([57, 61, 64, 69], DUR - C5 + 1.2, .1), C5)
-for k, m in enumerate([69, 73, 76, 81]): put(marimba(m, .4, 2.5), C5 + k * .16, 1, -.3 + .2 * k)
-put(bass(45, .6, 2.5), C5); put(kick(.6), C5); put(glock(93, .25, 2.5), C5 + 1.2, 1, .3)
+if STYLE == "teardown":
+    put(glock(88, .3, 2.5), 0.02); put(pad([57, 64], OPEN, .05), .3)
+    dive = LT["a3"] - .35
+    groove(OPEN, dive)
+    for k, tt in enumerate(np.arange(dive, LT["a5"], BEAT * 2)): put(vibes([69, 72, 76, 74][k % 4], .18, 2.4), tt, 1, .2)
+    put(pad([57, 60, 64, 69], LT["a5"] - dive, .08), dive)
+    groove(LT["a5"], B1, glk=True)
+    put(pad([53, 57, 60, 64], 5.0, .07), B1)
+    for k, tt in enumerate(np.arange(B1, C1, BEAT)):
+        c = prog[int(tt // 2.5) % 4]
+        put(marimba(CH[c][k % 3] + 12, .18, 1.0), tt, 1, -.3 + .6 * (k % 2))
+        if k % 4 == 0: put(bass(ROOTN[c], .35, 1.4), tt)
+        if k % 8 == 6: put(glock(CH[c][2] + 24, .12), tt, 1, .4)
+    put(pad([55, 59, 62, 67], (C1 - B1) / 2, .06), B1 + (C1 - B1) / 2)
+    groove(C1, C5, glk=True)
+    put(pad([57, 61, 64, 69], DUR - C5 + 1.2, .1), C5)
+    for k, m in enumerate([69, 73, 76, 81]): put(marimba(m, .4, 2.5), C5 + k * .16, 1, -.3 + .2 * k)
+    put(bass(45, .6, 2.5), C5); put(kick(.6), C5); put(glock(93, .25, 2.5), C5 + 1.2, 1, .3)
+else:
+    # 2D styles: one score per style, sections follow the scenes; a lift on the last (card) scene
+    sc_t = sorted(LT[x["at"]] for x in spec.get("scenes", []) if x.get("at") in LT)
+    end_t = sc_t[-1] - .2 if sc_t else DUR - 3
+    MOOD = {
+        "signal": dict(prog=[[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]], roots=[38, 34, 41, 36], beat=.5, inst="glock", kick=True),
+        "light": dict(prog=[[53, 57, 60, 64], [50, 53, 57, 60], [46, 50, 53, 57], [48, 52, 55, 59]], roots=[41, 38, 34, 36], beat=.68, inst="vibes", kick=False),
+        "motion": dict(prog=[[52, 55, 59], [48, 52, 55], [55, 59, 62], [50, 54, 57]], roots=[40, 36, 43, 38], beat=.46, inst="marimba", kick=True),
+    }.get(STYLE) or dict(prog=[CH[c] for c in prog], roots=[ROOTN[c] for c in prog], beat=BEAT, inst="marimba", kick=True)
+    bt = MOOD["beat"]; bar = bt * 4
+    play = {"glock": lambda m, v: glock(m + 12, v * .7, 1.0), "vibes": lambda m, v: vibes(m + 12, v, 2.2), "marimba": lambda m, v: marimba(m + 12, v, 1.0)}[MOOD["inst"]]
+    put(glock(88, .3, 2.5), 0.02)
+    b = 0.0; k = 0
+    while b < end_t:
+        ci = int(b // bar) % 4; ch = MOOD["prog"][ci]; dense = b > (sc_t[1] if len(sc_t) > 1 else 2)
+        for j in range(8 if dense else 4):
+            tt = b + j * bar / (8 if dense else 4)
+            if tt >= end_t: break
+            put(play(ch[(j * 2) % len(ch)], .34 if j % 2 == 0 else .24), tt, 1, -.3 + .6 * (j % 2))
+        put(bass(MOOD["roots"][ci], .5, bar * .9), b)
+        if MOOD["kick"] and dense:
+            for j in range(4): put(kick(.6 if j % 2 == 0 else .45), b + j * bt)
+            for j in range(4): put(shaker(), b + j * bt + bt / 2, 1, .3)
+        if STYLE == "light": put(pad(ch, bar + .5, .07), b)
+        b += bar; k += 1
+    for x in sc_t[1:-1]: put(glock(84, .14, 1.5), x - .05, 1, .35)   # a soft mark on each scene change
+    fin = MOOD["prog"][0]
+    put(pad(fin + [fin[0] + 12], DUR - end_t + 1.2, .1), end_t)
+    for j, m in enumerate(fin + [fin[0] + 12]): put(marimba(m + 12, .4, 2.5), end_t + j * .16, 1, -.3 + .2 * j)
+    put(bass(MOOD["roots"][0], .6, 2.5), end_t); put(kick(.6), end_t)
 mus[:, 0] = hp(mus[:, 0], 44); mus[:, 1] = hp(mus[:, 1], 44)
 
 fol = np.zeros((N, 2))

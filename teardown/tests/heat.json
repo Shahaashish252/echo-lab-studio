@@ -1,0 +1,151 @@
+{
+ "style": "heat",
+ "hook": "Kettle ko *kaun* batata hai?",
+ "lines": [
+  {
+   "id": "s1",
+   "t": 0.35,
+   "d": 2.6,
+   "sub": "Paani ubla, kettle khud band. Kaun batata hai?"
+  },
+  {
+   "id": "s2",
+   "t": 3.25,
+   "d": 2.6,
+   "sub": "Neeche ek chhoti metal disc chhupi hai"
+  },
+  {
+   "id": "s3",
+   "t": 6.15,
+   "d": 2.6,
+   "sub": "Garam bhaap disc tak pahunchti hai"
+  },
+  {
+   "id": "s4",
+   "t": 9.05,
+   "d": 2.6,
+   "sub": "Disc mein do metal chipke hain"
+  },
+  {
+   "id": "s5",
+   "t": 11.95,
+   "d": 2.6,
+   "sub": "Ek zyada phailta, ek kam"
+  },
+  {
+   "id": "s6",
+   "t": 14.85,
+   "d": 2.6,
+   "sub": "Disc mudti hai... aur CLICK!"
+  },
+  {
+   "id": "s7",
+   "t": 17.75,
+   "d": 2.6,
+   "sub": "Garmi se molecules tez hilte hain"
+  },
+  {
+   "id": "s8",
+   "t": 20.65,
+   "d": 2.6,
+   "sub": "Iron aur fridge mein bhi yahi"
+  },
+  {
+   "id": "s9",
+   "t": 23.55,
+   "d": 2.6,
+   "sub": "Kab fail?"
+  },
+  {
+   "id": "s10",
+   "t": 26.45,
+   "d": 2.6,
+   "sub": "Us dost ko bhejo jo roz chai banata hai!"
+  }
+ ],
+ "scenes": [
+  {
+   "at": "s1",
+   "do": "object",
+   "glyph": "kettle",
+   "spot": "BIMETAL DISC",
+   "label": "Electric kettle"
+  },
+  {
+   "at": "s3",
+   "do": "heatmap",
+   "title": "Bhaap aayi",
+   "glyph": "kettle",
+   "hot": [
+    0.5,
+    0.3
+   ],
+   "from": "25°C",
+   "to": "100°C",
+   "label": "Thermal view"
+  },
+  {
+   "at": "s4",
+   "do": "bimetal",
+   "title": "Do metal, ek disc",
+   "top": "Brass: zyada phailta",
+   "bottom": "Steel: kam",
+   "from": "25°C",
+   "to": "100°C",
+   "snapAt": 0.7
+  },
+  {
+   "at": "s7",
+   "do": "particles",
+   "title": "Garmi kya hai?",
+   "from": "25°C",
+   "to": "100°C",
+   "label": "Molecules tez"
+  },
+  {
+   "at": "s8",
+   "do": "uses",
+   "title": "Kahan kahan",
+   "items": [
+    {
+     "prop": "iron",
+     "label": "Press / iron"
+    },
+    {
+     "prop": "fridge",
+     "label": "Fridge"
+    },
+    {
+     "prop": "ac",
+     "label": "Heater"
+    }
+   ]
+  },
+  {
+   "at": "s9",
+   "do": "limits",
+   "title": "Kab fail",
+   "items": [
+    {
+     "prop": "kettle",
+     "label": "Dhakkan khula",
+     "sub": "bhaap bahar"
+    },
+    {
+     "prop": "glass",
+     "label": "Kam paani",
+     "sub": "jaldi garam"
+    }
+   ]
+  },
+  {
+   "at": "s10",
+   "do": "card",
+   "lines": [
+    "Bhaap → bimetal → click",
+    "Do metal, alag phailav"
+   ],
+   "share": "Chai wale dost ko bhejo!"
+  }
+ ]
+}
