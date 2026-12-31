@@ -95,8 +95,13 @@ export function makeOverlay(g, spec, TL, th) {
   function subs(t) {
     const c = cues.find((q) => t >= q.t0 && t <= q.t1); if (!c) return;
     const k = Math.min(fade(t, c.t0, .12), 1 - fade(t, c.t1 - .12, .12)), font = `600 42px ${th.subFont || 'Inter'}`;
-    g.save(); g.globalAlpha = k; g.textAlign = 'center'; g.font = font; g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 16; g.fillStyle = '#fff';
-    const ls = wrap(g, font, c.text, 960); ls.forEach((ln, i) => g.fillText(ln, W / 2, 1772 - (ls.length - 1 - i) * 54));
+    g.save(); g.globalAlpha = k; g.textAlign = 'center'; g.font = font;
+    const ls = wrap(g, font, c.text, 960);
+    if (th.light) {   // light looks: a dark pill keeps the white subtitles readable
+      const w = Math.max(...ls.map((l) => g.measureText(l).width)) + 56, h = ls.length * 54 + 30;
+      g.fillStyle = 'rgba(18,14,10,.82)'; g.beginPath(); g.roundRect(W / 2 - w / 2, 1772 - h + 18, w, h, 26); g.fill();
+    } else { g.shadowColor = 'rgba(0,0,0,.9)'; g.shadowBlur = 16; }
+    g.fillStyle = '#fff'; ls.forEach((ln, i) => g.fillText(ln, W / 2, 1772 - (ls.length - 1 - i) * 54));
     g.restore();
   }
   return { hook, header, subs, hookEnd };

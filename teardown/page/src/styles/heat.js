@@ -3,13 +3,10 @@
 // Scenes: object · heatmap · bimetal · resistance · particles · graph · formula · uses · limits · card
 import { W, H, timeline, makeOverlay, seg, eo, ss, back, clamp, fade, fitFont, hash, drawGlyph, glyphName, sceneObject, sceneFormula, sceneList, sceneCard, sceneGraph, baseEvents, finish, num } from './common.js';
 
-const SPEC = await (await fetch('job/spec.json')).json();
-const TL = timeline(SPEC);
-const cv = document.getElementById('ov'), g = cv.getContext('2d');
-const TH = { badge: '♨ GARMI KA KHEL', ink: '#fff1e6', dim: 'rgba(255,225,200,.6)', acc: '#ff8a1f', acc2: '#ffd23f', bad: '#ff3b5c', panel: 'rgba(255,138,31,.08)',
+export const THEME = { badge: '♨ GARMI KA KHEL', ink: '#fff1e6', dim: 'rgba(255,225,200,.6)', acc: '#ff8a1f', acc2: '#ffd23f', bad: '#ff3b5c', panel: 'rgba(255,138,31,.08)',
   glow: true, head: 'Inter', mono: 'JBMono', onAcc: '#1a0800', hookKey: '#ffd23f', lw: 5 };
-const R = { x: 60, y: 330, w: 960, h: 1090 };
-const OV = makeOverlay(g, SPEC, TL, TH);
+export function make(ctx) {
+const { g, TL, SPEC } = ctx, TH = ctx.TH; const R = ctx.R;
 // ironbow thermal palette, h = 0 (cold) .. 1 (hot)
 const IRON = [[0, [8, 4, 30]], [.2, [70, 10, 120]], [.4, [180, 20, 110]], [.6, [240, 80, 30]], [.8, [255, 180, 20]], [1, [255, 250, 210]]];
 function iron(h, a = 1) { h = clamp(h); let i = 0; while (i < IRON.length - 2 && h > IRON[i + 1][0]) i++; const [h0, c0] = IRON[i], [h1, c1] = IRON[i + 1], u = (h - h0) / (h1 - h0); return `rgba(${c0.map((c, j) => Math.round(c + (c1[j] - c) * u)).join(',')},${a})`; }
@@ -87,22 +84,11 @@ function sceneParticles(sc, t) {
   if (sc.label) tag(W / 2, 1390, sc.label, TH.acc);
 }
 
-const DRAW = { object: (sc, t) => sceneObject(g, sc, t, TH, R), heatmap: sceneHeatmap, bimetal: sceneBimetal, resistance: sceneResistance, particles: sceneParticles,
-  graph: (sc, t) => sceneGraph(g, sc, t, TH, R), formula: (sc, t) => sceneFormula(g, sc, t, TH, R), uses: (sc, t) => sceneList(g, sc, t, TH, R, false),
-  limits: (sc, t) => sceneList(g, sc, t, TH, R, true), card: (sc, t) => sceneCard(g, sc, t, TH, R, SPEC) };
-const EV = baseEvents(TL);
+return {
+  DRAW: { heatmap: sceneHeatmap, bimetal: sceneBimetal, resistance: sceneResistance, particles: sceneParticles },
+  events(EV) {
 for (const sc of TL.scenes) if (sc.do === 'bimetal') { const span = Math.max(2.4, (sc.t1 - sc.t0) * .85), snapAt = clamp(+sc.snapAt || .7, .3, .95); let lo = 0, hi = span; for (let j = 0; j < 30; j++) { const m = (lo + hi) / 2; if (ss(seg(m, .3, span)) < snapAt) lo = m; else hi = m; } EV.push({ t: sc.t0 + hi, type: 'stamp' }); }
-finish(EV, TL, (t) => {
-  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0;
-  background(t);
-  const sc = TL.at(t), into = eo(seg(t, sc.t0, sc.t0 + .35)), out = 1 - fade(t, sc.t1 - .2, .2);
-  g.save(); g.globalAlpha = Math.min(into, out); g.translate(0, (1 - into) * 50);
-  (DRAW[sc.do] || sceneHeatmap)(sc, t); g.restore();
-  // heat shimmer on scene change
-  const sh = 1 - seg(t, sc.t0, sc.t0 + .3); if (sc.i && sh > 0) { g.fillStyle = `rgba(255,138,31,${.16 * sh})`; g.fillRect(0, 330, W, 1090); }
-  if (!OV.hook(t)) OV.header(t, sc);
-  OV.subs(t);
-});
-await document.fonts.ready;
-window.render(Number(new URLSearchParams(location.search).get('t') || 0));
-window.READY = true;
+  },
+  bg: background,
+};
+}

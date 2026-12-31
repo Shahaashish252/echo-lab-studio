@@ -22,6 +22,7 @@ spec = json.loads((PAGE / "job" / "spec.json").read_text(encoding="utf-8"))
 DUR, EV = ev["dur"], ev["ev"]
 LT = {l["id"]: l["t"] for l in spec["lines"]}
 STYLE = spec.get("style", "teardown")
+MOODKEY = (spec.get("look") or {}).get("music") or STYLE
 if STYLE == "teardown":
     B1, C1, C5 = LT["b1"] - .3, LT["c1"] - .55, LT["c5"] + 1.4
     OPEN = LT["a2"] - .05
@@ -112,7 +113,10 @@ else:
         "signal": dict(prog=[[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]], roots=[38, 34, 41, 36], beat=.5, inst="glock", kick=True),
         "light": dict(prog=[[53, 57, 60, 64], [50, 53, 57, 60], [46, 50, 53, 57], [48, 52, 55, 59]], roots=[41, 38, 34, 36], beat=.68, inst="vibes", kick=False),
         "motion": dict(prog=[[52, 55, 59], [48, 52, 55], [55, 59, 62], [50, 54, 57]], roots=[40, 36, 43, 38], beat=.46, inst="marimba", kick=True),
-    }.get(STYLE) or dict(prog=[CH[c] for c in prog], roots=[ROOTN[c] for c in prog], beat=BEAT, inst="marimba", kick=True)
+        "warm": dict(prog=[[48, 52, 55, 59], [53, 57, 60, 64], [45, 48, 52, 55], [50, 53, 57, 60]], roots=[36, 41, 33, 38], beat=.6, inst="marimba", kick=False),
+        "playful": dict(prog=[[55, 59, 62], [52, 55, 59], [48, 52, 55], [50, 54, 57]], roots=[43, 40, 36, 38], beat=.42, inst="glock", kick=True),
+        "mystic": dict(prog=[[50, 53, 57, 60], [46, 50, 53, 57], [43, 46, 50, 53], [45, 49, 52, 57]], roots=[38, 34, 31, 33], beat=.75, inst="vibes", kick=False),
+    }.get({"pulse": "signal", "dreamy": "light", "drive": "motion", "field": "mystic", "heat": "warm"}.get(MOODKEY, MOODKEY)) or dict(prog=[CH[c] for c in prog], roots=[ROOTN[c] for c in prog], beat=BEAT, inst="marimba", kick=True)
     bt = MOOD["beat"]; bar = bt * 4
     play = {"glock": lambda m, v: glock(m + 12, v * .7, 1.0), "vibes": lambda m, v: vibes(m + 12, v, 2.2), "marimba": lambda m, v: marimba(m + 12, v, 1.0)}[MOOD["inst"]]
     put(glock(88, .3, 2.5), 0.02)
@@ -127,7 +131,7 @@ else:
         if MOOD["kick"] and dense:
             for j in range(4): put(kick(.6 if j % 2 == 0 else .45), b + j * bt)
             for j in range(4): put(shaker(), b + j * bt + bt / 2, 1, .3)
-        if STYLE == "light": put(pad(ch, bar + .5, .07), b)
+        if MOOD["inst"] == "vibes": put(pad(ch, bar + .5, .07), b)
         b += bar; k += 1
     for x in sc_t[1:-1]: put(glock(84, .14, 1.5), x - .05, 1, .35)   # a soft mark on each scene change
     fin = MOOD["prog"][0]

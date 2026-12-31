@@ -3,14 +3,12 @@
 // Scenes: object · wave · combine · measure · threshold · formula · uses · limits · card
 import { W, H, timeline, makeOverlay, wave, crossings, seg, eo, clamp, fade, fitFont, sceneObject, sceneFormula, sceneList, sceneCard, baseEvents, finish } from './common.js';
 
-const SPEC = await (await fetch('job/spec.json')).json();
-const TL = timeline(SPEC);
-const cv = document.getElementById('ov'), g = cv.getContext('2d');
-const TH = { badge: '● SIGNAL LAB', ink: '#c8ffd9', dim: 'rgba(200,255,217,.6)', acc: '#39ff88', acc2: '#ffd23f', acc3: '#4fd8ff', bad: '#ff4d5e',
+export const THEME = { badge: '● SIGNAL LAB', ink: '#c8ffd9', dim: 'rgba(200,255,217,.6)', acc: '#39ff88', acc2: '#ffd23f', acc3: '#4fd8ff', bad: '#ff4d5e',
   panel: 'rgba(57,255,136,.07)', glow: true, head: 'Inter', mono: 'JBMono', formulaFont: 'JBMono', onAcc: '#03140a', hookKey: '#39ff88', lw: 5 };
+export function make(ctx) {
+const { g, TL, SPEC } = ctx, TH = ctx.TH;
 const CH = [TH.acc, TH.acc2, TH.acc3];
 const S = { x: 50, y: 330, w: 980, h: 1080 };   // the scope screen
-const OV = makeOverlay(g, SPEC, TL, TH);
 
 function background(t) {
   const gr = g.createRadialGradient(W / 2, H * .45, 80, W / 2, H * .5, H * .85); gr.addColorStop(0, '#0b1a12'); gr.addColorStop(1, '#020604');
@@ -101,30 +99,17 @@ function sceneThreshold(sc, t) {
   return cs.length;
 }
 
-const R = { x: S.x + 30, y: S.y + 40, w: S.w - 60, h: S.h - 80 };
-const DRAW = { object: (sc, t) => sceneObject(g, sc, t, TH, R), wave: sceneWave, combine: sceneCombine, measure: sceneMeasure, threshold: sceneThreshold,
-  formula: (sc, t) => sceneFormula(g, sc, t, TH, R), uses: (sc, t) => sceneList(g, sc, t, TH, R, false), limits: (sc, t) => sceneList(g, sc, t, TH, R, true),
-  card: (sc, t) => sceneCard(g, sc, t, TH, R, SPEC) };
-
-const EV = baseEvents(TL);
+const RS = { x: S.x + 30, y: S.y + 40, w: S.w - 60, h: S.h - 80 };
+return {
+  DRAW: { wave: sceneWave, combine: sceneCombine, measure: sceneMeasure, threshold: sceneThreshold },
+  events(EV) {
 for (const sc of TL.scenes) {   // a tick for every threshold crossing as it is drawn
   if (sc.do !== 'threshold') continue;
   const f = +sc.freq || 5, lvl = clamp((+sc.level || .6) * 2 - 1, -.9, .9), span = Math.max(2.2, (sc.t1 - sc.t0) * .8);
   for (const u of crossings(sc.shape || 'steps', f, lvl, 1)) { let lo = 0, hi = span; for (let j = 0; j < 30; j++) { const m = (lo + hi) / 2; if (eo(m / span) < u) lo = m; else hi = m; } EV.push({ t: sc.t0 + hi, type: 'tick' }); }
 }
-finish(EV, TL, (t) => {
-  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0;
-  background(t);
-  const sc = TL.at(t);
-  g.save(); g.beginPath(); g.roundRect(S.x, S.y, S.w, S.h, 20); g.clip();
-  const into = eo(seg(t, sc.t0, sc.t0 + .3)), out = 1 - fade(t, sc.t1 - .18, .18);
-  g.globalAlpha = Math.min(into, out); (DRAW[sc.do] || DRAW.wave)(sc, t); g.globalAlpha = 1;
-  // a beam flash on every scene change (the scope "retriggers")
-  const fl = 1 - seg(t, sc.t0, sc.t0 + .25); if (sc.i && fl > 0) { g.fillStyle = `rgba(57,255,136,${.18 * fl})`; g.fillRect(S.x, S.y, S.w, S.h); }
-  scanlines(); g.restore();
-  if (!OV.hook(t)) OV.header(t, sc);
-  OV.subs(t);
-});
-await document.fonts.ready;
-window.render(Number(new URLSearchParams(location.search).get('t') || 0));
-window.READY = true;
+  },
+  bg: background,
+  R: RS, after: scanlines,
+};
+}

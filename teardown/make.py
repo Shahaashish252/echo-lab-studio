@@ -228,7 +228,7 @@ STYLE_REQ = ROOT / "channel" / "style_requests.json"
 
 
 def recent_posts(n=6):
-    """The last n made videos' style, hook line and title (to vary the look and the hook)."""
+    """The last n made videos' style, look, hook line and title (to vary the look and the hook)."""
     out = []
     try:
         ups = json.loads((ROOT / "channel" / "uploads.json").read_text(encoding="utf-8"))
@@ -237,49 +237,135 @@ def recent_posts(n=6):
                 m = json.loads((ROOT / u["meta"]).read_text(encoding="utf-8"))
             except Exception:  # noqa: BLE001
                 m = {}
+            lk = m.get("look") or {}
             out.append({"topic": u.get("topic"), "style": m.get("style", "teardown"), "title": m.get("title", ""),
+                        "look": {k: lk.get(k) for k in ("background", "font", "hookFont", "transition", "palette")} if lk else m.get("style", "teardown"),
                         "hook": ((m.get("social") or {}).get("instagram") or "").split("\n")[0]})
     except Exception:  # noqa: BLE001
         pass
     return out
 
 
-DIRECTOR = """You are the art director of Echo Lab 3D, a Hindi channel of ~55 s vertical explainers about the sensors inside everyday things.
-Topic: "{topic}" (3D module available for it: {module})
+LOOK_OPTIONS = {
+    "background": "plain grid blueprint dots stars waves perspective hex rays aurora paper circuit rings stripes",
+    "font": "Inter Jost Orbitron JBMono Bangers(comic) ArchDaughter(hand-drawn) PressStart(pixel)",
+    "texture": "none scanlines grain vignette", "transition": "fade slide zoom wipe glitch flash rise",
+    "music": "pulse(synth, minor) dreamy(soft vibes) drive(energetic beat) warm(gentle mallets) playful(bouncy) mystic(slow, deep)",
+}
+
+DIRECTOR = """You are the art director of Echo Lab 3D, a Hindi channel of ~50 s vertical explainers about the sensors inside everyday things.
+Every video gets its OWN look, designed for what its topic needs. Never reuse a recent look.
+
+Topic: "{topic}" (3D sensor-board model available: {module})
 How it works (from research): {how}
 
-Pick the visual style that SHOWS this topic's core idea best. The styles we can render:
-{styles}
+STEP 1, the format:
+- "teardown" (3D exploded sensor BOARD + blueprint + isometric) only if the story is that hobby board's hardware itself AND
+  none of the last 2 videos was teardown (recent: {recent_styles}).
+- otherwise "compose": a 2D motion-graphics film you design below.
 
-The last videos used these styles (newest last): {recent}
-Variety matters: do not pick the same style as the last video unless it is clearly the only good fit.
-If none of the styles shows the core idea well, say what visual style the topic would really need (one line, concrete) in "missing".
+STEP 2 (compose), pick 3-6 scene types that SHOW this topic's mechanism, from the scene library:
+{library}
+(object, formula, uses, limits, card are always available.)
+If the topic needs an animation the library does not have (e.g. fluid flowing through a valve), still pick the closest scenes,
+and describe the missing animation in one concrete line in "missing".
 
-Reply with ONLY JSON: {{"style": "one of {names}", "fit": 1-10 how well it shows the idea, "why": "one sentence", "missing": "empty, or the style this topic really needs"}}"""
+STEP 3 (compose), design the LOOK for this topic (its mood, its world: e.g. kitchen warmth, factory steel, hospital clean, night sky):
+- palette: bg1 (centre), bg2 (edge), ink (text), acc (main accent), acc2 (second accent): hex colours, strong contrast
+  (dark OR light backgrounds are both fine)
+- background: one of {bgs}
+- font (titles/labels), hookFont (first-second hook): {fonts}
+- texture: {textures}; transition: {transitions}; music: {music}
+- badge: on-screen series label for this video, max 22 chars, a symbol + Hinglish (e.g. "☕ KETTLE KA RAAZ")
+The look must be clearly different from these recent looks: {recent_looks}
+Do NOT use these backgrounds (used recently): {ban_bg}. Do NOT use these fonts (used recently): {ban_font}.
+Inspiration for this one (adapt it to the topic, or beat it): {mood}
+
+Reply with ONLY JSON:
+{{"mode": "teardown" | "compose", "why": "one sentence", "scenes": ["scene types"], "missing": "empty or the missing animation",
+ "look": {{"badge": "..", "palette": {{"bg1": "#..", "bg2": "#..", "ink": "#..", "acc": "#..", "acc2": "#.."}}, "background": "..", "gradient": "radial|linear",
+          "font": "..", "hookFont": "..", "texture": "..", "transition": "..", "music": "..", "glow": true|false}}}}"""
+
+
+def scene_library():
+    """Every scene type the 2D runner can draw, with its one-line doc (parsed from the per-module scene documents)."""
+    lib, notes = {}, []
+    rename = {("light", "graph"): "detector", ("motion", "graph"): "hudgraph"}
+    for mod, doc in SCENES.items():
+        cur = None
+        for ln in doc.split("\n")[1:]:
+            m = re.match(r"^ (\w+)\s+\{", ln)
+            if m:
+                name = rename.get((mod, m.group(1)), m.group(1))
+                cur = name
+                lib.setdefault(name, f"({mod}) " + ln.strip().replace(m.group(1), name, 1))
+            elif ln.startswith("  ") and cur:
+                if not lib[cur].endswith(ln.strip()):
+                    lib[cur] += " " + ln.strip()
+            elif ln.strip() and not ln.startswith("  "):
+                notes.append(ln.strip())
+    return lib, sorted(set(notes))
+
+
+def scenes_for(names):
+    lib, notes = scene_library()
+    keep = [n for n in names if n in lib] + [n for n in ("object", "formula", "uses", "limits", "card") if n not in names]
+    return "SCENE TYPES you can use:\n" + "\n".join(" " + lib[n].split(") ", 1)[1] for n in keep) + "\n" + "\n".join(" " + x for x in notes)
+
+
+def log_missing(topic, need, used):
+    reqs = []
+    try:
+        reqs = json.loads(STYLE_REQ.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        pass
+    reqs.append({"date": time.strftime("%Y-%m-%d"), "topic": topic, "need": need, "used": used})
+    STYLE_REQ.write_text(json.dumps(reqs[-50:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"  NEW ANIMATION NEEDED: {need} (logged to channel/style_requests.json)")
+
+
+MOODS = ["neon night market", "clean hospital white and teal", "retro 80s arcade", "warm Indian kitchen at dawn", "steel factory floor",
+         "deep ocean blue", "chalkboard classroom", "comic book pop art", "sunset gradient poster", "space mission control",
+         "minimal Swiss poster, one bold colour", "monsoon rain grey and green", "Diwali gold and deep purple", "lab notebook sketch",
+         "cyberpunk magenta and cyan", "vintage engineering manual", "candy pastel toy box", "desert sand and terracotta",
+         "black and gold luxury", "matrix green terminal", "ice and frost", "jungle green and orange", "newspaper print black and red"]
 
 
 def choose_style(topic, kind, res):
+    """The art director designs this video's look and picks its scene types. Returns {"style", "look", "scenes"}."""
     import manager
-    recent = [p["style"] for p in recent_posts(4)]
-    prompt = DIRECTOR.format(topic=topic, module=MODULES.get(kind, "none (generic board)"), how=res.get("how_it_works", "")[:900],
-                             styles="\n".join(f"- {k}: {v}" for k, v in STYLES.items()), recent=recent or "none", names=" | ".join(STYLES))
+    lib, _ = scene_library()
+    rec = recent_posts(5)
+    import random
+    rnd = random.Random(f"{topic}{time.strftime('%Y%m%d')}")
+    looks = [p["look"] for p in rec if isinstance(p["look"], dict)]
+    ban_bg = sorted({lk.get("background") for lk in looks if lk.get("background")})
+    ban_font = sorted({f for lk in looks[-3:] for f in (lk.get("font"), lk.get("hookFont")) if f})
+    prompt = DIRECTOR.format(ban_bg=ban_bg or "none", ban_font=ban_font or "none", mood=rnd.choice(MOODS),topic=topic, module=MODULES.get(kind, "none"), how=res.get("how_it_works", "")[:900],
+                             recent_styles=[p["style"] for p in rec[-2:]] or "none",
+                             library="\n".join(f" {n}: {d.split(') ', 1)[1][:170]}" for n, d in lib.items() if n not in ("object", "formula", "uses", "limits", "card")),
+                             bgs=LOOK_OPTIONS["background"], fonts=LOOK_OPTIONS["font"], textures=LOOK_OPTIONS["texture"],
+                             transitions=LOOK_OPTIONS["transition"], music=LOOK_OPTIONS["music"],
+                             recent_looks=json.dumps([p["look"] for p in rec], ensure_ascii=False))
     try:
         d = manager.ai_json(prompt, model="sonnet")
-        st = d.get("style") if d.get("style") in STYLES else "teardown"
     except Exception as e:  # noqa: BLE001
-        print(f"  style director failed ({e}); using teardown")
-        return "teardown"
-    print(f"  style: {st} (fit {d.get('fit')}) - {d.get('why', '')}")
-    if d.get("missing") and int(d.get("fit") or 10) < 7:   # a style we don't have yet: log it so it gets researched and built
-        reqs = []
-        try:
-            reqs = json.loads(STYLE_REQ.read_text(encoding="utf-8"))
-        except Exception:  # noqa: BLE001
-            pass
-        reqs.append({"date": time.strftime("%Y-%m-%d"), "topic": topic, "need": d["missing"], "used": st, "fit": d.get("fit")})
-        STYLE_REQ.write_text(json.dumps(reqs[-50:], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-        print(f"  NEW STYLE NEEDED: {d['missing']} (logged to channel/style_requests.json)")
-    return st
+        print(f"  art director failed ({e}); using teardown")
+        return {"style": "teardown"}
+    if d.get("mode") == "teardown" and "teardown" not in [p["style"] for p in rec[-2:]]:
+        print(f"  director: teardown - {d.get('why', '')}")
+        return {"style": "teardown"}
+    look = d.get("look") or {}
+    allowed = [b for b in LOOK_OPTIONS["background"].split() if b not in ban_bg]
+    if look.get("background") in ban_bg and allowed:   # enforce variety even if the model ignores it
+        look["background"] = rnd.choice(allowed)
+    scenes = [x for x in d.get("scenes", []) if x in lib][:6] or ["graph"]
+    if "change" in scenes and "setup" not in scenes:
+        scenes.insert(scenes.index("change"), "setup")
+    print(f"  director: compose - {d.get('why', '')}\n  look: {json.dumps(look, ensure_ascii=False)}\n  scenes: {scenes}")
+    if d.get("missing"):
+        log_missing(topic, d["missing"], scenes)
+    return {"style": "compose", "look": look, "scenes": scenes}
 
 
 HOOKS = """HOOK TYPES (pick the one that fits this topic best, and NOT the type the recent hooks below used):
@@ -408,7 +494,7 @@ def scene_texts(spec):
     return out
 
 
-def write_spec2d(topic, kind, lang, res, style):
+def write_spec2d(topic, kind, lang, res, style, pick=None):
     import manager
     sys.path.insert(0, str(HERE))
     hindi = lang == "hi"
@@ -418,13 +504,15 @@ def write_spec2d(topic, kind, lang, res, style):
     except Exception:  # noqa: BLE001
         pass
     glyphs = re.findall(r"'(\w+)'", (PAGE / "src" / "styles" / "glyphs.js").read_text(encoding="utf-8").split("];")[0])
-    prompt = PROMPT2D.format(topic=topic, style_desc=STYLES[style], scenes=SCENES[style], glyphs=" ".join(glyphs),
+    doc = scenes_for(pick["scenes"]) if style == "compose" else SCENES[style]
+    desc = (f"designed for this video: {json.dumps(pick.get('look', {}), ensure_ascii=False)}" if style == "compose" else STYLES[style])
+    prompt = PROMPT2D.format(topic=topic, style_desc=desc, scenes=doc, glyphs=" ".join(glyphs),
                              hooks=HOOKS.format(recent=json.dumps([p["hook"] for p in recent_posts(5)], ensure_ascii=False)),
                              insights=json.dumps({k: ins.get(k) for k in ("winningPattern", "doMore", "stopDoing")}, ensure_ascii=False),
                              research=json.dumps(res, ensure_ascii=False, indent=1),
                              say_rule=("natural spoken Hindi in Devanagari; English tech words as pronounced in Devanagari; letter abbreviations spelled letter by letter with spaces (LDR = एल डी आर, LED = एल ई डी); numbers as words" if hindi else "spoken English, numbers as words"),
                              sub_rule=("the same line in Roman Hinglish, numbers as digits, max 44 chars" if hindi else "the same line, numbers as digits, max 44 chars"))
-    known = {"object", "card", "formula", "uses", "limits"} | set(re.findall(r"^ (\w+)\s+\{", SCENES[style], re.M))
+    known = {"object", "card", "formula", "uses", "limits"} | set(re.findall(r"^ (\w+)\s+\{", doc, re.M))
     for attempt in range(3):
         try:
             d = manager.ai_json(prompt, model="sonnet")
@@ -436,6 +524,8 @@ def write_spec2d(topic, kind, lang, res, style):
                 print(f"  spec attempt {attempt + 1}: bad shape ({len(ids)} lines, scenes {[x.get('do') for x in sc]})")
                 continue
             d["style"] = style
+            if style == "compose":
+                d["look"] = pick.get("look", {})
             bad = unsourced_numbers(d, res, topic)
             if not bad or attempt == 2:
                 if bad:
@@ -591,9 +681,11 @@ def main():
     else:
         res = research(topic, kind)
         (JOB / "research.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-        style = get("--style") or os.environ.get("TD3_STYLE") or choose_style(topic, kind, res)
-        step(f"storyboard (script from the research, style: {style})")
-        spec = write_spec2d(topic, kind, lang, res, style) if style != "teardown" else write_spec(topic, kind, lang, res)
+        forced = get("--style") or os.environ.get("TD3_STYLE")
+        pick = {"style": forced} if forced else choose_style(topic, kind, res)
+        style = pick["style"]
+        step(f"storyboard (script from the research, {'look: ' + pick['look'].get('badge', '') if style == 'compose' else 'style: ' + style})")
+        spec = write_spec2d(topic, kind, lang, res, style, pick) if style != "teardown" else write_spec(topic, kind, lang, res)
     spec.setdefault("style", "teardown")
     two_d = spec["style"] != "teardown"
     if two_d and parts:
@@ -649,7 +741,7 @@ def main():
     meta = {"file": f"out/auto/{name}.mp4", "title": (yt.get("title") or spec.get("title") or topic)[:100],
             "description": desc[:4900], "sources": srcs, "tags": yt.get("tags") or [topic], "categoryId": "28", "language": lang, "privacy": "private",
             "playlist": {"title": "Sensor Ki Kahani: Shorts", "description": "Quick animated explainers."},
-            "coverMs": 9000, "thumbText": spec["lines"][0]["sub"], "format": "teardown3", "style": spec["style"], "captions": f"out/auto/{name}.srt",
+            "coverMs": 9000, "thumbText": spec["lines"][0]["sub"], "format": "teardown3", "style": spec["style"], **({"look": spec["look"]} if spec.get("look") else {}), "captions": f"out/auto/{name}.srt",
             **({"social": spec["social"]} if spec.get("social") else {})}
     mp = ROOT / "channel" / "videos" / f"td3-{name}.json"
     mp.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

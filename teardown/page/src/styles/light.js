@@ -4,13 +4,10 @@
 // Scenes: object · setup · change · graph · spectrum · formula · uses · limits · card
 import { W, H, timeline, makeOverlay, wave, seg, eo, ss, clamp, fade, fitFont, hash, sceneObject, sceneFormula, sceneList, sceneCard, baseEvents, finish } from './common.js';
 
-const SPEC = await (await fetch('job/spec.json')).json();
-const TL = timeline(SPEC);
-const cv = document.getElementById('ov'), g = cv.getContext('2d');
-const TH = { badge: '✦ ROSHNI KA RAASTA', ink: '#ecebff', dim: 'rgba(236,235,255,.6)', acc: '#ffb347', acc2: '#7fd4ff', bad: '#ff5a6a', panel: 'rgba(255,255,255,.06)',
+export const THEME = { badge: '✦ ROSHNI KA RAASTA', ink: '#ecebff', dim: 'rgba(236,235,255,.6)', acc: '#ffb347', acc2: '#7fd4ff', bad: '#ff5a6a', panel: 'rgba(255,255,255,.06)',
   glow: true, head: 'Inter', mono: 'JBMono', onAcc: '#1a0f00', hookKey: '#ffb347', lw: 5 };
-const R = { x: 60, y: 330, w: 960, h: 1090 };
-const OV = makeOverlay(g, SPEC, TL, TH);
+export function make(ctx) {
+const { g, TL, SPEC } = ctx, TH = ctx.TH; const R = ctx.R;
 const BEAM = { red: '#ff3b3b', ir: '#ff4fd8', green: '#3dff7a', laser: '#ff2020', white: '#fff3cf', blue: '#4f8bff', uv: '#b06bff', yellow: '#ffd23f' };
 const MED = { paper: [.92, '#f4f1e8'], white: [.9, '#f4f1e8'], black: [.08, '#1a1a1f'], barcode: [.5, '#f4f1e8'], skin: [.45, '#e8a48a'], finger: [.35, '#e8a48a'],
   water: [.8, '#6fb6ff'], dirty: [.3, '#8a7a4a'], smoke: [.4, '#9a9aa8'], air: [1, 'rgba(0,0,0,0)'], none: [.04, 'rgba(0,0,0,0)'], glass: [.9, '#bfe9ff'], hand: [.6, '#e8a48a'], object: [.7, '#9aa4b8'] };
@@ -138,22 +135,11 @@ function sceneSpectrum(sc, t) {
 }
 const back2 = (x) => { x = clamp(x) - 1; return 1 + x * x * (2.8 * x + 1.8); };
 
-const DRAW = { object: (sc, t) => sceneObject(g, sc, t, TH, R), setup: drawBench, change: drawBench, graph: sceneGraph, spectrum: sceneSpectrum,
-  formula: (sc, t) => sceneFormula(g, sc, t, TH, R), uses: (sc, t) => sceneList(g, sc, t, TH, R, false), limits: (sc, t) => sceneList(g, sc, t, TH, R, true),
-  card: (sc, t) => sceneCard(g, sc, t, TH, R, SPEC) };
-const EV = baseEvents(TL);
+return {
+  DRAW: { setup: drawBench, change: drawBench, detector: sceneGraph, spectrum: sceneSpectrum },
+  events(EV) {
 for (const sc of TL.scenes) if (sc.do === 'setup') EV.push({ t: sc.t0 + .5, type: 'zip' }); else if (sc.do === 'change') EV.push({ t: sc.t0 + .2, type: 'ping' });
-finish(EV, TL, (t) => {
-  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0;
-  background(t);
-  const sc = TL.at(t), into = eo(seg(t, sc.t0, sc.t0 + .35)), out = 1 - fade(t, sc.t1 - .2, .2);
-  const keep = ['setup', 'change'].includes(sc.do) && TL.scenes[sc.i + 1] && TL.scenes[sc.i + 1].do === 'change';
-  const keepIn = sc.do === 'change';
-  g.save(); g.globalAlpha = Math.min(keepIn ? 1 : into, keep ? 1 : out); if (!keepIn) g.translate(0, (1 - into) * 40);
-  (DRAW[sc.do] || drawBench)(sc, t); g.restore();
-  if (!OV.hook(t)) OV.header(t, sc);
-  OV.subs(t);
-});
-await document.fonts.ready;
-window.render(Number(new URLSearchParams(location.search).get('t') || 0));
-window.READY = true;
+  },
+  bg: background,
+};
+}

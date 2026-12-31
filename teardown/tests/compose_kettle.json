@@ -1,0 +1,218 @@
+{
+ "title": "Kettle Auto Switch-Off",
+ "hook": "Kettle *khud* band kaise?",
+ "lines": [
+  {
+   "id": "s1",
+   "t": 0.35,
+   "d": 2.809,
+   "sub": "Ubalte hi kettle khud band kaise hoti hai?"
+  },
+  {
+   "id": "s2",
+   "t": 3.429,
+   "d": 2.816,
+   "sub": "Koi chip nahi, bas dhatu ki patti hai."
+  },
+  {
+   "id": "s3",
+   "t": 6.815,
+   "d": 2.104,
+   "sub": "Patti tak bhaap ek pipe se aati hai."
+  },
+  {
+   "id": "s4",
+   "t": 9.489,
+   "d": 2.166,
+   "sub": "Patti mein do dhatu jude hote hain."
+  },
+  {
+   "id": "s5",
+   "t": 11.925,
+   "d": 2.66,
+   "sub": "Garam hone par dono alag-alag failti hain."
+  },
+  {
+   "id": "s6",
+   "t": 14.855,
+   "d": 2.3,
+   "sub": "Isliye patti ek taraf mud jaati hai."
+  },
+  {
+   "id": "s7",
+   "t": 17.425,
+   "d": 2.697,
+   "sub": "Paani nahi, bhaap patti ko garam karti hai."
+  },
+  {
+   "id": "s8",
+   "t": 20.692,
+   "d": 3.112,
+   "sub": "Patti plunger dabati, spring switch kholti."
+  },
+  {
+   "id": "s9",
+   "t": 24.074,
+   "d": 2.741,
+   "sub": "13 A tak ka current zero ho jaata hai."
+  },
+  {
+   "id": "s10",
+   "t": 27.085,
+   "d": 2.22,
+   "sub": "Heater paani sukhne se bach jaata hai."
+  },
+  {
+   "id": "s11",
+   "t": 29.875,
+   "d": 2.041,
+   "sub": "Ubalne se pehle bhaap kam banti hai."
+  },
+  {
+   "id": "s12",
+   "t": 32.186,
+   "d": 2.889,
+   "sub": "Isliye 100 °C se kaafi pehle kat jaati hai."
+  },
+  {
+   "id": "s13",
+   "t": 35.645,
+   "d": 2.807,
+   "sub": "Khaali kettle ke liye alag dry sensor hai."
+  },
+  {
+   "id": "s14",
+   "t": 38.722,
+   "d": 2.212,
+   "sub": "Phir bhi khaali kettle on mat karo."
+  },
+  {
+   "id": "s15",
+   "t": 41.504,
+   "d": 2.089,
+   "sub": "Dost ko bhejo aur save karo."
+  }
+ ],
+ "scenes": [
+  {
+   "at": "s1",
+   "do": "object",
+   "title": "Kettle khud band?",
+   "glyph": "kettle",
+   "spot": "Bimetal patti",
+   "label": "Electric kettle"
+  },
+  {
+   "at": "s3",
+   "do": "heatmap",
+   "title": "Bhaap ka raasta",
+   "glyph": "kettle",
+   "hot": [
+    0.7,
+    0.2
+   ],
+   "from": "",
+   "to": "",
+   "label": "Bhaap patti tak jaati"
+  },
+  {
+   "at": "s4",
+   "do": "bimetal",
+   "title": "Do dhatu, alag phailav",
+   "top": "Zyada failne wali",
+   "bottom": "Kam failne wali",
+   "from": "",
+   "to": "",
+   "snapAt": 0.85,
+   "label": "Garmi se patti mudti hai"
+  },
+  {
+   "at": "s8",
+   "do": "graph",
+   "title": "Current seedha zero",
+   "shape": "drop",
+   "freq": 1,
+   "label": "Current: chalu se zero",
+   "yLabel": "Current"
+  },
+  {
+   "at": "s11",
+   "do": "formula",
+   "title": "Trip 100 se pehle",
+   "text": "Trip: 100 °C se pehle",
+   "sub": "Kam bhaap, isliye switch pehle hi khulta hai"
+  },
+  {
+   "at": "s13",
+   "do": "limits",
+   "title": "Khaali kettle se bacho",
+   "items": [
+    {
+     "prop": "kettle",
+     "label": "Dry sensor alag",
+     "sub": "Boil-dry protection"
+    },
+    {
+     "prop": "flame",
+     "label": "Khaali kettle",
+     "sub": "Reset chahiye"
+    }
+   ]
+  },
+  {
+   "at": "s15",
+   "do": "card",
+   "title": "Save karo!",
+   "lines": [
+    "Bhaap se patti mudti hai",
+    "Spring switch kholta hai",
+    "Khaali kettle on mat karo"
+   ],
+   "share": "Kettle wale dost ko bhejo"
+  }
+ ],
+ "youtube": {
+  "title": "Kettle ubalte hi khud band kaise ho jaati hai?",
+  "description": "Kettle paani ubalte hi click karke band ho jaati hai, par kaise?\nNa chip, na sensor board. Bas ek dhatu ki patti!\n☕ Bhaap ek pipe se patti tak pahunchti hai\n🔥 Do dhatu alag-alag failti hain, patti mud jaati hai\n⚡ Spring switch khol deta hai, current zero\n🚫 Khaali kettle kabhi on mat karo\nEcho Lab 3D ko subscribe karo, har video mein ek chhupa trick!\n#shorts #kettle #bimetal #thermostat #sciencehindi #electronics #echolab3d #howitworks",
+  "tags": [
+   "kettle auto off kaise hota hai",
+   "electric kettle kaise kaam karti hai",
+   "bimetal strip kya hai",
+   "bimetallic strip hindi",
+   "kettle automatic switch off",
+   "thermostat kaise kaam karta hai",
+   "kettle steam sensor",
+   "boil dry protection",
+   "kettle ka science",
+   "bimetal thermostat",
+   "how kettle turns off",
+   "echo lab 3d",
+   "electronics explained in hindi",
+   "science shorts hindi"
+  ]
+ },
+ "social": {
+  "instagram": "Paani ubalte hi kettle khud band kaise hoti hai? ☕\nKoi chip nahi, bas dhatu ki patti.\nPaani nahi, bhaap use garam karti hai.\nPatti mudti hai aur spring switch khol deta hai.\nSHARE: Ye us dost ko bhejo jo roz chai banata hai!\nSAVE karo, kabhi kaam aayega.\nAapki kettle kitni baar click karke band hui? Comment karo!\n#kettle #bimetal #echolab3d #sciencehindi #howitworks",
+  "tiktok": "Kettle khud band kaise hoti hai? ☕ Bhaap se mudti dhatu ki patti! #kettle #bimetal #echolab3d #sciencehindi #howitworks"
+ },
+ "style": "compose",
+ "kind": "generic",
+ "look": {
+  "badge": "✎ KETTLE KA RAAZ",
+  "palette": {
+   "bg1": "#f3ead8",
+   "bg2": "#e2d4b8",
+   "ink": "#2a1f14",
+   "acc": "#d2531c",
+   "acc2": "#1d5fd1",
+   "bad": "#c0283c"
+  },
+  "background": "paper",
+  "gradient": "linear",
+  "font": "ArchDaughter",
+  "hookFont": "Bangers",
+  "texture": "grain",
+  "transition": "wipe",
+  "glow": false
+ }
+}

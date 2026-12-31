@@ -3,13 +3,10 @@
 // Scenes: object · move · inside · graph · formula · uses · limits · card
 import { W, H, timeline, makeOverlay, wave, crossings, seg, eo, ss, clamp, fade, fitFont, hash, vnoise, drawGlyph, glyphName, sceneObject, sceneFormula, sceneList, sceneCard, baseEvents, finish } from './common.js';
 
-const SPEC = await (await fetch('job/spec.json')).json();
-const TL = timeline(SPEC);
-const cv = document.getElementById('ov'), g = cv.getContext('2d');
-const TH = { badge: '◢ PHYSICS MODE', ink: '#e6fbff', dim: 'rgba(160,230,255,.6)', acc: '#5fe6ff', acc2: '#ff9a3c', bad: '#ff4d6a', panel: 'rgba(95,230,255,.07)',
+export const THEME = { badge: '◢ PHYSICS MODE', ink: '#e6fbff', dim: 'rgba(160,230,255,.6)', acc: '#5fe6ff', acc2: '#ff9a3c', bad: '#ff4d6a', panel: 'rgba(95,230,255,.07)',
   glow: true, head: 'Inter', mono: 'Orbitron', formulaFont: 'JBMono', titleWeight: 800, onAcc: '#00141a', hookKey: '#ff9a3c', lw: 5 };
-const R = { x: 60, y: 330, w: 960, h: 1090 };
-const OV = makeOverlay(g, SPEC, TL, TH);
+export function make(ctx) {
+const { g, TL, SPEC } = ctx, TH = ctx.TH; const R = ctx.R;
 const D2R = Math.PI / 180;
 
 function background(t) {
@@ -116,26 +113,15 @@ function sceneGraph(sc, t) {
   if (n != null) readout(sc.counter || 'COUNT', n, '');
 }
 
-const DRAW = { object: (sc, t) => sceneObject(g, sc, t, TH, R), move: sceneMove, inside: sceneInside, graph: sceneGraph,
-  formula: (sc, t) => sceneFormula(g, sc, t, TH, R), uses: (sc, t) => sceneList(g, sc, t, TH, R, false), limits: (sc, t) => sceneList(g, sc, t, TH, R, true),
-  card: (sc, t) => sceneCard(g, sc, t, TH, R, SPEC) };
-const EV = baseEvents(TL);
+return {
+  DRAW: { move: sceneMove, inside: sceneInside, hudgraph: sceneGraph },
+  events(EV) {
 for (const sc of TL.scenes) {
   if (sc.do === 'move') EV.push({ t: sc.t0 + .3, type: 'lift' });
   if (sc.do === 'inside') EV.push({ t: sc.t0 + .1, type: 'dive' }, { t: sc.t0 + .6, type: 'buzz', d: Math.min(2.5, sc.t1 - sc.t0 - .8) });
-  if (sc.do === 'graph' && sc.level != null) { const f = +sc.freq || 3, sp = Math.max(2, (sc.t1 - sc.t0) * .8); for (const u of crossings(sc.shape || 'tilt', f, clamp(+sc.level * 2 - 1, -.9, .9), 1)) { let lo = 0, hi = sp; for (let j = 0; j < 30; j++) { const m = (lo + hi) / 2; if (eo(m / sp) < u) lo = m; else hi = m; } EV.push({ t: sc.t0 + .1 + hi, type: 'tick' }); } }
+  if (sc.do === 'hudgraph' && sc.level != null) { const f = +sc.freq || 3, sp = Math.max(2, (sc.t1 - sc.t0) * .8); for (const u of crossings(sc.shape || 'tilt', f, clamp(+sc.level * 2 - 1, -.9, .9), 1)) { let lo = 0, hi = sp; for (let j = 0; j < 30; j++) { const m = (lo + hi) / 2; if (eo(m / sp) < u) lo = m; else hi = m; } EV.push({ t: sc.t0 + .1 + hi, type: 'tick' }); } }
 }
-finish(EV, TL, (t) => {
-  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0;
-  background(t);
-  const sc = TL.at(t), into = eo(seg(t, sc.t0, sc.t0 + .3)), out = 1 - fade(t, sc.t1 - .2, .2);
-  g.save(); g.globalAlpha = Math.min(into, out); g.translate((1 - into) * -60, 0);
-  (DRAW[sc.do] || sceneMove)(sc, t); g.restore();
-  // glitch bar on scene change
-  const gl = 1 - seg(t, sc.t0, sc.t0 + .2); if (sc.i && gl > 0) { g.fillStyle = `rgba(95,230,255,${.25 * gl})`; for (let i = 0; i < 6; i++) g.fillRect(0, hash(i + Math.floor(t * 30)) * H, W, 6 + hash(i + 3) * 30); }
-  if (!OV.hook(t)) OV.header(t, sc);
-  OV.subs(t);
-});
-await document.fonts.ready;
-window.render(Number(new URLSearchParams(location.search).get('t') || 0));
-window.READY = true;
+  },
+  bg: background,
+};
+}

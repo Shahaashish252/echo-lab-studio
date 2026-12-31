@@ -4,13 +4,10 @@
 // Scenes: object · coil · induce · magnet · gate · graph · formula · uses · limits · card
 import { W, H, timeline, makeOverlay, seg, eo, ss, clamp, fade, fitFont, hash, drawGlyph, glyphName, sceneObject, sceneFormula, sceneList, sceneCard, sceneGraph, baseEvents, finish } from './common.js';
 
-const SPEC = await (await fetch('job/spec.json')).json();
-const TL = timeline(SPEC);
-const cv = document.getElementById('ov'), g = cv.getContext('2d');
-const TH = { badge: '⟲ CHUMBAK KI DUNIYA', ink: '#eef0ff', dim: 'rgba(200,205,255,.6)', acc: '#b98cff', acc2: '#3df5c8', bad: '#ff5470', panel: 'rgba(185,140,255,.08)',
+export const THEME = { badge: '⟲ CHUMBAK KI DUNIYA', ink: '#eef0ff', dim: 'rgba(200,205,255,.6)', acc: '#b98cff', acc2: '#3df5c8', bad: '#ff5470', panel: 'rgba(185,140,255,.08)',
   glow: true, head: 'Inter', mono: 'JBMono', onAcc: '#120428', hookKey: '#3df5c8', lw: 5 };
-const R = { x: 60, y: 330, w: 960, h: 1090 };
-const OV = makeOverlay(g, SPEC, TL, TH);
+export function make(ctx) {
+const { g, TL, SPEC } = ctx, TH = ctx.TH; const R = ctx.R;
 const FL = '#9d7bff', CUR = '#3df5c8', HOT = '#ff6a2a';
 
 function background(t) {
@@ -119,24 +116,15 @@ function sceneGate(sc, t) {
   if (sc.label) tag(W / 2, 1360, sc.label, TH.acc);
 }
 
-const DRAW = { object: (sc, t) => sceneObject(g, sc, t, TH, R), coil: sceneCoil, induce: sceneInduce, magnet: sceneMagnet, gate: sceneGate, graph: (sc, t) => sceneGraph(g, sc, t, TH, R),
-  formula: (sc, t) => sceneFormula(g, sc, t, TH, R), uses: (sc, t) => sceneList(g, sc, t, TH, R, false), limits: (sc, t) => sceneList(g, sc, t, TH, R, true),
-  card: (sc, t) => sceneCard(g, sc, t, TH, R, SPEC) };
-const EV = baseEvents(TL);
+return {
+  DRAW: { coil: sceneCoil, induce: sceneInduce, magnet: sceneMagnet, gate: sceneGate },
+  events(EV) {
 for (const sc of TL.scenes) {
   if (sc.do === 'coil' || sc.do === 'induce') EV.push({ t: sc.t0 + .3, type: 'buzz', d: Math.min(3, sc.t1 - sc.t0 - .5) });
   if (sc.do === 'induce') EV.push({ t: sc.t0 + 1.0, type: 'ping' });
   if (sc.do === 'gate') EV.push({ t: sc.t0 + .8 + ((W / 2 - 300 + 100) / (W + 200)) * ((sc.t1 - sc.t0) - 1.1), type: 'echoIn' });
 }
-finish(EV, TL, (t) => {
-  g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0;
-  background(t);
-  const sc = TL.at(t), into = eo(seg(t, sc.t0, sc.t0 + .35)), out = 1 - fade(t, sc.t1 - .2, .2);
-  g.save(); g.globalAlpha = Math.min(into, out); const z = .94 + .06 * into; g.translate(W / 2, 880); g.scale(z, z); g.translate(-W / 2, -880);
-  (DRAW[sc.do] || sceneCoil)(sc, t); g.restore();
-  if (!OV.hook(t)) OV.header(t, sc);
-  OV.subs(t);
-});
-await document.fonts.ready;
-window.render(Number(new URLSearchParams(location.search).get('t') || 0));
-window.READY = true;
+  },
+  bg: background,
+};
+}
