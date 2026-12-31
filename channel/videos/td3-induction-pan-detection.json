@@ -1,0 +1,41 @@
+{
+  "file": "out/auto/induction-pan-detection.mp4",
+  "title": "Cooktop ko bartan ka pata kaise chalta hai? 🍳 #shorts",
+  "description": "Induction ko kaise pata ki bartan rakha hai?\nKuch designs coil ko ping karke ringing ginte hain.\n🍳 Bartan ringing ki energy kheenchta hai\n⚡ Patent example: 16 pulses khaali, 7 bartan ke saath\n🧲 Bartan ke tale par magnet test karo\n🔍 3D metal detector module sirf samjhane ki misaal hai\nAise aur teardown ke liye Echo Lab 3D subscribe karo!\n#shorts #induction #electronics #howitworks #science #arduino #hindi #EchoLab3D\n\nSources:\nhttps://en.wikipedia.org/wiki/Induction_cooking\nhttps://patents.google.com/patent/CN2697496Y/en\nhttps://trea.com/information/induction-heating-device-and-method-for-sensing-a-cooking-vessel-on-an-induction/patentgrant/3d60d0c4-e48d-4912-93d7-443fd5993d33\nhttps://products.geappliances.com/appliance/gea-support-search-content?contentId=34462",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Induction_cooking",
+    "https://patents.google.com/patent/CN2697496Y/en",
+    "https://trea.com/information/induction-heating-device-and-method-for-sensing-a-cooking-vessel-on-an-induction/patentgrant/3d60d0c4-e48d-4912-93d7-443fd5993d33",
+    "https://products.geappliances.com/appliance/gea-support-search-content?contentId=34462",
+    "https://protosupplies.com/product/metal-detector-module/",
+    "https://en.wikipedia.org/wiki/Inductive_sensor"
+  ],
+  "tags": [
+    "induction cooktop kaise kaam karta hai",
+    "induction bartan kaise pehchanta hai",
+    "induction pan detection",
+    "induction cooktop working in hindi",
+    "induction par bartan detect nahi ho raha",
+    "eddy current in hindi",
+    "metal detector module",
+    "metal detector coil working",
+    "induction heating explained hindi",
+    "electronics for students hindi",
+    "how induction detects pan"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Induction ko kaise pata bartan hai ya nahi?",
+  "format": "teardown3",
+  "captions": "out/auto/induction-pan-detection.srt",
+  "social": {
+    "instagram": "Induction bartan ko tolta nahi, kuch designs uski coil ki ringing ginte hain 🍳\nBartan energy leta hai, toh ringing jaldi khatam.\nPatent example: khaali 16 pulses, bartan par 7.\nBartan kharidne se pehle tale par magnet test karo 🧲\nYe ghar ke us chef ko bhejo jo roz induction chalata hai 👩‍🍳\nSave karo, agli baar bartan detect na ho toh kaam aayega.\nTumhare induction par kaunsa bartan fail hua?\n#induction #electronics #howitworks #sciencehindi #echolab3d",
+    "tiktok": "Induction ko kaise pata bartan rakha hai? 🍳 #induction #electronics #howitworks #sciencehindi #echolab3d"
+  }
+}

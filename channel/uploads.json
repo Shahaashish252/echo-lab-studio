@@ -1386,5 +1386,14 @@
     "topic": "Cycle speedometer with Hall sensor",
     "job": "20261230-224339",
     "postAt": "2027-01-01T22:00"
+  },
+  {
+    "id": "a1zyo8SSjMA",
+    "meta": "channel/videos/td3-induction-pan-detection.json",
+    "date": "2026-12-31",
+    "status": "approved",
+    "topic": "Induction cooktop bartan kaise pehchanta hai",
+    "job": "20261231-225638",
+    "postAt": "2027-01-02T22:00"
   }
 ]

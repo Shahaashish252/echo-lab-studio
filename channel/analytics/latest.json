@@ -1,9 +1,18 @@
 {
-  "updated": "31 Dec 2026, 15:31",
+  "updated": "31 Dec 2026, 23:15",
   "youtube": {
     "subs": 12,
-    "views": 6068,
+    "views": 6072,
     "videos": [
+      {
+        "title": "Barcode scanner ki light laal kyun hoti hai? 🛒 #shorts",
+        "id": "VSCKiL-7rwk",
+        "status": "public",
+        "published": "2026-12-31",
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Cycle ko apni speed kaise pata? 🚲 #shorts",
         "id": "BeVqDyHkVG0",
@@ -18,16 +27,7 @@
         "id": "YzSUMPfx10E",
         "status": "public",
         "published": "2026-12-30",
-        "views": 3,
-        "likes": 0,
-        "comments": 0
-      },
-      {
-        "title": "Barcode scanner ki light laal kyun hoti hai? 🛒 #shorts",
-        "id": "VSCKiL-7rwk",
-        "status": "private",
-        "published": "2026-12-30",
-        "views": 0,
+        "views": 4,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +36,7 @@
         "id": "r0vgl63hGXs",
         "status": "public",
         "published": "2026-12-29",
-        "views": 17,
+        "views": 22,
         "likes": 0,
         "comments": 0
       },
@@ -1093,16 +1093,27 @@
   },
   "instagram": {
     "username": "echo.lab3d",
-    "followers": 38,
+    "followers": 37,
     "posts": [
+      {
+        "title": "Scanner sirf kaali lines nahi padhta, safed gap bhi! 🛒",
+        "url": "https://www.instagram.com/reel/Dhntt2-haAd/",
+        "published": "2026-12-31",
+        "likes": 1,
+        "comments": 0,
+        "reach": 73,
+        "views": 122,
+        "saved": 0,
+        "shares": 0
+      },
       {
         "title": "Hoverboard sirf 'go' command nahi maanta, aapko girne se bachata hai 🛴",
         "url": "https://www.instagram.com/reel/DhlFianByX1/",
         "published": "2026-12-30",
         "likes": 2,
         "comments": 0,
-        "reach": 237,
-        "views": 263,
+        "reach": 253,
+        "views": 284,
         "saved": 0,
         "shares": 1
       },
@@ -1356,17 +1367,6 @@
         "comments": 0,
         "reach": 306,
         "views": 338,
-        "saved": 2,
-        "shares": 0
-      },
-      {
-        "title": "Oximeter khoon nahi naapta, sirf roshni ka khel hai 🔴",
-        "url": "https://www.instagram.com/reel/DgkareMsMF4/",
-        "published": "2026-12-05",
-        "likes": 2,
-        "comments": 0,
-        "reach": 185,
-        "views": 207,
         "saved": 2,
         "shares": 0
       }

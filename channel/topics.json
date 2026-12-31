@@ -1,16 +1,19 @@
 {
   "queue": [
     {
-      "topic": "Petrol pump nozzle automatic cut-off",
-      "hook": "Tank bharte hi petrol nozzle ko kaise pata chalta hai? ⛽"
+      "topic": "FASTag: toll par bina battery ke kaise padha jaata hai",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
+      "module": ""
     },
     {
-      "topic": "Electric kettle auto switch-off using a bimetal strip",
-      "hook": "Paani ubalte hi kettle khud band kaise hoti hai? ☕"
+      "topic": "Optical mouse ke andar ka chhota camera",
+      "hook": "Aapke mouse ke neeche camera chhupa hai? 🖱️",
+      "module": ""
     },
     {
-      "topic": "Induction cooktop and compatible vessels",
-      "hook": "Induction par steel chalta hai, kaanch kyun nahi? 🍳"
+      "topic": "ATM notes kaise ginta hai",
+      "hook": "ATM ko kaise pata do note chipke hain? 💵",
+      "module": ""
     },
     {
       "topic": "Petrol nozzle auto cut-off",
@@ -25,11 +28,6 @@
     {
       "topic": "Wireless charging with induction coils",
       "hook": "Bina taar ke phone mein current kaise pahunchta hai? 🔋",
-      "module": ""
-    },
-    {
-      "topic": "Optical mouse as a tiny camera",
-      "hook": "Mouse ko kaise pata aapne use kidhar khiskaya? 🖱️",
       "module": ""
     },
     {
@@ -48,19 +46,9 @@
       "module": ""
     },
     {
-      "topic": "Induction cooktop heating",
-      "hook": "Chulha thanda, phir bartan garam kaise? 🍳",
-      "module": ""
-    },
-    {
       "topic": "Wireless phone charger",
       "hook": "Taar juda nahi, phir phone charge kaise? 🔋",
       "module": ""
-    },
-    {
-      "topic": "FASTag: toll payment without a battery",
-      "hook": "FASTag mein battery nahi, phir toll kaise kata? 🚗",
-      "module": "rc522"
     },
     {
       "topic": "How wired earphone buttons are recognised using resistors",
@@ -240,6 +228,7 @@
     "Printer knows when paper runs out",
     "How a hoverboard senses tilt and balances",
     "Supermarket barcode scanner",
-    "Cycle speedometer with Hall sensor"
+    "Cycle speedometer with Hall sensor",
+    "Induction cooktop bartan kaise pehchanta hai"
   ]
 }
