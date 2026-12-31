@@ -1,0 +1,16 @@
+{
+  "id": "20261231-225638",
+  "topic": "Induction cooktop bartan kaise pehchanta hai",
+  "hook": "Induction ko kaise pata bartan rakha hai ya nahi? 🍳",
+  "lang": "hi",
+  "started": "2026-12-31T22:56:38",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Induction cooktop bartan kaise pehchanta hai (open with this hook: \"Induction ko kaise pata bartan rakha hai ya nahi? 🍳\")\" (metal_detector, Claude)",
+      "at": "2026-12-31T22:56:38"
+    }
+  ],
+  "format": "teardown3",
+  "module": "metal_detector"
+}
