@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30T22:43",
+  "updated": "2026-12-31T15:30",
   "videos": 72,
-  "summary": "Your best videos ask a simple question about something people use or see daily, like how a gate card gets power, and recent ones mostly get their views on Instagram. YouTube is weak for most newer videos (the gate card one is a big exception), and repeating \"ye nahi, sirf ye\" titles about sensor parts gives mixed, often low results. Likes, saves and especially shares are still small, and the newest videos may still be gaining views.",
-  "winningPattern": "Everyday object or experience + a hidden mystery + one direct Hindi question (\"X ko kaise pata?\" or \"X ko power kahan se milti hai?\"). Name the familiar thing first, not the sensor or module, and keep one emoji. Instagram Reels is currently the stronger platform; gate card shows the same formula can also work on YouTube.",
+  "summary": "Videos that ask a simple puzzle about an everyday thing, like a gate card, a washing machine or a printer, are getting the most views, mainly on Instagram in recent uploads. YouTube has mostly stayed under 100 views since mid-November, with the gate card video (769) a big exception. People watch more than they share or save, and view counts this small and uneven make these patterns early clues rather than proof.",
+  "winningPattern": "Subject: a familiar object or action whose hidden trick viewers have wondered about (gate card, rain sensor, washer, printer). Hook: a short Hindi question with a surprising gap, such as 'bina battery' or 'bina chhue'. Title: everyday name first, then 'kaise', 'kahan se' or a playful question, one emoji, no part numbers. Platform: Instagram Reels currently leads; the gate card video shows the same idea can also work on YouTube Shorts.",
   "doMore": [
-    "Lead with familiar objects (card, washing machine, printer, dispenser) and reveal the sensor name only inside the video",
-    "Open on the real object in action with the question on screen in the first second",
-    "Show the answer as a clear 3D cutaway, then end with a one-frame recap worth saving",
-    "End with a specific share prompt, like \"Us dost ko bhejo jo card ko battery wala samajhta hai\"",
-    "Test more gate-card style \"bina battery / bina chhue kaise?\" puzzles and compare them at the same age, such as after 7 days"
+    "Lead with an object people use daily and reveal the sensor's name only in the explanation",
+    "Show the puzzle visually in the first 2 seconds, then open the object in 3D to reveal the answer",
+    "End with one useful takeaway worth saving, plus a 'dost ko bhejo' prompt tied to that fact",
+    "Test the gate card style on 5 new videos and compare both platforms after 7 days",
+    "For YouTube, check 'viewed vs swiped away' and retention in Studio, then rewrite the weakest opening pattern"
   ],
   "stopDoing": [
-    "Using \"X nahi, sirf Y\" as the default title formula",
-    "Putting part names or jargon (KY-038, FC-51, geophone, thermistor) in the title",
-    "Re-covering the same sensor with near-identical angles (clap switch, IR, smoke, breathalyzer)"
+    "Titles led by module or technical names like KY-038, TDS, geophone or encoder",
+    "Repeating the 'X nahi, sirf Y' title on most videos; lead with a question instead",
+    "Re-covering the same sensor with a near-identical angle, such as clap switch or breathalyzer"
   ],
   "nextTopics": [
-    "FASTag: how it works without a battery",
-    "Petrol nozzle auto cut-off",
-    "Lift overload sensing",
-    "Wireless charging with induction coils",
-    "Optical mouse as a tiny camera"
+    "FASTag: toll payment without a battery",
+    "Petrol pump nozzle automatic cut-off",
+    "Electric kettle auto switch-off using a bimetal strip",
+    "Optical mouse as a tiny camera",
+    "Induction cooktop and compatible vessels"
   ],
   "bestTimes": {
     "times": [

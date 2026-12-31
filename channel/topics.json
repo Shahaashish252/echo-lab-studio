@@ -1,6 +1,18 @@
 {
   "queue": [
     {
+      "topic": "Petrol pump nozzle automatic cut-off",
+      "hook": "Tank bharte hi petrol nozzle ko kaise pata chalta hai? ⛽"
+    },
+    {
+      "topic": "Electric kettle auto switch-off using a bimetal strip",
+      "hook": "Paani ubalte hi kettle khud band kaise hoti hai? ☕"
+    },
+    {
+      "topic": "Induction cooktop and compatible vessels",
+      "hook": "Induction par steel chalta hai, kaanch kyun nahi? 🍳"
+    },
+    {
       "topic": "Petrol nozzle auto cut-off",
       "hook": "Petrol pump ko kaise pata tanki full ho gayi? ⛽",
       "module": ""

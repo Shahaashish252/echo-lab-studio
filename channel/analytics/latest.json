@@ -1,15 +1,24 @@
 {
-  "updated": "30 Dec 2026, 23:30",
+  "updated": "31 Dec 2026, 15:31",
   "youtube": {
     "subs": 12,
-    "views": 6051,
+    "views": 6068,
     "videos": [
+      {
+        "title": "Cycle ko apni speed kaise pata? 🚲 #shorts",
+        "id": "BeVqDyHkVG0",
+        "status": "private",
+        "published": "2026-12-30",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Hoverboard ko kaise pata aap jhuke? 🛴 #shorts",
         "id": "YzSUMPfx10E",
         "status": "public",
         "published": "2026-12-30",
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
@@ -36,7 +45,7 @@
         "id": "q4H-YzfIBd4",
         "status": "public",
         "published": "2026-12-28",
-        "views": 60,
+        "views": 63,
         "likes": 0,
         "comments": 0
       },
@@ -198,7 +207,7 @@
         "id": "Ah0cr2qo3wo",
         "status": "public",
         "published": "2026-12-09",
-        "views": 13,
+        "views": 14,
         "likes": 0,
         "comments": 0
       },
@@ -207,7 +216,7 @@
         "id": "xPw1xQvxn2k",
         "status": "public",
         "published": "2026-12-08",
-        "views": 36,
+        "views": 37,
         "likes": 0,
         "comments": 0
       },
@@ -925,12 +934,6 @@
     ],
     "daily": [
       {
-        "day": "2026-12-02",
-        "views": 22,
-        "minutes": 3,
-        "subs": 0
-      },
-      {
         "day": "2026-12-03",
         "views": 10,
         "minutes": 1,
@@ -1079,6 +1082,12 @@
         "views": 9,
         "minutes": 0,
         "subs": 0
+      },
+      {
+        "day": "2026-12-28",
+        "views": 25,
+        "minutes": 4,
+        "subs": 0
       }
     ]
   },
@@ -1092,19 +1101,19 @@
         "published": "2026-12-30",
         "likes": 2,
         "comments": 0,
-        "reach": 136,
-        "views": 169,
+        "reach": 237,
+        "views": 263,
         "saved": 0,
-        "shares": 0
+        "shares": 1
       },
       {
         "title": "Kuch printers pages ginte nahi, sirf roshni se paper dekhte hain! 🖨️",
         "url": "https://www.instagram.com/reel/Dhiy4JeCvEe/",
         "published": "2026-12-29",
-        "likes": 10,
+        "likes": 11,
         "comments": 2,
-        "reach": 693,
-        "views": 760,
+        "reach": 745,
+        "views": 801,
         "saved": 2,
         "shares": 1
       },
