@@ -1,2 +1,15 @@
 
 == research & storyboard: "Cycle speedometer with Hall sensor" (hall, Claude)
+  14 facts from 6 sources
+    https://datasheet.eeworld.com.cn/view/301135.html
+    https://en.wikipedia.org/wiki/Cyclocomputer
+    https://en.wikipedia.org/wiki/Hall_effect
+    https://en.wikipedia.org/wiki/Hall_effect_sensor
+    https://microcontrollerslab.com/best-hall-effect-sensors-for-arduino-esp32-raspberry-pi-buying-guide/
+    https://solderhub.com/sensors/a3144
+  director: compose - The story is how a passing magnet becomes pulses and then speed, not the board's hardware, and the last two videos were already teardowns.
+  look: {"badge": "🚲 NIGHT RIDE KA RAAZ", "palette": {"bg1": "#2A0F4A", "bg2": "#0B0418", "ink": "#FFF6E9", "acc": "#FF3D9A", "acc2": "#B6FF3B"}, "background": "rings", "gradient": "radial", "font": "Jost", "hookFont": "Bangers", "texture": "grain", "transition": "wipe", "music": "drive", "glow": true}
+  scenes: ['magnet', 'inside', 'threshold', 'measure', 'formula']
+  NEW ANIMATION NEEDED: A spinning bicycle wheel with a spoke magnet sweeping past a fork-mounted sensor, with the output going LOW above an operate level and back HIGH only below a lower release level (two-threshold Schmitt trigger). (logged to channel/style_requests.json)
+
+== storyboard (script from the research, look: 🚲 NIGHT RIDE KA RAAZ)
