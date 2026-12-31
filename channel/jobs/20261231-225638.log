@@ -12,3 +12,38 @@
   Cooktop ko bartan ka pata kaise chalta hai? 🍳 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading piper-tts (33.2MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.6MiB)
+ Downloaded soundfile
+ Downloaded onnxruntime
+ Downloaded piper-tts
+ Downloaded numpy
+Installed 12 packages in 21ms
+[0;93m2026-12-31 22:59:51.087185593 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  a1    2.89s  इंडक्शन को कैसे पता, बर्तन रखा है या नहीं?
+  a2    3.47s  मिसाल: ये मेटल डिटेक्टर, रेंज करीब दो इंच तक।
+  a3    1.72s  असली खेल इस कॉइल में है।
+  a4    2.41s  पास की धातु इसका इंडक्टेंस बदल देती है।
+  a5    2.45s  ये पॉट इसकी सेंसिटिविटी सेट करता है।
+  a6    2.49s  मेटल पास आए तो ट्रांज़िस्टर बज़र बजाते हैं।
+  b1    2.71s  कुछ कुकटॉप अपनी ही कॉइल को पिंग करते हैं।
+  b2    2.12s  फिर कॉइल की झनकार धीमी पड़ती है।
+  b3    2.45s  रिंगिंग के पल्स बनाकर गिने जाते हैं।
+  b4    3.54s  एडी करंट से बर्तन ऊर्जा लेता, झनकार जल्दी मरती।
+  b5    3.06s  गिनती सेट रेफ़रेंस से कम या बराबर? बर्तन है!
+  b6    3.65s  एक पेटेंट उदाहरण: बिना बर्तन सोलह, बर्तन पर सात।
+  c1    3.14s  जी ई में तीस सेकंड से ज़्यादा हटाया, बंद।
+  c2    3.89s  यही सिद्धांत: एयरपोर्ट गेट, ट्रैफ़िक लूप, खाना जाँच।
+  c3    3.27s  छोटा बर्तन, एल्युमिनियम या ताँबा? अक्सर फ़ेल।
+  c4    2.26s  टिप: मॉड्यूल को तीन से पाँच वोल्ट दो।
+  c5    2.54s  घर के शेफ़ को भेजो, और सेव करो!
+  voice (Piper pratham, local) 48.1s at length 1.05
+
+== 3D model + drawings (render tools)
