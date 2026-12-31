@@ -1,0 +1,16 @@
+{
+  "id": "20261231-234524",
+  "topic": "Cycle speedometer with Hall sensor",
+  "hook": "",
+  "lang": "hi",
+  "started": "2026-12-31T23:45:24",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Cycle speedometer with Hall sensor\" (hall, Claude)",
+      "at": "2026-12-31T23:45:26"
+    }
+  ],
+  "format": "teardown3",
+  "module": "hall"
+}
