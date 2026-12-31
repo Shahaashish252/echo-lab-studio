@@ -4,7 +4,7 @@
   "hook": "",
   "lang": "hi",
   "started": "2026-12-31T23:55:35",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Induction cooktop bartan kaise pehchanta hai\" (generic, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "generic"
+  "module": "generic",
+  "finished": "2027-01-01T00:02:42",
+  "uploadId": "Bj5EpxY_YYc"
 }

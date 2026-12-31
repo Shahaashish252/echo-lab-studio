@@ -1,24 +1,20 @@
 {
   "queue": [
     {
-      "topic": "FASTag: how a sticker works without a battery",
-      "hook": "FASTag mein battery nahi, phir signal kaise bhejta hai?"
+      "topic": "FASTag power without a battery",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta? 🚗"
     },
     {
-      "topic": "Petrol pump nozzle automatic cut-off",
-      "hook": "Petrol nozzle ko kaise pata tank full ho gaya?"
+      "topic": "Petrol pump nozzle auto cut-off",
+      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽"
+    },
+    {
+      "topic": "Induction cooktop heating only the vessel",
+      "hook": "Chulha thanda, phir khana garam kaise? 🍳"
     },
     {
       "topic": "ATM detecting two notes stuck together",
-      "hook": "ATM ko kaise pata do note chipke hain?"
-    },
-    {
-      "topic": "Electric kettle auto switch-off",
-      "hook": "Paani ubalte hi kettle ko kaise pata chalta hai?"
-    },
-    {
-      "topic": "Wireless phone charging",
-      "hook": "Bina taar ke phone mein current kaise pahunchta hai?"
+      "hook": "ATM ko kaise pata do note chipke hain? 💵"
     },
     {
       "topic": "FASTag: toll par bina battery ke kaise padha jaata hai",
@@ -250,6 +246,6 @@
     "Supermarket barcode scanner",
     "Cycle speedometer with Hall sensor",
     "Induction cooktop bartan kaise pehchanta hai",
-    "Cycle speedometer with Hall sensor"
+    "Induction cooktop bartan kaise pehchanta hai"
   ]
 }

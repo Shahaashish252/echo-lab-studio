@@ -14,14 +14,13 @@
  },
  {
   "date": "2026-12-31",
-  "topic": "Cycle speedometer with Hall sensor",
-  "need": "A spinning bicycle wheel with a spoke magnet sweeping past a fork-mounted sensor, with the output going LOW above an operate level and back HIGH only below a lower release level (two-threshold Schmitt trigger).",
+  "topic": "Induction cooktop bartan kaise pehchanta hai",
+  "need": "Split-screen damped ringing on one time axis: the same excitation pulse dies slowly with no pan and quickly with a suitable pan, then the power stays OFF or switches ON.",
   "used": [
-   "magnet",
-   "inside",
-   "threshold",
-   "measure",
-   "formula"
+   "coil",
+   "induce",
+   "detector",
+   "limits"
   ]
  }
 ]
