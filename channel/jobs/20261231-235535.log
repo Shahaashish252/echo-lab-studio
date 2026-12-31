@@ -1,2 +1,12 @@
 
 == research & storyboard: "Induction cooktop bartan kaise pehchanta hai" (generic, Claude)
+  14 facts from 3 sources
+    https://en.wikipedia.org/wiki/Induction_cooking
+    https://patents.google.com/patent/US5430273A/en
+    https://patents.google.com/patent/WO2007042316A1/en
+  director: compose - The story is how the cooktop's own coil and controller sense a pan through damping, not a hobby sensor board, and the last two videos were already teardowns.
+  look: {"badge": "💥 CHULHE KA DIMAAG", "palette": {"bg1": "#FFF4B8", "bg2": "#FFC52E", "ink": "#141414", "acc": "#C90F1F", "acc2": "#0646B5"}, "background": "dots", "gradient": "radial", "font": "Jost", "hookFont": "Bangers", "texture": "grain", "transition": "zoom", "music": "playful", "glow": false}
+  scenes: ['coil', 'induce', 'detector', 'limits']
+  NEW ANIMATION NEEDED: Split-screen damped ringing on one time axis: the same excitation pulse dies slowly with no pan and quickly with a suitable pan, then the power stays OFF or switches ON. (logged to channel/style_requests.json)
+
+== storyboard (script from the research, look: 💥 CHULHE KA DIMAAG)
