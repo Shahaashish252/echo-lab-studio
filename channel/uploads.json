@@ -1366,10 +1366,17 @@
     "id": "VSCKiL-7rwk",
     "meta": "channel/videos/td3-why-scanner-light-is-red.json",
     "date": "2026-12-30",
-    "status": "approved",
+    "status": "published",
     "topic": "Supermarket barcode scanner",
     "job": "20261230-154028",
-    "postAt": "2026-12-31T22:00"
+    "postAt": "2026-12-31T22:00",
+    "published": {
+      "youtube": "2026-12-31",
+      "instagram": "https://www.instagram.com/reel/Dhntt2-haAd/",
+      "instagram_story": "18125881138959936",
+      "facebook": "https://www.facebook.com/reel/2394677691357046/"
+    },
+    "postedAt": "2026-12-31T22:33"
   },
   {
     "id": "BeVqDyHkVG0",
