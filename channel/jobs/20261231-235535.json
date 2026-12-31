@@ -1,0 +1,16 @@
+{
+  "id": "20261231-235535",
+  "topic": "Induction cooktop bartan kaise pehchanta hai",
+  "hook": "",
+  "lang": "hi",
+  "started": "2026-12-31T23:55:35",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Induction cooktop bartan kaise pehchanta hai\" (generic, Claude)",
+      "at": "2026-12-31T23:55:38"
+    }
+  ],
+  "format": "teardown3",
+  "module": "generic"
+}
