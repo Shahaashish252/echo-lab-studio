@@ -60,3 +60,18 @@ events 25 dur 49.91 → page/events.json
   $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1798741714/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-induction
 
 == sound + master
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with numpy --with scipy --with soundfile --with soxr python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/mix.
+Downloading scipy (33.7MiB)
+ Downloaded scipy
+Installed 7 packages in 19ms
+mix 50.4 s
+  $ sh core/render/mux.sh /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-induction-pan-detection.video.mp4 /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/mix.wav /home/runn
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/induction-pan-detection.mp4
+mux.sh: note: true peak -0.8 dB after encoding; encoding the audio again with the limiter at -2.10 dBFS (picture copied)
+    I:         -14.8 LUFS
+    LRA:         2.2 LU
+    Peak:       -1.4 dBFS
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python core/render/srt.py /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/cues.json /home/runner/work/echo-lab-studio/echo-lab-studio/ou
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/induction-pan-detection.srt 14 cues
+
+== youtube upload
