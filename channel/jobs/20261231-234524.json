@@ -21,6 +21,10 @@
     {
       "name": "compose scenes (render tools)",
       "at": "2026-12-31T23:49:29"
+    },
+    {
+      "name": "render (cloud, 3 parts)",
+      "at": "2026-12-31T23:49:34"
     }
   ],
   "format": "teardown3",
