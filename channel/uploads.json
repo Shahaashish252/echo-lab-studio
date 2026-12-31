@@ -1382,18 +1382,20 @@
     "id": "BeVqDyHkVG0",
     "meta": "channel/videos/td3-cycle-speedometer-hall.json",
     "date": "2026-12-30",
-    "status": "approved",
+    "status": "rejected",
     "topic": "Cycle speedometer with Hall sensor",
     "job": "20261230-224339",
-    "postAt": "2027-01-01T22:00"
+    "postAt": "2027-01-01T22:00",
+    "note": "remade with the new designed-look system (2026-12-31)"
   },
   {
     "id": "a1zyo8SSjMA",
     "meta": "channel/videos/td3-induction-pan-detection.json",
     "date": "2026-12-31",
-    "status": "approved",
+    "status": "rejected",
     "topic": "Induction cooktop bartan kaise pehchanta hai",
     "job": "20261231-225638",
-    "postAt": "2027-01-02T22:00"
+    "postAt": "2027-01-02T22:00",
+    "note": "remade with the new designed-look system (2026-12-31)"
   }
 ]
