@@ -17,3 +17,36 @@
   Istri kitna current leti hai, kaise pata?
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading numpy (15.6MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded onnxruntime
+ Downloaded numpy
+ Downloaded piper-tts
+Installed 12 packages in 15ms
+[0;93m2027-01-01 16:05:35.686530869 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  s1    2.17s  बिना तार काटे करंट कैसे नापते हैं?
+  s2    2.69s  क्लैम्प मीटर नाप लेता है, ये चिप नहीं।
+  s3    2.78s  इस्त्री का पूरा करंट इसी चिप से गुज़रता है।
+  s4    3.08s  इसलिए एक तार खोलकर मॉड्यूल सीरीज़ में लगता है।
+  s5    2.62s  अंदर करंट यू आकार के रास्ते में घूमता है।
+  s6    1.94s  करंट से बनता है मैग्नेटिक फ़ील्ड।
+  s7    3.29s  हॉल एलिमेंट फ़ील्ड को महसूस करके वोल्टेज बनाता है।
+  s8    3.04s  पाँच वोल्ट पर, ज़ीरो करंट मतलब ढाई वोल्ट।
+  s9    2.42s  ए सी में आउटपुट ऊपर-नीचे झूलता है।
+  s10   3.07s  इसलिए पूरी साइकल का आर एम एस निकालते हैं।
+  s11   3.49s  हज़ार वॉट इस्त्री: पीक करीब छह दशमलव एक एम्पियर।
+  s12   2.69s  तो पाँच एम्पियर वाला वर्ज़न यहाँ छोटा है।
+  s13   3.20s  बैटरी मॉनिटर और ओवरकरंट अलार्म में काम आता है।
+  s14   2.19s  सस्ते मॉड्यूल को मेन्स पर मत जोड़ो।
+  s15   2.05s  दोस्त को भेजो और सेव करो।
+  voice (Piper pratham, local) 40.7s at length 1.05
+
+== compose scenes (render tools)
