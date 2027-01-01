@@ -66,3 +66,17 @@ events 23 dur 49.85 → page/events.json
   $ ffmpeg -y -loglevel error -f concat -safe 0 -i /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-1798799740/list.txt -c copy /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-iron-curr
 
 == sound + master
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with numpy --with scipy --with soundfile --with soxr python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/mix.
+Downloading scipy (33.7MiB)
+ Downloaded scipy
+Installed 7 packages in 35ms
+mix 50.4 s
+  $ sh core/render/mux.sh /home/runner/work/echo-lab-studio/echo-lab-studio/out/td3-iron-current-without-cutting.video.mp4 /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/mix.wav /home
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/iron-current-without-cutting.mp4
+    I:         -14.4 LUFS
+    LRA:         2.3 LU
+    Peak:       -1.3 dBFS
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python core/render/srt.py /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/page/out/cues.json /home/runner/work/echo-lab-studio/echo-lab-studio/ou
+/home/runner/work/echo-lab-studio/echo-lab-studio/out/auto/iron-current-without-cutting.srt 15 cues
+
+== youtube upload
