@@ -1,39 +1,23 @@
 {
   "queue": [
     {
-      "topic": "FASTag power without a battery",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta? 🚗"
+      "topic": "Optical mouse tracking",
+      "hook": "Aapke mouse ke neeche chhota camera kyun hai? 🖱️",
+      "module": ""
     },
     {
       "topic": "Petrol pump nozzle auto cut-off",
-      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽"
-    },
-    {
-      "topic": "Induction cooktop heating only the vessel",
-      "hook": "Chulha thanda, phir khana garam kaise? 🍳"
+      "hook": "Tank full hote hi petrol nozzle ko kaise pata? ⛽",
+      "module": ""
     },
     {
       "topic": "ATM detecting two notes stuck together",
-      "hook": "ATM ko kaise pata do note chipke hain? 💵"
-    },
-    {
-      "topic": "FASTag: toll par bina battery ke kaise padha jaata hai",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
-      "module": ""
-    },
-    {
-      "topic": "Optical mouse ke andar ka chhota camera",
-      "hook": "Aapke mouse ke neeche camera chhupa hai? 🖱️",
-      "module": ""
-    },
-    {
-      "topic": "ATM notes kaise ginta hai",
       "hook": "ATM ko kaise pata do note chipke hain? 💵",
       "module": ""
     },
     {
-      "topic": "Petrol nozzle auto cut-off",
-      "hook": "Petrol pump ko kaise pata tanki full ho gayi? ⛽",
+      "topic": "FASTag: toll par bina battery ke kaise padha jaata hai",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
       "module": ""
     },
     {
@@ -136,11 +120,6 @@
       "topic": "GPS",
       "hook": "Your phone listens to 4 satellites at once.",
       "module": ""
-    },
-    {
-      "topic": "Iron box current measured without cutting wires",
-      "hook": "How do they measure current without cutting the wire? ⚡",
-      "module": "acs712"
     }
   ],
   "done": [
@@ -246,6 +225,7 @@
     "Supermarket barcode scanner",
     "Cycle speedometer with Hall sensor",
     "Induction cooktop bartan kaise pehchanta hai",
-    "Induction cooktop bartan kaise pehchanta hai"
+    "Induction cooktop bartan kaise pehchanta hai",
+    "Iron box current measured without cutting wires"
   ]
 }

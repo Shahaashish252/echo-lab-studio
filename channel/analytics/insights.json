@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-31T23:55",
+  "updated": "2027-01-01T16:01",
   "videos": 73,
-  "summary": "Questions about everyday things work best, led by the gate card video (about 1,950 views across both platforms), and since December most of your views have come from Instagram. YouTube has mostly dropped to under 100 views per video in December (the gate card is the big exception), and very few people share your videos on Instagram. Older videos show zero Instagram numbers, possibly because they were never posted there, and the newest ones are too fresh to judge.",
-  "winningPattern": "Subject: a familiar object with a hidden trick (gate card, dispenser, rain sensor), rather than a module or part number. Hook: one simple Hindi question about something the viewer has seen, such as where the power comes from or how it detects without touching. Title: short and playful, 'object + kaise/kahan/kya?' plus one emoji. Platform: Instagram Reels is currently the stronger one; YouTube needs separate testing.",
+  "summary": "Videos about everyday things people already use, like a gate card, a water dispenser or a printer, mostly do better than videos about parts like a thermistor or geophone. Most recent reach comes from Instagram, while YouTube views have mostly been very low since mid-November, apart from the gate card video (the numbers don't show why). Likes, shares and saves are small everywhere, and the 31 December video is too new to judge.",
+  "winningPattern": "A familiar object plus one puzzle the viewer has wondered about, asked as a short, casual Hindi question (\"Gate card ko power kahan se milti hai?\", \"Rain sensor paani peeta hai kya?\") with one emoji. Instagram Reels is currently the stronger platform. The gyro video shows a technical part can also work there, so this is a tendency, not a rule.",
   "doMore": [
-    "Open with the everyday object in action and the question on screen, then name the sensor or circuit later.",
-    "Make 3 of your next 5 videos about things with a hidden power source or touch-free detection, then compare views and saves after 7 days.",
-    "End with a specific share prompt, such as 'Us dost ko bhejo jo roz FASTag use karta hai'.",
-    "On YouTube, test a different first 2 seconds and title from the Reel, and check 'viewed vs swiped away' in Studio.",
-    "Re-post older YouTube winners like clap switch and line follower to Instagram, if they were never posted there."
+    "Pick objects people touch at home, college, shops or on the road, and name the object first, not the sensor.",
+    "Open on the object doing something puzzling, ask the question in the first second, then reveal the part inside.",
+    "End with a useful takeaway or a simple test viewers can try, to earn more saves and shares.",
+    "Test two hook styles on YouTube over the next 10 uploads and compare viewed-vs-swiped-away and retention in YouTube Studio.",
+    "Make follow-ups to the gate card idea, such as other things that work without a battery."
   ],
   "stopDoing": [
-    "Leading titles with part names or technical terms like KY-038, geophone, thermistor or encoder.",
-    "Using the 'X nahi, sirf Y' title as the default; save it for myths people actually believe.",
-    "Repeating a topic with nearly the same angle, such as another automatic tap or breathalyzer video."
+    "Leading titles with part names or model numbers like Geophone, KY-038 or TDS.",
+    "Repeating the \"X nahi, sirf Y\" title formula so often; use a direct question more.",
+    "Re-covering the same topic with little change, such as clap switch, touch sensor or breathalyzer."
   ],
   "nextTopics": [
-    "FASTag power without a battery",
-    "Petrol pump nozzle auto cut-off",
-    "Shop anti-theft gate and tags",
-    "Induction cooktop heating only the vessel",
-    "ATM detecting two notes stuck together"
+    "FASTag works without a battery",
+    "Induction cooktop heating",
+    "Wireless phone charging",
+    "Optical mouse tracking",
+    "Capacitive fingerprint sensor"
   ],
   "bestTimes": {
     "times": [

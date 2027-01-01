@@ -22,5 +22,16 @@
    "detector",
    "limits"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "topic": "Iron box current measured without cutting wires (open with this hook: \"How do they measure current without cutting the wire? ⚡\")",
+  "need": "The iron's current flows through a U-shaped copper path inside the chip, its AC field rings cross an isolation barrier to a Hall element, and the OUT voltage swings above and below its zero-current level.",
+  "used": [
+   "object",
+   "coil",
+   "wave",
+   "formula"
+  ]
  }
 ]

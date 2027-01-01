@@ -1,9 +1,18 @@
 {
-  "updated": "31 Dec 2026, 23:55",
+  "updated": "01 Jan 2027, 16:10",
   "youtube": {
     "subs": 12,
-    "views": 6072,
+    "views": 6098,
     "videos": [
+      {
+        "title": "Khaali induction ko kaise pata chalta hai? 🍳 #shorts",
+        "id": "Bj5EpxY_YYc",
+        "status": "private",
+        "published": "2026-12-31",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
       {
         "title": "Cycle ka magnet ulta lagaya toh kya hoga? 🚲 #shorts",
         "id": "2G5hvE6dWtI",
@@ -27,7 +36,7 @@
         "id": "VSCKiL-7rwk",
         "status": "public",
         "published": "2026-12-31",
-        "views": 8,
+        "views": 26,
         "likes": 0,
         "comments": 0
       },
@@ -45,7 +54,7 @@
         "id": "YzSUMPfx10E",
         "status": "public",
         "published": "2026-12-30",
-        "views": 4,
+        "views": 7,
         "likes": 0,
         "comments": 0
       },
@@ -54,7 +63,7 @@
         "id": "r0vgl63hGXs",
         "status": "public",
         "published": "2026-12-29",
-        "views": 22,
+        "views": 23,
         "likes": 0,
         "comments": 0
       },
@@ -135,7 +144,7 @@
         "id": "VDfkZfPzCS8",
         "status": "public",
         "published": "2026-12-20",
-        "views": 25,
+        "views": 26,
         "likes": 0,
         "comments": 0
       },
@@ -342,7 +351,7 @@
         "id": "fMS-L8_dcRI",
         "status": "public",
         "published": "2026-11-24",
-        "views": 47,
+        "views": 48,
         "likes": 1,
         "comments": 0
       },
@@ -896,6 +905,15 @@
         "comments": 0
       },
       {
+        "title": "How Do Street Lights Know It's Night? 🤔 #shorts",
+        "id": "9-p1Hg8gMeo",
+        "status": "private",
+        "published": "2026-10-08",
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      {
         "title": "How Infrared Obstacle Sensors Actually Work 🤔 #shorts",
         "id": "0qvYoOjuRtQ",
         "status": "private",
@@ -951,12 +969,6 @@
       }
     ],
     "daily": [
-      {
-        "day": "2026-12-03",
-        "views": 10,
-        "minutes": 1,
-        "subs": 1
-      },
       {
         "day": "2026-12-04",
         "views": 14,
@@ -1106,6 +1118,12 @@
         "views": 25,
         "minutes": 4,
         "subs": 0
+      },
+      {
+        "day": "2026-12-29",
+        "views": 57,
+        "minutes": 9,
+        "subs": 0
       }
     ]
   },
@@ -1117,10 +1135,10 @@
         "title": "Scanner sirf kaali lines nahi padhta, safed gap bhi! 🛒",
         "url": "https://www.instagram.com/reel/Dhntt2-haAd/",
         "published": "2026-12-31",
-        "likes": 1,
+        "likes": 3,
         "comments": 0,
-        "reach": 237,
-        "views": 313,
+        "reach": 538,
+        "views": 594,
         "saved": 0,
         "shares": 0
       },

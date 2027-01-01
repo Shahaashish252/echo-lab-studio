@@ -1,0 +1,62 @@
+{
+  "file": "out/auto/iron-current-without-cutting.mp4",
+  "title": "Istri kitna current leti hai, kaise pata?",
+  "description": "Bina taar kaate current kaise naapte hain? ⚡\nClamp meter kar sakta hai, par ACS712 module nahi.\n🔌 Module load ke series mein lagta hai\n🧲 Current se magnetic field banta hai\n📈 Hall element se voltage, AC ke liye RMS\n⚠️ Saste module ko mains par mat jodo\nAise aur explainers ke liye Echo Lab 3D ko subscribe karein.\n#shorts #electronics #arduino #ACS712 #currentsensor #halleffect #makers\n\nSources:\nhttps://microcontrollerslab.com/ac-current-measurement-acs712-arduino/\nhttps://arduinogetstarted.com/tutorials/arduino-acs712-current-sensor\nhttps://allegromicro.com/en/insights-and-innovations/technical-documents/hall-effect-sensor-ic-publications/managing-external-magnetic-field-interference-acs71x-current-sensor-ics\nhttps://www.allegromicro.com/en/products/sense/current-sensor-ics/integrated-current-sensors/acs712",
+  "sources": [
+    "https://microcontrollerslab.com/ac-current-measurement-acs712-arduino/",
+    "https://arduinogetstarted.com/tutorials/arduino-acs712-current-sensor",
+    "https://allegromicro.com/en/insights-and-innovations/technical-documents/hall-effect-sensor-ic-publications/managing-external-magnetic-field-interference-acs71x-current-sensor-ics",
+    "https://www.allegromicro.com/en/products/sense/current-sensor-ics/integrated-current-sensors/acs712",
+    "https://www.best-microcontroller-projects.com/acs712.html",
+    "https://solderhub.com/sensors/acs712",
+    "https://en.wikipedia.org/wiki/Current_clamp",
+    "https://www.fluke.com/en-us/learn/blog/clamps/clamp-meter-readings-problems-and-solutions"
+  ],
+  "tags": [
+    "current kaise naapte hain",
+    "ACS712 in Hindi",
+    "ACS712 working",
+    "current sensor Arduino",
+    "Hall effect sensor Hindi",
+    "clamp meter kaise kaam karta hai",
+    "iron box current",
+    "AC current measurement",
+    "RMS current Hindi",
+    "electronics for students",
+    "maker projects India"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Bina taar kaate current kaise naapte hain?",
+  "format": "teardown3",
+  "style": "compose",
+  "look": {
+    "badge": "⚡ CURRENT CONTROL ROOM",
+    "palette": {
+      "bg1": "#102A43",
+      "bg2": "#030811",
+      "ink": "#EAF6FF",
+      "acc": "#FF9F1C",
+      "acc2": "#3DF5C8"
+    },
+    "background": "rings",
+    "gradient": "radial",
+    "font": "JBMono",
+    "hookFont": "Orbitron",
+    "texture": "scanlines",
+    "transition": "wipe",
+    "music": "pulse",
+    "glow": true
+  },
+  "captions": "out/auto/iron-current-without-cutting.srt",
+  "social": {
+    "instagram": "Bina taar kaate current kaise naapte hain? ⚡\nClamp meter bina chhue naap leta hai.\nACS712 ke liye circuit kholna padta hai, current chip se hi guzarta hai.\n📤 Apne project partner ko bhejo.\n🔖 Agle project ke liye save karo.\n💬 Aap current naapne ke liye kya use karte ho?\n#electronics #arduino #currentsensor #halleffect #makersofindia",
+    "tiktok": "Bina taar kaate current? ⚡ Clamp meter haan, ACS712 nahi! #electronics #arduino #currentsensor #halleffect #makers"
+  }
+}
