@@ -1,0 +1,16 @@
+{
+  "id": "20270101-160138",
+  "topic": "Iron box current measured without cutting wires",
+  "hook": "How do they measure current without cutting the wire? ⚡",
+  "lang": "hi",
+  "started": "2027-01-01T16:01:38",
+  "status": "running",
+  "stages": [
+    {
+      "name": "research & storyboard: \"Iron box current measured without cutting wires (open with this hook: \"How do they measure current without cutting the wire? ⚡\")\" (acs712, Claude)",
+      "at": "2027-01-01T16:01:38"
+    }
+  ],
+  "format": "teardown3",
+  "module": "acs712"
+}
