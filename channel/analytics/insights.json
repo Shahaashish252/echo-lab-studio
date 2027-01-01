@@ -1,26 +1,26 @@
 {
-  "updated": "2027-01-01T16:01",
+  "updated": "2027-01-01T23:09",
   "videos": 73,
-  "summary": "Videos about everyday things people already use, like a gate card, a water dispenser or a printer, mostly do better than videos about parts like a thermistor or geophone. Most recent reach comes from Instagram, while YouTube views have mostly been very low since mid-November, apart from the gate card video (the numbers don't show why). Likes, shares and saves are small everywhere, and the 31 December video is too new to judge.",
-  "winningPattern": "A familiar object plus one puzzle the viewer has wondered about, asked as a short, casual Hindi question (\"Gate card ko power kahan se milti hai?\", \"Rain sensor paani peeta hai kya?\") with one emoji. Instagram Reels is currently the stronger platform. The gyro video shows a technical part can also work there, so this is a tendency, not a rule.",
+  "summary": "Videos about everyday things people already use, asked as a curious puzzle, work best, especially the gate card video and several recent Instagram Reels. YouTube has been very weak for most December videos, with the gate card one as the clear exception. Technical part names and repeated \"ye nahi, sirf ye\" titles give mixed or weak results.",
+  "winningPattern": "A familiar object (card, dispenser, printer, rain sensor) with one surprising mystery, opened as a direct Hindi question such as \"X ko kaise pata?\" or \"power kahan se?\", with a short title naming the object plus one emoji. Instagram is currently the stronger platform; the gate card video shows the same formula can also work on YouTube.",
   "doMore": [
-    "Pick objects people touch at home, college, shops or on the road, and name the object first, not the sensor.",
-    "Open on the object doing something puzzling, ask the question in the first second, then reveal the part inside.",
-    "End with a useful takeaway or a simple test viewers can try, to earn more saves and shares.",
-    "Test two hook styles on YouTube over the next 10 uploads and compare viewed-vs-swiped-away and retention in YouTube Studio.",
-    "Make follow-ups to the gate card idea, such as other things that work without a battery."
+    "Start with the everyday object on screen and ask the puzzle in the first 2 seconds.",
+    "Pick hidden mysteries: no battery, no eyes, no touch, yet it still works.",
+    "Show the answer with one clear 3D cutaway and end with a one-line recap worth saving.",
+    "For the next 5 YouTube uploads, test an opening frame showing the object in action, then compare views after 7 days.",
+    "Make follow-ups to the gate card idea, such as other things that work without their own battery."
   ],
   "stopDoing": [
-    "Leading titles with part names or model numbers like Geophone, KY-038 or TDS.",
-    "Repeating the \"X nahi, sirf Y\" title formula so often; use a direct question more.",
-    "Re-covering the same topic with little change, such as clap switch, touch sensor or breathalyzer."
+    "Leading titles with part names or jargon like DHT11, KY-038, geophone or thermistor.",
+    "Using \"X nahi, sirf Y\" as the default title, because it gives away the answer and results are uneven.",
+    "Repeating the same sensor topic with only a slightly different title."
   ],
   "nextTopics": [
-    "FASTag works without a battery",
-    "Induction cooktop heating",
-    "Wireless phone charging",
-    "Optical mouse tracking",
-    "Capacitive fingerprint sensor"
+    "FASTag power without a battery",
+    "Petrol pump nozzle auto cut-off",
+    "Induction cooktop detecting a vessel",
+    "Lift overload sensing",
+    "ATM detecting two notes stuck together"
   ],
   "bestTimes": {
     "times": [

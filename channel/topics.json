@@ -1,6 +1,14 @@
 {
   "queue": [
     {
+      "topic": "FASTag power without a battery",
+      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
+    },
+    {
+      "topic": "Induction cooktop detecting a vessel",
+      "hook": "Induction ko kaise pata bartan rakha hai ya nahi? 🍳"
+    },
+    {
       "topic": "Optical mouse tracking",
       "hook": "Aapke mouse ke neeche chhota camera kyun hai? 🖱️",
       "module": ""
