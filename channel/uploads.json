@@ -1402,10 +1402,17 @@
     "id": "Bj5EpxY_YYc",
     "meta": "channel/videos/td3-induction-pan-detection.json",
     "date": "2027-01-01",
-    "status": "approved",
+    "status": "published",
     "topic": "Induction cooktop bartan kaise pehchanta hai",
     "job": "20261231-235535",
-    "postAt": "2027-01-01T22:00"
+    "postAt": "2027-01-01T22:00",
+    "published": {
+      "youtube": "2027-01-02",
+      "instagram": "https://www.instagram.com/reel/Dhqfzpeio1k/",
+      "instagram_story": "18479304220137666",
+      "facebook": "https://www.facebook.com/reel/1847973266354320/"
+    },
+    "postedAt": "2027-01-02T00:28"
   },
   {
     "id": "8iGqwICDdqs",
