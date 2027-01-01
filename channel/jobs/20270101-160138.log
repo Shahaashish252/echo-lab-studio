@@ -1,2 +1,15 @@
 
 == research & storyboard: "Iron box current measured without cutting wires (open with this hook: "How do they measure current without cutting the wire? ⚡")" (acs712, Claude)
+  14 facts from 8 sources
+    https://allegromicro.com/en/insights-and-innovations/technical-documents/hall-effect-sensor-ic-publications/managing-external-magnetic-field-interference-acs71x-current-sensor-ics
+    https://arduinogetstarted.com/tutorials/arduino-acs712-current-sensor
+    https://en.wikipedia.org/wiki/Current_clamp
+    https://microcontrollerslab.com/ac-current-measurement-acs712-arduino/
+    https://solderhub.com/sensors/acs712
+    https://www.allegromicro.com/en/products/sense/current-sensor-ics/integrated-current-sensors/acs712
+  director: compose - The story is the current-to-field-to-voltage mechanism rather than the board, but the hook needs a fix: the ACS712 requires breaking one supply wire to insert it, so 'without cutting the wire' is false for this sensor (use 'Current ko chhue bina kaise naapte hain? ⚡', or switch the topic to a clamp-on current transformer).
+  look: {"badge": "⚡ CURRENT CONTROL ROOM", "palette": {"bg1": "#102A43", "bg2": "#030811", "ink": "#EAF6FF", "acc": "#FF9F1C", "acc2": "#3DF5C8"}, "background": "rings", "gradient": "radial", "font": "JBMono", "hookFont": "Orbitron", "texture": "scanlines", "transition": "wipe", "music": "pulse", "glow": true}
+  scenes: ['object', 'coil', 'wave', 'formula']
+  NEW ANIMATION NEEDED: The iron's current flows through a U-shaped copper path inside the chip, its AC field rings cross an isolation barrier to a Hall element, and the OUT voltage swings above and below its zero-current level. (logged to channel/style_requests.json)
+
+== storyboard (script from the research, look: ⚡ CURRENT CONTROL ROOM)
