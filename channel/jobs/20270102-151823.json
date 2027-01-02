@@ -17,6 +17,10 @@
     {
       "name": "voice (local Hindi: Piper pratham)",
       "at": "2027-01-02T15:21:55"
+    },
+    {
+      "name": "compose scenes (render tools)",
+      "at": "2027-01-02T15:21:59"
     }
   ],
   "format": "teardown3",
