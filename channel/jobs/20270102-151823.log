@@ -16,3 +16,36 @@
   Lift overload kaise pehchanti hai? 🛗 #shorts
 
 == voice (local Hindi: Piper pratham)
+  $ /opt/hostedtoolcache/Python/3.12.16/x64/bin/python -m uv run --python 3.12 --with piper-tts --with soundfile --with soxr --with numpy python /home/runner/work/echo-lab-studio/echo-lab-studio/teardown/
+Downloading soundfile (1.3MiB)
+Downloading onnxruntime (26.5MiB)
+Downloading numpy (15.6MiB)
+Downloading piper-tts (33.2MiB)
+ Downloaded soundfile
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded piper-tts
+Installed 12 packages in 10ms
+[0;93m2027-01-02 15:21:56.691535231 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+/home/runner/work/echo-lab-studio/echo-lab-studio/teardown/tts_piper.py:42: DeprecationWarning: The 'piper' package was renamed to 'piper_tts'; 'import piper' will stop working in piper 2.0
+  from piper import PiperVoice, SynthesisConfig
+  downloading hi_IN-pratham-medium.onnx
+  downloading hi_IN-pratham-medium.onnx.json
+  s1    2.09s  लिफ्ट को कैसे पता कि वज़न ज़्यादा है?
+  s2    2.58s  जगह अलग: फ़र्श के नीचे या रस्सियों पर।
+  s3    2.92s  जैसे लोड सेल: वज़न से धातु ज़रा मुड़ती है।
+  s4    2.38s  उस पर चिपका स्ट्रेन गेज भी खिंचता है।
+  s5    3.27s  खिंचा तार लंबा, पतला; रेज़िस्टेंस बढ़ा।
+  s6    3.25s  व्हीटस्टोन ब्रिज इसे बहुत छोटे वोल्टेज में बदलता है।
+  s7    3.02s  हॉबी मॉडल में चिप सिग्नल बढ़ाकर नंबर बनाती है।
+  s8    2.26s  कंट्रोलर लोड को सीमा से मिलाता है।
+  s9    4.43s  ओवरलोड? अलार्म बजेगा, दरवाज़े खुले, लिफ्ट नहीं चलेगी।
+  s10   2.85s  आम नियम: अतिरिक्त वज़न दस प्रतिशत से ज़्यादा,
+  s11   2.03s  और कम से कम पचहत्तर किलो हो।
+  s12   2.98s  सेटिंग अलग हो सकती है, इसे छूट न समझो।
+  s13   3.82s  मॉडल में रीडिंग खिसके? लोड सेल का क्रीप, तापमान।
+  s14   2.54s  लोड सेल ट्रक स्केल और टंकी तौल में भी।
+  s15   3.43s  रोज़ लिफ्ट लेने वाले दोस्त को भेजो, सेव करो।
+  voice (Piper pratham, local) 43.9s at length 1.05
+
+== compose scenes (render tools)
