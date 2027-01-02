@@ -1,2 +1,15 @@
 
 == research & storyboard: "Lift overload sensing (open with this hook: "Lift ko kaise pata ki wajan zyada hai? 🛗")" (hx711, Claude)
+  14 facts from 7 sources
+    https://datasheet.eeworld.com.cn/view/18792612.html
+    https://en.wikipedia.org/wiki/Load_cell
+    https://en.wikipedia.org/wiki/Strain_gauge
+    https://patents.google.com/patent/US5421433
+    https://randomnerdtutorials.com/arduino-load-cell-hx711/
+    https://www.airconelevators.com/lift-overload/
+  director: compose - The story is how a whole lift detects and reacts to overload, and the HX711 board is only a hobby model of one possible sensing method.
+  look: {"badge": "🛗 LIFT KA WAJAN", "palette": {"bg1": "#E4F9FF", "bg2": "#8EDCF2", "ink": "#17102E", "acc": "#B3004F", "acc2": "#4A24B8"}, "background": "rays", "gradient": "radial", "font": "Inter", "hookFont": "ArchDaughter", "texture": "grain", "transition": "slide", "music": "playful", "glow": false}
+  scenes: ['object', 'inside', 'detector', 'graph', 'formula', 'card']
+  NEW ANIMATION NEEDED: A load cell under the lift car bends as passengers step in, its strain gauges stretching and compressing to unbalance a Wheatstone bridge, then on overload the doors stay open, the alarm rings and the car does not start. (logged to channel/style_requests.json)
+
+== storyboard (script from the research, look: 🛗 LIFT KA WAJAN)
