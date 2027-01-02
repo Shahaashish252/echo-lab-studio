@@ -4,7 +4,7 @@
   "hook": "Lift ko kaise pata ki wajan zyada hai? 🛗",
   "lang": "hi",
   "started": "2027-01-02T15:18:23",
-  "status": "running",
+  "status": "done",
   "stages": [
     {
       "name": "research & storyboard: \"Lift overload sensing (open with this hook: \"Lift ko kaise pata ki wajan zyada hai? 🛗\")\" (hx711, Claude)",
@@ -36,5 +36,7 @@
     }
   ],
   "format": "teardown3",
-  "module": "hx711"
+  "module": "hx711",
+  "finished": "2027-01-02T15:26:26",
+  "uploadId": "KaD8KqCOgXQ"
 }

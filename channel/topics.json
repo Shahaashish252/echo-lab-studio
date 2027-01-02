@@ -1,12 +1,19 @@
 {
   "queue": [
     {
-      "topic": "FASTag power without a battery",
-      "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗"
+      "topic": "FASTag power source",
+      "hook": "FASTag mein battery nahi, phir signal kaise bhejta hai?",
+      "module": ""
     },
     {
-      "topic": "Induction cooktop detecting a vessel",
-      "hook": "Induction ko kaise pata bartan rakha hai ya nahi? 🍳"
+      "topic": "Electric kettle auto switch-off",
+      "hook": "Paani ubalte hi kettle khud band kaise hoti hai?",
+      "module": ""
+    },
+    {
+      "topic": "ATM double-note detection",
+      "hook": "ATM ko kaise pata do note chipke hain?",
+      "module": ""
     },
     {
       "topic": "Optical mouse tracking",
@@ -27,11 +34,6 @@
       "topic": "FASTag: toll par bina battery ke kaise padha jaata hai",
       "hook": "FASTag mein battery nahi, phir toll kaise katta hai? 🚗",
       "module": ""
-    },
-    {
-      "topic": "Lift overload sensing",
-      "hook": "Lift ko kaise pata ki wajan zyada hai? 🛗",
-      "module": "hx711"
     },
     {
       "topic": "Wireless charging with induction coils",
@@ -234,6 +236,7 @@
     "Cycle speedometer with Hall sensor",
     "Induction cooktop bartan kaise pehchanta hai",
     "Induction cooktop bartan kaise pehchanta hai",
-    "Iron box current measured without cutting wires"
+    "Iron box current measured without cutting wires",
+    "Lift overload sensing"
   ]
 }

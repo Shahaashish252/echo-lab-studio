@@ -33,5 +33,18 @@
    "wave",
    "formula"
   ]
+ },
+ {
+  "date": "2027-01-02",
+  "topic": "Lift overload sensing (open with this hook: \"Lift ko kaise pata ki wajan zyada hai? 🛗\")",
+  "need": "A load cell under the lift car bends as passengers step in, its strain gauges stretching and compressing to unbalance a Wheatstone bridge, then on overload the doors stay open, the alarm rings and the car does not start.",
+  "used": [
+   "object",
+   "inside",
+   "detector",
+   "graph",
+   "formula",
+   "card"
+  ]
  }
 ]

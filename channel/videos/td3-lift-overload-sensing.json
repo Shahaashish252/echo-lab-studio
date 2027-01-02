@@ -1,0 +1,62 @@
+{
+  "file": "out/auto/lift-overload-sensing.mp4",
+  "title": "Lift overload kaise pehchanti hai? 🛗 #shorts",
+  "description": "Lift mein beep kyun bajta hai?\nAndar ka wajan sensing system samjho.\n🛗 Sensor floor ke neeche ya ropes par ho sakta hai\n🔩 Load cell mein metal zara sa mudta hai\n⚡ Strain gauge ka resistance badalta hai\n🚨 Overload par lift start nahi hoti\nAise aur explainers ke liye Echo Lab 3D ko subscribe karein.\n#shorts #lift #loadcell #strainGauge #electronics #arduino #engineering #hindi\n\nSources:\nhttps://randomnerdtutorials.com/arduino-load-cell-hx711/\nhttps://en.wikipedia.org/wiki/Load_cell\nhttps://en.wikipedia.org/wiki/Strain_gauge\nhttps://datasheet.eeworld.com.cn/view/18792612.html",
+  "sources": [
+    "https://randomnerdtutorials.com/arduino-load-cell-hx711/",
+    "https://en.wikipedia.org/wiki/Load_cell",
+    "https://en.wikipedia.org/wiki/Strain_gauge",
+    "https://datasheet.eeworld.com.cn/view/18792612.html",
+    "https://www.safe-elevators.com/news/how-do-passenger-elevators-prevent-car-overloa-85604494.html",
+    "https://www.airconelevators.com/lift-overload/",
+    "https://patents.google.com/patent/US5421433"
+  ],
+  "tags": [
+    "lift overload sensor",
+    "lift overload kaise pata chalta hai",
+    "elevator load sensor hindi",
+    "load cell working hindi",
+    "strain gauge kaise kaam karta hai",
+    "wheatstone bridge hindi",
+    "HX711 load cell",
+    "arduino weighing scale",
+    "lift beep kyun karti hai",
+    "elevator working hindi",
+    "load cell drift",
+    "electronics for students"
+  ],
+  "categoryId": "28",
+  "language": "hi",
+  "privacy": "private",
+  "playlist": {
+    "title": "Sensor Ki Kahani: Shorts",
+    "description": "Quick animated explainers."
+  },
+  "coverMs": 9000,
+  "thumbText": "Lift ko kaise pata ki wajan zyada hai?",
+  "format": "teardown3",
+  "style": "compose",
+  "look": {
+    "badge": "🛗 LIFT KA WAJAN",
+    "palette": {
+      "bg1": "#E4F9FF",
+      "bg2": "#8EDCF2",
+      "ink": "#17102E",
+      "acc": "#B3004F",
+      "acc2": "#4A24B8"
+    },
+    "background": "rays",
+    "gradient": "radial",
+    "font": "Inter",
+    "hookFont": "ArchDaughter",
+    "texture": "grain",
+    "transition": "slide",
+    "music": "playful",
+    "glow": false
+  },
+  "captions": "out/auto/lift-overload-sensing.srt",
+  "social": {
+    "instagram": "Lift ko kaise pata ki wajan zyada hai? 🛗\nLoad se sensor mein halka sa badlav aata hai.\nLoad cell wale design mein strain gauge ka resistance badalta hai.\nOverload hua to lift start hi nahi hoti.\nSHARE karo us dost ko jo roz lift leta hai.\nSave karo, sensor revise karte waqt kaam aayega.\nAapki lift mein kabhi overload beep baja hai?\n#lift #loadcell #electronics #arduino #engineering",
+    "tiktok": "Lift ko kaise pata ki wajan zyada hai? 🛗 #lift #loadcell #electronics #engineering #hindi"
+  }
+}

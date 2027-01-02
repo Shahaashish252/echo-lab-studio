@@ -1,14 +1,14 @@
 {
-  "updated": "01 Jan 2027, 23:09",
+  "updated": "02 Jan 2027, 15:26",
   "youtube": {
     "subs": 12,
-    "views": 6111,
+    "views": 6119,
     "videos": [
       {
-        "title": "Istri kitna current leti hai, kaise pata?",
-        "id": "8iGqwICDdqs",
+        "title": "Lift overload kaise pehchanti hai? 🛗 #shorts",
+        "id": "KaD8KqCOgXQ",
         "status": "private",
-        "published": "2027-01-01",
+        "published": "2027-01-02",
         "views": 0,
         "likes": 0,
         "comments": 0
@@ -16,8 +16,17 @@
       {
         "title": "Khaali induction ko kaise pata chalta hai? 🍳 #shorts",
         "id": "Bj5EpxY_YYc",
+        "status": "public",
+        "published": "2027-01-01",
+        "views": 4,
+        "likes": 0,
+        "comments": 0
+      },
+      {
+        "title": "Istri kitna current leti hai, kaise pata?",
+        "id": "8iGqwICDdqs",
         "status": "private",
-        "published": "2026-12-31",
+        "published": "2027-01-01",
         "views": 0,
         "likes": 0,
         "comments": 0
@@ -45,7 +54,7 @@
         "id": "VSCKiL-7rwk",
         "status": "public",
         "published": "2026-12-31",
-        "views": 26,
+        "views": 32,
         "likes": 0,
         "comments": 0
       },
@@ -180,7 +189,7 @@
         "id": "3Jp56zLopvE",
         "status": "public",
         "published": "2026-12-17",
-        "views": 33,
+        "views": 34,
         "likes": 1,
         "comments": 0
       },
@@ -648,7 +657,7 @@
         "id": "ZzilLf1hScY",
         "status": "public",
         "published": "2026-11-01",
-        "views": 203,
+        "views": 204,
         "likes": 1,
         "comments": 0
       },
@@ -970,12 +979,6 @@
     ],
     "daily": [
       {
-        "day": "2026-12-04",
-        "views": 14,
-        "minutes": 1,
-        "subs": 0
-      },
-      {
         "day": "2026-12-05",
         "views": 18,
         "minutes": 1,
@@ -1124,6 +1127,12 @@
         "views": 57,
         "minutes": 9,
         "subs": 0
+      },
+      {
+        "day": "2026-12-30",
+        "views": 27,
+        "minutes": 4,
+        "subs": 0
       }
     ]
   },
@@ -1132,13 +1141,24 @@
     "followers": 37,
     "posts": [
       {
+        "title": "Induction ko kaise pata ki bartan rakha hai? 🍳",
+        "url": "https://www.instagram.com/reel/Dhqfzpeio1k/",
+        "published": "2027-01-01",
+        "likes": 5,
+        "comments": 0,
+        "reach": 140,
+        "views": 163,
+        "saved": 0,
+        "shares": 0
+      },
+      {
         "title": "Scanner sirf kaali lines nahi padhta, safed gap bhi! 🛒",
         "url": "https://www.instagram.com/reel/Dhntt2-haAd/",
         "published": "2026-12-31",
-        "likes": 5,
+        "likes": 6,
         "comments": 0,
-        "reach": 596,
-        "views": 640,
+        "reach": 600,
+        "views": 643,
         "saved": 0,
         "shares": 0
       },
@@ -1393,17 +1413,6 @@
         "reach": 139,
         "views": 153,
         "saved": 0,
-        "shares": 0
-      },
-      {
-        "title": "Badal mein bhi tan? Sensor ko pata hai ☁️",
-        "url": "https://www.instagram.com/reel/DgmsSQNgfzB/",
-        "published": "2026-12-06",
-        "likes": 8,
-        "comments": 0,
-        "reach": 306,
-        "views": 338,
-        "saved": 2,
         "shares": 0
       }
     ]

@@ -1422,5 +1422,14 @@
     "topic": "Iron box current measured without cutting wires",
     "job": "20270101-160138",
     "postAt": "2027-01-02T22:00"
+  },
+  {
+    "id": "KaD8KqCOgXQ",
+    "meta": "channel/videos/td3-lift-overload-sensing.json",
+    "date": "2027-01-02",
+    "status": "approved",
+    "topic": "Lift overload sensing",
+    "job": "20270102-151823",
+    "postAt": "2027-01-03T22:00"
   }
 ]
